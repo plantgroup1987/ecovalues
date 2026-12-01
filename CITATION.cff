@@ -9,6 +9,15 @@ authors:
 license: MIT
 repository-code: "https://github.com/plantgroup1987/ecovalues"
 version: "1.0.0"
+doi: 10.5281/zenodo.24709077
+date-released: 2026-12-01
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24709077
+    description: Concept DOI (all versions)
+  - type: doi
+    value: 10.5281/zenodo.24709078
+    description: Version 1.0.0
 keywords:
   - reinforcement learning
   - AI alignment
@@ -25,4 +34,4 @@ abstract: >-
   incentive; the apparent habitat protection was reproduced by training at a
   fixed low compute budget. A robustness check on landscapes built from public
   geospatial data is included.
-# To add after the Zenodo archive is created: doi and date-released (and an ORCID if available).
+# Trained agents and per-run records: separate Zenodo record (DOI to be added).

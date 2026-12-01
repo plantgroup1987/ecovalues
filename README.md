@@ -2,6 +2,9 @@
 
 Code, results and figures for the paper of the same name (Austin B. Arrington, PLANT Group LLC).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24709077.svg)](https://doi.org/10.5281/zenodo.24709077)
+Archived on Zenodo: code DOI 10.5281/zenodo.24709077 (all versions; v1.0.0 is 10.5281/zenodo.24709078).
+
 **The question.** Can an AI agent acquire something like ecological values if its own resources depend on
 ecosystem health? A tree-search reinforcement learning agent (Gumbel search via `mctx`, JAX) manages a small
 simulated agricultural landscape for economic yield. During training its planning compute (4 to 32 simulations
