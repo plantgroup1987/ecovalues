@@ -163,7 +163,7 @@ Fields of The World (parcels are 800 m grid cells).
   Index (NCCPI), version 3.0. USDA NRCS, Soil and Plant Science Division.**
 - **SSURGO component and horizon tables via Soil Data Access** (`om_r`, `comppct_r`, horizon depths). Soil Survey
   Staff, Natural Resources Conservation Service, United States Department of Agriculture. Soil Survey Geographic
-  (SSURGO) Database. Available online at https://sdmdataaccess.sc.egov.usda.gov. Accessed 2026-11-29. **Status (2026-11-30):
+  (SSURGO) Database. Available online at https://sdmdataaccess.sc.egov.usda.gov. Accessed 2026-11-30. **Status (2026-11-30):
   verified against the Soil Data Access citation page (NRCS writes the access date as 11/29/2026).**
 - **Rangeland Analysis Platform, vegetation cover v3** (2016-2025; bands 1 annual forb/grass, 2 bare ground,
   4 perennial forb/grass, 5 shrub, 6 tree). Attribution as requested in the v3 README: Allred, B.W., B.T.

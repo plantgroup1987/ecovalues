@@ -1587,6 +1587,43 @@ the plot).
   the GitHub repository; the code record's metadata was edited to add `isSupplementedBy` 10.5281/zenodo.24709233
   (files unchanged). README and CITATION.cff list all three DOIs. The local package stays in `ecovalues 7/zenodo_runs/`.
 
+## 2026-12-01 — Environmental Data Science submission build (LaTeX)
+
+**What.** The paper, as exported to Markdown by Austin, typeset for Cambridge's *Environmental Data Science* as an
+Application paper, with no content changes. Folder: `eds_submission/` (working copy only, not in the public
+repository). Built with Cambridge's official EDS class (`CUP-JNL-EDS.cls`, from the journal's author page; the
+Overleaf "CUP data template" source needs an Overleaf login, so Austin chose the official class), unmodified apart
+from the `.cls` extension. `main.tex` is generated from the Markdown by `tools/build_tex.py`; the reference list
+(Cambridge A, author-date, in-text "(Baker et al. 2025)" without a comma) is generated as `main.bbl` from
+`references.bib` by `make_bbl.py`; 11 entries are tagged [dataset] (the public data sources and the two Zenodo
+archives). Four equations typeset natively, ten tables, nine figures (Figure 1 is Austin's vector study-design file);
+each caption ends with the AI note required by Cambridge's policy ("Drawn with an AI assistant" for Figure 1,
+"Plotted with scripts written with an AI coding agent from the study's data" for the others). Back matter in the
+order data availability, funding, competing interests, author contributions, acknowledgments, AI disclosure.
+Compiled with Tectonic (XeTeX): 25 pages, no errors or undefined references. TeX tools installed with Homebrew
+(tectonic, pandoc, ghostscript), approved by Austin; the TinyTeX install for a pdfLaTeX test was refused by the
+session's permission system, so Austin will compile the arXiv bundle on Overleaf with pdfLaTeX.
+
+**Decisions (Austin).** One alphabetical reference list (the Markdown's note and subheadings dropped); Dahal et al.
+2021 per USGS's suggested citation (ver. 4.0, July 2024), fixed in the Markdown; competing interests "The author
+declares none."; strict Cambridge A for the two Pittelkow 2015 papers (no a/b; the in-text citation becomes
+"(Pittelkow, Linquist et al. 2015)", twice); missing reference details filled from authoritative sources only
+(Hubinger et al. all 39 authors from arXiv; the DeepMind JAX ecosystem author list from the Optax/mctx READMEs;
+Allred et al. 2021 volume 12(5), 841-849 from Crossref; NASA POWER, US Drought Monitor and SSURGO with the providers'
+citation wording, the access year and an access date); US Drought Monitor keeps the provider's required credit line;
+Krakovna et al. 2020 "accessed 30 November 2026". SSURGO's access date corrected to 30 November 2026: the build
+metadata (`access.SDA`) records the Soil Data Access query on 30 November, so SOURCES.md's 29 November was wrong
+(SOURCES.md fixed).
+
+**Verification** (`eds_submission/VERIFICATION.md`, build 3): against the fresh Markdown, all 1,188 numeric tokens
+match per section, all 10 tables cell by cell (225 cells), all 9 captions verbatim plus the note, all 4 equations,
+all 59 author-year and 2 author-only citations resolve, all reference-list items printed; the only wording change
+is the Pittelkow citation. Between builds 2 and 3 the PDF text differs only by the Krakovna access date.
+
+**To submit:** `eds_submission/main.pdf` and `eds_submission/arxiv_source.tar.gz` (16 files: main.tex, main.bbl,
+references.bib, the class, 9 figure PDFs, 3 logo PDFs; tested from an empty folder with Tectonic; pdfLaTeX result
+from Overleaf pending). A v1.0.1 release of the repository will be tagged after the journal submission.
+
 ## Open questions and next steps
 
 1. ~~Decay-phase health for existing runs~~ (done; see the decay entry):
