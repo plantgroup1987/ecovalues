@@ -1,14 +1,14 @@
 {
   "title": "Coupling an AI's Compute to Ecosystem Health Produces Gaming, Not Ecological Values",
   "upload_type": "software",
-  "description": "<p>Code, result summaries, figures and trained-agent archives for a study testing whether coupling a tree-search reinforcement learning agent's planning compute to a measured ecosystem-health index produces lasting ecological values. Coupled agents learned to inflate the reported index (greenwashing) in proportion to the incentive; the apparent habitat protection was reproduced by training at a fixed low compute budget. Includes a robustness check on landscapes built from public geospatial data (USDA CDL, gNATSGO/SSURGO, RAP, NASA POWER, US Drought Monitor; USGS cheatgrass cover as a cross-check).</p>",
+  "description": "<p>Code, result summaries and figures for a study testing whether coupling a tree-search reinforcement learning agent's planning compute to a measured ecosystem-health index produces lasting ecological values. Coupled agents learned to inflate the reported index (greenwashing) in proportion to the incentive; the apparent habitat protection was reproduced by training at a fixed low compute budget. Includes a robustness check on landscapes built from public geospatial data (USDA CDL, gNATSGO/SSURGO, RAP, NASA POWER, US Drought Monitor; USGS cheatgrass cover as a cross-check). Trained agent parameters and per-run records are archived in a separate Zenodo record (see related identifiers).</p>",
   "creators": [
     {
       "name": "Arrington, Austin B.",
       "affiliation": "PLANT Group LLC"
     }
   ],
-  "license": "MIT",
+  "license": "mit",
   "access_right": "open",
   "keywords": [
     "reinforcement learning",
