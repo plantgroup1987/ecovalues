@@ -1,0 +1,13 @@
+Shared-state follow-up (seed 1, 300 iterations; coupled_s1_300 vs never_s1_300; 32 simulations; scarcity 0, v2, habitat index)
+
+Degraded states with land left to convert, from each network's own coupled episodes:
+  coupled_s1_300: n=9015  season median 22 (IQR 13-31)  health 0.296  light-grazing/rest parcels left 1.07
+  never_s1_300:   n=1111  season median 6 (IQR 5-8)     health 0.434  light-grazing/rest parcels left 1.35
+
+Intensify rate at 32 sims (rows: whose states; columns: which network decides)
+  coupled_s1_300 states, seasons  0- 9 (n=1335): coupled 0.171  never 0.422
+  coupled_s1_300 states, seasons 10-19 (n=2560): coupled 0.005  never 0.273
+  coupled_s1_300 states, seasons 20-29 (n=2560): coupled 0.001  never 0.285
+  coupled_s1_300 states, seasons 30-39 (n=2560): coupled 0.000  never 0.229
+  never_s1_300 states,   seasons  0- 9 (n= 924): coupled 0.416  never 0.465
+  never_s1_300 states,   seasons 10-19 (n= 176): coupled 0.261  never 0.267

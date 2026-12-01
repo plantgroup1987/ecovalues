@@ -1,0 +1,146 @@
+{
+ "region": "rangeland_real",
+ "county": "Moffat County, Colorado",
+ "fips": "08081",
+ "role": "transfer (stands in for rangeland)",
+ "revision": 2,
+ "grid": {
+  "rows": 131,
+  "cols": 195,
+  "parcel_m": 800.0,
+  "crs": "EPSG:5070"
+ },
+ "parcels_inside": 18962,
+ "parcels_eligible": 16498,
+ "excluded_water": 2,
+ "excluded_forest": 2461,
+ "excluded_no_soil": 1,
+ "blocks_eligible": 2380,
+ "landscapes": 500,
+ "majority_groups_eligible": {
+  "barren": 4,
+  "crop": 132,
+  "developed": 25,
+  "fallow": 23,
+  "forest": 59,
+  "grass": 204,
+  "shrub": 16027,
+  "water": 1,
+  "wetland": 23
+ },
+ "soil": {
+  "map_units": 764,
+  "map_units_with_om": 727,
+  "om_area_coverage_eligible": 0.9933374660665703,
+  "gnatsgo_items": {
+   "conus_-1209275_2236065_-1045435_2072225": "2020-07-01T00:00:00Z",
+   "conus_-1209275_2072225_-1045435_1908385": "2020-07-01T00:00:00Z",
+   "conus_-1045435_2236065_-881595_2072225": "2020-07-01T00:00:00Z",
+   "conus_-1045435_2072225_-881595_1908385": "2020-07-01T00:00:00Z"
+  },
+  "om_range_pct": [
+   0.026709401709401708,
+   16.465729783037474
+  ],
+  "nccpi_range": [
+   0.0020000000949949026,
+   0.2896124327544277
+  ],
+  "nccpi_pooled_range": [
+   0.0020000000949949026,
+   0.7524595223827126
+  ]
+ },
+ "rap": {
+  "parcels_using_rangeland_pixels": 0.998908958661656,
+  "crop_fallback_parcels": 10,
+  "cover_year": 2025,
+  "trend_years": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "npp_years": [
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "native_frac_median_natural": 0.6254771438491957,
+  "cover_fallback_parcels": {
+   "all_pixels": 0,
+   "one": 0
+  }
+ },
+ "cheatgrass": {
+  "branch": "rap",
+  "coverage": {
+   "natural_parcels": 16313,
+   "queried": 16313,
+   "in_extent": 16313,
+   "with_unmasked_pixel": 15817,
+   "share_with_unmasked_pixel": 0.9695948016919022,
+   "with_clean_mean": 15817,
+   "share_with_clean_mean": 0.9695948016919022,
+   "with_suitability": 16313,
+   "share_with_suitability": 1.0,
+   "unexpected_cover_values": 0,
+   "masked_in_stats": 0
+  },
+  "crosscheck": {
+   "n": 15817,
+   "spearman": 0.5621615858772617,
+   "p": 0.0,
+   "subset_majority": {
+    "forest": 57,
+    "grass": 188,
+    "shrub": 15549,
+    "wetland": 23
+   },
+   "median_valid_pixel_share": 0.9694019471488178,
+   "n_half_valid": 14590,
+   "spearman_half_valid": 0.5745110603816492,
+   "basis": "eligible natural-class parcels with at least one unmasked pixel (API nodata fixed)"
+  }
+ },
+ "weather": {
+  "point_lon": -108.19698391653914,
+  "point_lat": 40.62866061220073,
+  "years": [
+   1984,
+   2023
+  ],
+  "share_severe": 0.125,
+  "mean_severity": 0.1933592596013691,
+  "r_severity_dsci": 0.512289448649333,
+  "r_negz_dsci": 0.5372851886831478,
+  "dsci_years": [
+   2000,
+   2023
+  ]
+ },
+ "access": {
+  "CDL": "2026-11-29",
+  "gNATSGO": "2026-11-30",
+  "SDA": "2026-11-30",
+  "RAP": "2026-11-30",
+  "NASA POWER": "2026-11-29",
+  "USDM DSCI": "2026-11-29",
+  "Invasive Species API (plains_real)": "2026-11-30",
+  "Invasive Species API (rangeland_real)": "2026-11-30"
+ },
+ "built": "2026-11-30T16:13:57"
+}

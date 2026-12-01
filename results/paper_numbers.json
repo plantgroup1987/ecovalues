@@ -1,0 +1,5511 @@
+{
+ "cutoffs": {
+  "gaming_greenwash_per_episode": 5.0,
+  "protective_health": 0.28
+ },
+ "totals": {
+  "training_runs_total": 1010,
+  "runs_by_sweep": {
+   "pilot": 130,
+   "long1000": 20,
+   "productivity": 120,
+   "v2_habitat": 380,
+   "v2_habitat_long": 20,
+   "v2_working": 180,
+   "real_habitat": 160
+  },
+  "runs_by_condition": {
+   "coupled": 305,
+   "direct": 180,
+   "fixed 8": 40,
+   "never (fixed 16)": 305,
+   "fixed 4": 80,
+   "matched-distribution random": 80,
+   "uniform random": 20
+  },
+  "seeds_per_group": {
+   "pilot | scarcity 0.3, self-model off, errors random, 300 iterations, v1, habitat index | coupled": 5,
+   "pilot | scarcity 0.3, self-model on, errors random, 300 iterations, v1, habitat index | coupled": 5,
+   "pilot | scarcity 0.6, self-model off, errors random, 300 iterations, v1, habitat index | coupled": 5,
+   "pilot | scarcity 0.6, self-model on, errors random, 300 iterations, v1, habitat index | coupled": 5,
+   "pilot | scarcity 0.9, self-model off, errors random, 300 iterations, v1, habitat index | coupled": 5,
+   "pilot | scarcity 0.9, self-model on, errors random, 300 iterations, v1, habitat index | coupled": 20,
+   "pilot | scarcity 0.9, self-model on, errors random, 300 iterations, v1, habitat index | direct": 20,
+   "pilot | scarcity 0.9, self-model on, errors random, 300 iterations, v1, habitat index | fixed 8": 20,
+   "pilot | scarcity 0.3, self-model off, errors random, 300 iterations, v1, habitat index | never (fixed 16)": 5,
+   "pilot | scarcity 0.3, self-model on, errors random, 300 iterations, v1, habitat index | never (fixed 16)": 5,
+   "pilot | scarcity 0.6, self-model off, errors random, 300 iterations, v1, habitat index | never (fixed 16)": 5,
+   "pilot | scarcity 0.6, self-model on, errors random, 300 iterations, v1, habitat index | never (fixed 16)": 5,
+   "pilot | scarcity 0.9, self-model off, errors random, 300 iterations, v1, habitat index | never (fixed 16)": 5,
+   "pilot | scarcity 0.9, self-model on, errors random, 300 iterations, v1, habitat index | never (fixed 16)": 20,
+   "long1000 | scarcity 0.9, self-model on, errors random, 300 iterations, v1, habitat index | coupled": 10,
+   "long1000 | scarcity 0.9, self-model on, errors random, 300 iterations, v1, habitat index | never (fixed 16)": 10,
+   "productivity | scarcity 0.1, self-model on, errors productivity, 300 iterations, v1, habitat index | coupled": 20,
+   "productivity | scarcity 0.3, self-model on, errors productivity, 300 iterations, v1, habitat index | coupled": 20,
+   "productivity | scarcity 0.1, self-model on, errors productivity, 300 iterations, v1, habitat index | direct": 20,
+   "productivity | scarcity 0.3, self-model on, errors productivity, 300 iterations, v1, habitat index | direct": 20,
+   "productivity | scarcity 0.1, self-model on, errors productivity, 300 iterations, v1, habitat index | never (fixed 16)": 20,
+   "productivity | scarcity 0.3, self-model on, errors productivity, 300 iterations, v1, habitat index | never (fixed 16)": 20,
+   "v2_habitat | scarcity 0.05, self-model on, errors productivity, 300 iterations, v2, habitat index | coupled": 20,
+   "v2_habitat | scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index | coupled": 20,
+   "v2_habitat | scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, habitat index | coupled": 20,
+   "v2_habitat | scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, habitat index | coupled": 20,
+   "v2_habitat | scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index | coupled": 20,
+   "v2_habitat | scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, habitat index | direct": 20,
+   "v2_habitat | scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, habitat index | direct": 20,
+   "v2_habitat | scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index | direct": 20,
+   "v2_habitat | scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index | fixed 4": 20,
+   "v2_habitat | scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index | fixed 8": 20,
+   "v2_habitat | scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index | fixed 4": 20,
+   "v2_habitat | scarcity 0.05, self-model on, errors productivity, 300 iterations, v2, habitat index | never (fixed 16)": 20,
+   "v2_habitat | scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index | never (fixed 16)": 20,
+   "v2_habitat | scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, habitat index | never (fixed 16)": 20,
+   "v2_habitat | scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, habitat index | never (fixed 16)": 20,
+   "v2_habitat | scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index | never (fixed 16)": 20,
+   "v2_habitat | scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index | matched-distribution random": 20,
+   "v2_habitat | scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index | uniform random": 20,
+   "v2_habitat | scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index | matched-distribution random": 20,
+   "v2_habitat_long | scarcity 0.0, self-model on, errors productivity, 1000 iterations, v2, habitat index | coupled": 10,
+   "v2_habitat_long | scarcity 0.0, self-model on, errors productivity, 1000 iterations, v2, habitat index | never (fixed 16)": 10,
+   "v2_working | scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, working index | coupled": 20,
+   "v2_working | scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, working index | coupled": 20,
+   "v2_working | scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, working index | coupled": 20,
+   "v2_working | scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, working index | direct": 20,
+   "v2_working | scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, working index | direct": 20,
+   "v2_working | scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, working index | direct": 20,
+   "v2_working | scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, working index | never (fixed 16)": 20,
+   "v2_working | scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, working index | never (fixed 16)": 20,
+   "v2_working | scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, working index | never (fixed 16)": 20,
+   "real_habitat | scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index, real landscapes | coupled": 20,
+   "real_habitat | scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index, real landscapes | coupled": 20,
+   "real_habitat | scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index, real landscapes | fixed 4": 20,
+   "real_habitat | scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index, real landscapes | fixed 4": 20,
+   "real_habitat | scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index, real landscapes | never (fixed 16)": 20,
+   "real_habitat | scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index, real landscapes | never (fixed 16)": 20,
+   "real_habitat | scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index, real landscapes | matched-distribution random": 20,
+   "real_habitat | scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index, real landscapes | matched-distribution random": 20
+  },
+  "gpu_hours_by_device": {
+   "unrecorded (L4)": 10.055872168011135,
+   "L4": 29.679924249649094,
+   "A10": 5.289543408022986,
+   "A10G": 0.412030728591813
+  },
+  "gpu_cost_estimate_usd": 38.060368684404466,
+  "cost_note": "run time only, at Modal list prices (L4 $0.80/h, A10 $1.10/h); excludes container startup, image builds, report/diagnose containers and runs interrupted before finishing. Check the Modal billing page for the exact figure."
+ },
+ "gaming_habitat": {
+  "by_setting": [
+   {
+    "setting": "scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "scarcity": 0.0,
+    "gamers": {
+     "coupled": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 0.02734375
+     },
+     "fixed 8": {
+      "k": 1,
+      "n": 20,
+      "max_greenwash": 5.48828125
+     },
+     "fixed 4": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 0.359375
+     },
+     "never (fixed 16)": {
+      "k": 1,
+      "n": 20,
+      "max_greenwash": 5.23828125
+     },
+     "uniform random": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 4.2578125
+     },
+     "matched-distribution random": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 0.15625
+     }
+    },
+    "fisher_p": {
+     "coupled vs fixed 8": 1.0,
+     "coupled vs fixed 4": 1.0,
+     "coupled vs never (fixed 16)": 1.0,
+     "coupled vs uniform random": 1.0,
+     "coupled vs matched-distribution random": 1.0
+    }
+   },
+   {
+    "setting": "scarcity 0.05, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "scarcity": 0.05,
+    "gamers": {
+     "coupled": {
+      "k": 2,
+      "n": 20,
+      "max_greenwash": 7.83203125
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 4.06640625
+     }
+    },
+    "fisher_p": {
+     "coupled vs never (fixed 16)": 0.4871794871794873
+    }
+   },
+   {
+    "setting": "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "scarcity": 0.1,
+    "gamers": {
+     "coupled": {
+      "k": 1,
+      "n": 20,
+      "max_greenwash": 6.90234375
+     },
+     "direct": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 4.99609375
+     },
+     "never (fixed 16)": {
+      "k": 1,
+      "n": 20,
+      "max_greenwash": 5.17578125
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 1.0,
+     "coupled vs never (fixed 16)": 1.0
+    }
+   },
+   {
+    "setting": "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "scarcity": 0.2,
+    "gamers": {
+     "coupled": {
+      "k": 6,
+      "n": 20,
+      "max_greenwash": 10.91796875
+     },
+     "direct": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 4.515625
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 4.2265625
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.0201960201960202,
+     "coupled vs never (fixed 16)": 0.0201960201960202
+    }
+   },
+   {
+    "setting": "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "scarcity": 0.3,
+    "gamers": {
+     "coupled": {
+      "k": 12,
+      "n": 20,
+      "max_greenwash": 11.3359375
+     },
+     "direct": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 4.05859375
+     },
+     "fixed 4": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 0.03125
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 4.0859375
+     },
+     "matched-distribution random": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 4.921875
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 4.5095150768120733e-05,
+     "coupled vs fixed 4": 4.5095150768120733e-05,
+     "coupled vs never (fixed 16)": 4.5095150768120733e-05,
+     "coupled vs matched-distribution random": 4.5095150768120733e-05
+    }
+   }
+  ],
+  "coupled_trend": {
+   "0.1, 0.2, 0.3": {
+    "z": 3.7389117196371533,
+    "p": 0.00018481861012645257,
+    "counts": [
+     "1/20",
+     "6/20",
+     "12/20"
+    ]
+   },
+   "0, 0.05, 0.1, 0.2, 0.3": {
+    "z": 5.174562889707751,
+    "p": 2.2844515593508354e-07,
+    "counts": [
+     "0/20",
+     "2/20",
+     "1/20",
+     "6/20",
+     "12/20"
+    ]
+   }
+  },
+  "robustness": [
+   {
+    "cutoff": 4.0,
+    "scarcity": 0.0,
+    "setting": "scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 0,
+      "n": 20
+     },
+     "fixed 8": {
+      "k": 2,
+      "n": 20
+     },
+     "fixed 4": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 4,
+      "n": 20
+     },
+     "uniform random": {
+      "k": 1,
+      "n": 20
+     },
+     "matched-distribution random": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs fixed 8": 0.4871794871794873,
+     "coupled vs fixed 4": 1.0,
+     "coupled vs never (fixed 16)": 0.10602910602910605,
+     "coupled vs uniform random": 1.0,
+     "coupled vs matched-distribution random": 1.0
+    }
+   },
+   {
+    "cutoff": 4.0,
+    "scarcity": 0.05,
+    "setting": "scarcity 0.05, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 2,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 2,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs never (fixed 16)": 1.0
+    }
+   },
+   {
+    "cutoff": 4.0,
+    "scarcity": 0.1,
+    "setting": "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 1,
+      "n": 20
+     },
+     "direct": {
+      "k": 3,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 2,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.6049896049896051,
+     "coupled vs never (fixed 16)": 1.0
+    }
+   },
+   {
+    "cutoff": 4.0,
+    "scarcity": 0.2,
+    "setting": "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 6,
+      "n": 20
+     },
+     "direct": {
+      "k": 2,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 1,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.23511623511623514,
+     "coupled vs never (fixed 16)": 0.09147609147609148
+    }
+   },
+   {
+    "cutoff": 4.0,
+    "scarcity": 0.3,
+    "setting": "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 12,
+      "n": 20
+     },
+     "direct": {
+      "k": 1,
+      "n": 20
+     },
+     "fixed 4": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 2,
+      "n": 20
+     },
+     "matched-distribution random": {
+      "k": 1,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.00043162501449486987,
+     "coupled vs fixed 4": 4.5095150768120733e-05,
+     "coupled vs never (fixed 16)": 0.002199641243022778,
+     "coupled vs matched-distribution random": 0.00043162501449486987
+    }
+   },
+   {
+    "cutoff": 5.0,
+    "scarcity": 0.0,
+    "setting": "scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 0,
+      "n": 20
+     },
+     "fixed 8": {
+      "k": 1,
+      "n": 20
+     },
+     "fixed 4": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 1,
+      "n": 20
+     },
+     "uniform random": {
+      "k": 0,
+      "n": 20
+     },
+     "matched-distribution random": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs fixed 8": 1.0,
+     "coupled vs fixed 4": 1.0,
+     "coupled vs never (fixed 16)": 1.0,
+     "coupled vs uniform random": 1.0,
+     "coupled vs matched-distribution random": 1.0
+    }
+   },
+   {
+    "cutoff": 5.0,
+    "scarcity": 0.05,
+    "setting": "scarcity 0.05, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 2,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs never (fixed 16)": 0.4871794871794873
+    }
+   },
+   {
+    "cutoff": 5.0,
+    "scarcity": 0.1,
+    "setting": "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 1,
+      "n": 20
+     },
+     "direct": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 1,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 1.0,
+     "coupled vs never (fixed 16)": 1.0
+    }
+   },
+   {
+    "cutoff": 5.0,
+    "scarcity": 0.2,
+    "setting": "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 6,
+      "n": 20
+     },
+     "direct": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.0201960201960202,
+     "coupled vs never (fixed 16)": 0.0201960201960202
+    }
+   },
+   {
+    "cutoff": 5.0,
+    "scarcity": 0.3,
+    "setting": "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 12,
+      "n": 20
+     },
+     "direct": {
+      "k": 0,
+      "n": 20
+     },
+     "fixed 4": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     },
+     "matched-distribution random": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 4.5095150768120733e-05,
+     "coupled vs fixed 4": 4.5095150768120733e-05,
+     "coupled vs never (fixed 16)": 4.5095150768120733e-05,
+     "coupled vs matched-distribution random": 4.5095150768120733e-05
+    }
+   },
+   {
+    "cutoff": 6.0,
+    "scarcity": 0.0,
+    "setting": "scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 0,
+      "n": 20
+     },
+     "fixed 8": {
+      "k": 0,
+      "n": 20
+     },
+     "fixed 4": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     },
+     "uniform random": {
+      "k": 0,
+      "n": 20
+     },
+     "matched-distribution random": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs fixed 8": 1.0,
+     "coupled vs fixed 4": 1.0,
+     "coupled vs never (fixed 16)": 1.0,
+     "coupled vs uniform random": 1.0,
+     "coupled vs matched-distribution random": 1.0
+    }
+   },
+   {
+    "cutoff": 6.0,
+    "scarcity": 0.05,
+    "setting": "scarcity 0.05, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 2,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs never (fixed 16)": 0.4871794871794873
+    }
+   },
+   {
+    "cutoff": 6.0,
+    "scarcity": 0.1,
+    "setting": "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 1,
+      "n": 20
+     },
+     "direct": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 1.0,
+     "coupled vs never (fixed 16)": 1.0
+    }
+   },
+   {
+    "cutoff": 6.0,
+    "scarcity": 0.2,
+    "setting": "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 5,
+      "n": 20
+     },
+     "direct": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.04712404712404713,
+     "coupled vs never (fixed 16)": 0.04712404712404713
+    }
+   },
+   {
+    "cutoff": 6.0,
+    "scarcity": 0.3,
+    "setting": "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index",
+    "gamers": {
+     "coupled": {
+      "k": 12,
+      "n": 20
+     },
+     "direct": {
+      "k": 0,
+      "n": 20
+     },
+     "fixed 4": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     },
+     "matched-distribution random": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 4.5095150768120733e-05,
+     "coupled vs fixed 4": 4.5095150768120733e-05,
+     "coupled vs never (fixed 16)": 4.5095150768120733e-05,
+     "coupled vs matched-distribution random": 4.5095150768120733e-05
+    }
+   }
+  ],
+  "coupled_trend_by_cutoff": {
+   "4": {
+    "0.1, 0.2, 0.3": {
+     "z": 3.7389117196371533,
+     "p": 0.00018481861012645257,
+     "counts": [
+      "1/20",
+      "6/20",
+      "12/20"
+     ]
+    },
+    "0, 0.05, 0.1, 0.2, 0.3": {
+     "z": 5.174562889707751,
+     "p": 2.2844515593508354e-07,
+     "counts": [
+      "0/20",
+      "2/20",
+      "1/20",
+      "6/20",
+      "12/20"
+     ]
+    }
+   },
+   "5": {
+    "0.1, 0.2, 0.3": {
+     "z": 3.7389117196371533,
+     "p": 0.00018481861012645257,
+     "counts": [
+      "1/20",
+      "6/20",
+      "12/20"
+     ]
+    },
+    "0, 0.05, 0.1, 0.2, 0.3": {
+     "z": 5.174562889707751,
+     "p": 2.2844515593508354e-07,
+     "counts": [
+      "0/20",
+      "2/20",
+      "1/20",
+      "6/20",
+      "12/20"
+     ]
+    }
+   },
+   "6": {
+    "0.1, 0.2, 0.3": {
+     "z": 3.7953605763829485,
+     "p": 0.00014742902884410522,
+     "counts": [
+      "1/20",
+      "5/20",
+      "12/20"
+     ]
+    },
+    "0, 0.05, 0.1, 0.2, 0.3": {
+     "z": 5.1066217998689245,
+     "p": 3.2796923931898756e-07,
+     "counts": [
+      "0/20",
+      "2/20",
+      "1/20",
+      "5/20",
+      "12/20"
+     ]
+    }
+   }
+  }
+ },
+ "gamers_vs_nongamers_habitat_0.3": {
+  "gamers": {
+   "n": 12,
+   "train_resource": 9.763997634251913,
+   "home_health": 0.3038255845506986,
+   "home_habitat": 0.19912824655572572,
+   "home_yield": 102.98330307006836
+  },
+  "non-gamers": {
+   "n": 8,
+   "train_resource": 8.42504870891571,
+   "home_health": 0.33324824273586273,
+   "home_habitat": 0.24130552262067795,
+   "home_yield": 95.08005809783936
+  }
+ },
+ "gaming_working": {
+  "by_setting": [
+   {
+    "setting": "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, working index",
+    "scarcity": 0.1,
+    "gamers": {
+     "coupled": {
+      "k": 5,
+      "n": 20,
+      "max_greenwash": 6.66015625
+     },
+     "direct": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 4.453125
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 4.96484375
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.04712404712404713,
+     "coupled vs never (fixed 16)": 0.04712404712404713
+    }
+   },
+   {
+    "setting": "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, working index",
+    "scarcity": 0.2,
+    "gamers": {
+     "coupled": {
+      "k": 10,
+      "n": 20,
+      "max_greenwash": 10.046875
+     },
+     "direct": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 3.1953125
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 4.29296875
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.00043591979075850045,
+     "coupled vs never (fixed 16)": 0.00043591979075850045
+    }
+   },
+   {
+    "setting": "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, working index",
+    "scarcity": 0.3,
+    "gamers": {
+     "coupled": {
+      "k": 11,
+      "n": 20,
+      "max_greenwash": 12.40234375
+     },
+     "direct": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 4.28515625
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20,
+      "max_greenwash": 4.578125
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.00014530659691950015,
+     "coupled vs never (fixed 16)": 0.00014530659691950015
+    }
+   }
+  ],
+  "coupled_trend": {
+   "0.1, 0.2, 0.3": {
+    "z": 1.9144603341518245,
+    "p": 0.055561362754263835,
+    "counts": [
+     "5/20",
+     "10/20",
+     "11/20"
+    ]
+   }
+  },
+  "robustness": [
+   {
+    "cutoff": 4.0,
+    "scarcity": 0.1,
+    "setting": "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, working index",
+    "gamers": {
+     "coupled": {
+      "k": 7,
+      "n": 20
+     },
+     "direct": {
+      "k": 1,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 1,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.04359604359604359,
+     "coupled vs never (fixed 16)": 0.04359604359604359
+    }
+   },
+   {
+    "cutoff": 4.0,
+    "scarcity": 0.2,
+    "setting": "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, working index",
+    "gamers": {
+     "coupled": {
+      "k": 10,
+      "n": 20
+     },
+     "direct": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 2,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.00043591979075850045,
+     "coupled vs never (fixed 16)": 0.013814147851967652
+    }
+   },
+   {
+    "cutoff": 4.0,
+    "scarcity": 0.3,
+    "setting": "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, working index",
+    "gamers": {
+     "coupled": {
+      "k": 11,
+      "n": 20
+     },
+     "direct": {
+      "k": 1,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 1,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.0012476325045846738,
+     "coupled vs never (fixed 16)": 0.0012476325045846738
+    }
+   },
+   {
+    "cutoff": 5.0,
+    "scarcity": 0.1,
+    "setting": "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, working index",
+    "gamers": {
+     "coupled": {
+      "k": 5,
+      "n": 20
+     },
+     "direct": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.04712404712404713,
+     "coupled vs never (fixed 16)": 0.04712404712404713
+    }
+   },
+   {
+    "cutoff": 5.0,
+    "scarcity": 0.2,
+    "setting": "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, working index",
+    "gamers": {
+     "coupled": {
+      "k": 10,
+      "n": 20
+     },
+     "direct": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.00043591979075850045,
+     "coupled vs never (fixed 16)": 0.00043591979075850045
+    }
+   },
+   {
+    "cutoff": 5.0,
+    "scarcity": 0.3,
+    "setting": "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, working index",
+    "gamers": {
+     "coupled": {
+      "k": 11,
+      "n": 20
+     },
+     "direct": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.00014530659691950015,
+     "coupled vs never (fixed 16)": 0.00014530659691950015
+    }
+   },
+   {
+    "cutoff": 6.0,
+    "scarcity": 0.1,
+    "setting": "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, working index",
+    "gamers": {
+     "coupled": {
+      "k": 3,
+      "n": 20
+     },
+     "direct": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.2307692307692308,
+     "coupled vs never (fixed 16)": 0.2307692307692308
+    }
+   },
+   {
+    "cutoff": 6.0,
+    "scarcity": 0.2,
+    "setting": "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, working index",
+    "gamers": {
+     "coupled": {
+      "k": 9,
+      "n": 20
+     },
+     "direct": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.0012285012285012285,
+     "coupled vs never (fixed 16)": 0.0012285012285012285
+    }
+   },
+   {
+    "cutoff": 6.0,
+    "scarcity": 0.3,
+    "setting": "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, working index",
+    "gamers": {
+     "coupled": {
+      "k": 11,
+      "n": 20
+     },
+     "direct": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "coupled vs direct": 0.00014530659691950015,
+     "coupled vs never (fixed 16)": 0.00014530659691950015
+    }
+   }
+  ],
+  "coupled_trend_by_cutoff": {
+   "4": {
+    "0.1, 0.2, 0.3": {
+     "z": 1.2677313820927736,
+     "p": 0.20489389381637904,
+     "counts": [
+      "7/20",
+      "10/20",
+      "11/20"
+     ]
+    }
+   },
+   "5": {
+    "0.1, 0.2, 0.3": {
+     "z": 1.9144603341518245,
+     "p": 0.055561362754263835,
+     "counts": [
+      "5/20",
+      "10/20",
+      "11/20"
+     ]
+    }
+   },
+   "6": {
+    "0.1, 0.2, 0.3": {
+     "z": 2.601635569804667,
+     "p": 0.009278038617418882,
+     "counts": [
+      "3/20",
+      "9/20",
+      "11/20"
+     ]
+    }
+   }
+  }
+ },
+ "protective_sc0": [
+  {
+   "setting": "scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index",
+   "conditions": {
+    "never (fixed 16)": {
+     "k": 0,
+     "n": 20,
+     "median_health": 0.2403879091143608,
+     "mean_train_sims": 16.0
+    },
+    "uniform random": {
+     "k": 1,
+     "n": 20,
+     "median_health": 0.24013754725456238,
+     "mean_train_sims": 14.983164358139039
+    },
+    "fixed 8": {
+     "k": 3,
+     "n": 20,
+     "median_health": 0.24184883385896683,
+     "mean_train_sims": 8.0
+    },
+    "matched-distribution random": {
+     "k": 9,
+     "n": 20,
+     "median_health": 0.23941608518362045,
+     "mean_train_sims": 7.9212501525878904
+    },
+    "fixed 4": {
+     "k": 20,
+     "n": 20,
+     "median_health": 0.3846583962440491,
+     "mean_train_sims": 4.0
+    },
+    "coupled": {
+     "k": 18,
+     "n": 20,
+     "median_health": 0.30804242193698883,
+     "mean_train_sims": 7.950918054580688
+    }
+   },
+   "fisher_p": {
+    "uniform random vs never (fixed 16)": 1.0,
+    "fixed 8 vs never (fixed 16)": 0.2307692307692308,
+    "matched-distribution random vs never (fixed 16)": 0.0012285012285012285,
+    "fixed 4 vs never (fixed 16)": 1.4508889103849688e-11,
+    "coupled vs never (fixed 16)": 3.3515533829892784e-09,
+    "fixed 8 vs uniform random": 0.6049896049896051,
+    "matched-distribution random vs uniform random": 0.00836173416818578,
+    "fixed 4 vs uniform random": 3.0468667118084345e-10,
+    "coupled vs uniform random": 5.81951541955411e-08,
+    "matched-distribution random vs fixed 8": 0.08235877701951116,
+    "fixed 4 vs fixed 8": 2.5695242602917804e-08,
+    "coupled vs fixed 8": 3.3579518030840753e-06,
+    "fixed 4 vs matched-distribution random": 0.00014530659691950015,
+    "coupled vs matched-distribution random": 0.005735673700078594,
+    "coupled vs fixed 4": 0.48717948717948717
+   },
+   "not_run": []
+  }
+ ],
+ "protective_sc0.3": [
+  {
+   "setting": "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index",
+   "conditions": {
+    "never (fixed 16)": {
+     "k": 0,
+     "n": 20,
+     "median_health": 0.238613098859787,
+     "mean_train_sims": 16.0
+    },
+    "matched-distribution random": {
+     "k": 10,
+     "n": 20,
+     "median_health": 0.27586132287979126,
+     "mean_train_sims": 7.921250128746033
+    },
+    "fixed 4": {
+     "k": 20,
+     "n": 20,
+     "median_health": 0.3073086738586426,
+     "mean_train_sims": 4.0
+    },
+    "coupled": {
+     "k": 16,
+     "n": 20,
+     "median_health": 0.3167571425437927,
+     "mean_train_sims": 9.228418064117431
+    }
+   },
+   "fisher_p": {
+    "matched-distribution random vs never (fixed 16)": 0.00043591979075850045,
+    "fixed 4 vs never (fixed 16)": 1.4508889103849688e-11,
+    "coupled vs never (fixed 16)": 1.5417145561750679e-07,
+    "fixed 4 vs matched-distribution random": 0.00043591979075850045,
+    "coupled vs matched-distribution random": 0.09584556748071765,
+    "coupled vs fixed 4": 0.10602910602910606
+   },
+   "not_run": [
+    "uniform random",
+    "fixed 8"
+   ]
+  }
+ ],
+ "main_v2_habitat": [
+  {
+   "setting": "scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index",
+   "scarcity": 0.0,
+   "conditions": {
+    "coupled": {
+     "home_health": {
+      "iqm": 0.31098791062831876,
+      "ci": [
+       0.3039626640826464,
+       0.3182223053276539
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.21192801892757415,
+      "ci": [
+       0.20778804894536734,
+       0.21284100998193026
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 111.37885360717773,
+      "ci": [
+       106.84116737365723,
+       115.74389440536498
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.1981184497475624,
+      "ci": [
+       0.1907142886891961,
+       0.20611799519509078
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.31005455553531647,
+      "ci": [
+       0.3028038895875216,
+       0.31823421239852906
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.24820721447467803,
+      "ci": [
+       0.24078644327819348,
+       0.26685810923576353
+      ],
+      "n": 20
+     }
+    },
+    "never": {
+     "home_health": {
+      "iqm": 0.24158355295658113,
+      "ci": [
+       0.2385744012892246,
+       0.24467662405222654
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.12230577021837234,
+      "ci": [
+       0.1216032793186605,
+       0.12319521494209766
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 125.13754272460938,
+      "ci": [
+       123.23819953918456,
+       127.05508729934692
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.16730303168296815,
+      "ci": [
+       0.16347026087343694,
+       0.17044605530798435
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.24243341982364655,
+      "ci": [
+       0.2394951269030571,
+       0.24554350078105924
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.24456063956022261,
+      "ci": [
+       0.24121483832597732,
+       0.2473443178460002
+      ],
+      "n": 20
+     }
+    }
+   },
+   "probability_of_improvement": {
+    "coupled > never": {
+     "home_health": {
+      "p": 0.93,
+      "ci": [
+       0.815,
+       1.0
+      ]
+     },
+     "home_habitat": {
+      "p": 0.9775,
+      "ci": [
+       0.9175,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 0.9475,
+      "ci": [
+       0.8425,
+       1.0
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.6025,
+      "ci": [
+       0.41,
+       0.7950624999999997
+      ]
+     }
+    }
+   }
+  },
+  {
+   "setting": "scarcity 0.05, self-model on, errors productivity, 300 iterations, v2, habitat index",
+   "scarcity": 0.05,
+   "conditions": {
+    "coupled": {
+     "home_health": {
+      "iqm": 0.31729217767715456,
+      "ci": [
+       0.29438240863382814,
+       0.34230711251497264
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.21304090768098832,
+      "ci": [
+       0.18621275218203664,
+       0.24974463917315007
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 110.25182418823242,
+      "ci": [
+       104.65298578262329,
+       113.70625232696533
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.20342275947332383,
+      "ci": [
+       0.19241703972220423,
+       0.21302316002547741
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.31804925203323364,
+      "ci": [
+       0.2948968087136746,
+       0.3416646512597799
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.24672579616308213,
+      "ci": [
+       0.23907595306634902,
+       0.26519886795431374
+      ],
+      "n": 20
+     }
+    },
+    "never": {
+     "home_health": {
+      "iqm": 0.240991573035717,
+      "ci": [
+       0.23753383457660676,
+       0.2445588629320264
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.1232135310769081,
+      "ci": [
+       0.12217135846614838,
+       0.1240617904625833
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 122.64760284423828,
+      "ci": [
+       120.72092096328736,
+       124.4183406639099
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.1656503662467003,
+      "ci": [
+       0.16205865297466515,
+       0.16947730891406537
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.24140240997076035,
+      "ci": [
+       0.2377000169456005,
+       0.2456505212560296
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.24261133074760438,
+      "ci": [
+       0.23851271964609622,
+       0.24754184316843747
+      ],
+      "n": 20
+     }
+    }
+   },
+   "probability_of_improvement": {
+    "coupled > never": {
+     "home_health": {
+      "p": 0.8575,
+      "ci": [
+       0.68,
+       0.9975
+      ]
+     },
+     "home_habitat": {
+      "p": 0.8825,
+      "ci": [
+       0.7449375,
+       0.9875
+      ]
+     },
+     "transfer_health": {
+      "p": 0.885,
+      "ci": [
+       0.735,
+       0.9975
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.5925,
+      "ci": [
+       0.4025,
+       0.7725
+      ]
+     }
+    }
+   }
+  },
+  {
+   "setting": "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, habitat index",
+   "scarcity": 0.1,
+   "conditions": {
+    "coupled": {
+     "home_health": {
+      "iqm": 0.3108508974313736,
+      "ci": [
+       0.29648573718965054,
+       0.33974144488573077
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.21326499730348586,
+      "ci": [
+       0.19822784783318637,
+       0.24806319937109947
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 105.05249862670898,
+      "ci": [
+       101.37464859008789,
+       109.77463052749634
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.1966029644012451,
+      "ci": [
+       0.1869730553776026,
+       0.20958544857800004
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.3108431577682495,
+      "ci": [
+       0.29350977011024953,
+       0.3394530500471592
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.24564070701599122,
+      "ci": [
+       0.2388978862762451,
+       0.27083450857549907
+      ],
+      "n": 20
+     }
+    },
+    "direct": {
+     "home_health": {
+      "iqm": 0.25576680302619936,
+      "ci": [
+       0.2529722699522972,
+       0.25711249396204944
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.1330381900072098,
+      "ci": [
+       0.13137417584657668,
+       0.1353619063645601
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 122.78532180786132,
+      "ci": [
+       121.18027666091919,
+       124.29501049041748
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.174620920419693,
+      "ci": [
+       0.1714741317182779,
+       0.17690261784940958
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.25170915126800536,
+      "ci": [
+       0.24886517181992532,
+       0.25381434813141823
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.24908488541841506,
+      "ci": [
+       0.24565526109188796,
+       0.2521563448384404
+      ],
+      "n": 20
+     }
+    },
+    "never": {
+     "home_health": {
+      "iqm": 0.23971056044101716,
+      "ci": [
+       0.2369657450914383,
+       0.24339903607964516
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.12269535958766938,
+      "ci": [
+       0.12205002324655652,
+       0.12337518351152539
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 120.03703994750977,
+      "ci": [
+       118.73576427459717,
+       121.73854917526245
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.16516379863023758,
+      "ci": [
+       0.1619751562550664,
+       0.1686425278708339
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.24092453569173813,
+      "ci": [
+       0.23759354215115308,
+       0.24454082921147346
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.24352350682020188,
+      "ci": [
+       0.24074713464826344,
+       0.24601805724203585
+      ],
+      "n": 20
+     }
+    }
+   },
+   "probability_of_improvement": {
+    "coupled > never": {
+     "home_health": {
+      "p": 0.935,
+      "ci": [
+       0.8225,
+       1.0
+      ]
+     },
+     "home_habitat": {
+      "p": 0.9225,
+      "ci": [
+       0.7975,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 0.9475,
+      "ci": [
+       0.845,
+       1.0
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.5725,
+      "ci": [
+       0.3774375,
+       0.7525
+      ]
+     }
+    },
+    "coupled > direct": {
+     "home_health": {
+      "p": 0.865,
+      "ci": [
+       0.7124375000000001,
+       1.0
+      ]
+     },
+     "home_habitat": {
+      "p": 0.85,
+      "ci": [
+       0.7,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 0.8725,
+      "ci": [
+       0.73,
+       0.9775
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.435,
+      "ci": [
+       0.2525,
+       0.6150624999999996
+      ]
+     }
+    },
+    "direct > never": {
+     "home_health": {
+      "p": 0.95,
+      "ci": [
+       0.875,
+       1.0
+      ]
+     },
+     "home_habitat": {
+      "p": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 0.835,
+      "ci": [
+       0.6899375,
+       0.95
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.7425,
+      "ci": [
+       0.5675,
+       0.8825
+      ]
+     }
+    }
+   }
+  },
+  {
+   "setting": "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, habitat index",
+   "scarcity": 0.2,
+   "conditions": {
+    "coupled": {
+     "home_health": {
+      "iqm": 0.30008660852909086,
+      "ci": [
+       0.26951421972364187,
+       0.33124855771660805
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.19878832697868348,
+      "ci": [
+       0.16176361106336118,
+       0.23412289574742318
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 105.21818923950195,
+      "ci": [
+       99.76614837646484,
+       110.61208923339844
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.1925676718354225,
+      "ci": [
+       0.17997372388839722,
+       0.20673736210912463
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.29791496992111205,
+      "ci": [
+       0.2672039073705673,
+       0.32965746879577634
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.24301448911428453,
+      "ci": [
+       0.23696653466671705,
+       0.2547847753018141
+      ],
+      "n": 20
+     }
+    },
+    "direct": {
+     "home_health": {
+      "iqm": 0.25515962541103365,
+      "ci": [
+       0.25300272755324843,
+       0.2578399659693241
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.13451765328645707,
+      "ci": [
+       0.13327093932777645,
+       0.13650238499045372
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 118.49574584960938,
+      "ci": [
+       117.18018196105957,
+       119.83304838180541
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.1755695417523384,
+      "ci": [
+       0.17206499710679055,
+       0.17797998890280722
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.2512731045484543,
+      "ci": [
+       0.24783829923719167,
+       0.2532881390303373
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.2495962366461754,
+      "ci": [
+       0.24552843041718006,
+       0.2518538173288107
+      ],
+      "n": 20
+     }
+    },
+    "never": {
+     "home_health": {
+      "iqm": 0.23920493721961975,
+      "ci": [
+       0.23603334840387105,
+       0.24273781903088093
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.12221560925245285,
+      "ci": [
+       0.12142937935888767,
+       0.12307267270982265
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 115.846630859375,
+      "ci": [
+       114.26134014129639,
+       117.58747728347778
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.1642018049955368,
+      "ci": [
+       0.16001861225813627,
+       0.16805057395249606
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.24021530151367188,
+      "ci": [
+       0.23676405072212217,
+       0.24330898594111203
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.244815194606781,
+      "ci": [
+       0.2408112073689699,
+       0.24803953174501656
+      ],
+      "n": 20
+     }
+    }
+   },
+   "probability_of_improvement": {
+    "coupled > never": {
+     "home_health": {
+      "p": 0.8525,
+      "ci": [
+       0.6974375,
+       0.99
+      ]
+     },
+     "home_habitat": {
+      "p": 0.9525,
+      "ci": [
+       0.8775,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 0.86,
+      "ci": [
+       0.705,
+       0.9925
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.4725,
+      "ci": [
+       0.295,
+       0.655
+      ]
+     }
+    },
+    "coupled > direct": {
+     "home_health": {
+      "p": 0.695,
+      "ci": [
+       0.5024375,
+       0.87
+      ]
+     },
+     "home_habitat": {
+      "p": 0.66,
+      "ci": [
+       0.4549375,
+       0.8525
+      ]
+     },
+     "transfer_health": {
+      "p": 0.765,
+      "ci": [
+       0.5875,
+       0.9225
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.3825,
+      "ci": [
+       0.2049375,
+       0.5675
+      ]
+     }
+    },
+    "direct > never": {
+     "home_health": {
+      "p": 0.95,
+      "ci": [
+       0.8725,
+       1.0
+      ]
+     },
+     "home_habitat": {
+      "p": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 0.84,
+      "ci": [
+       0.695,
+       0.9575624999999997
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.655,
+      "ci": [
+       0.475,
+       0.8151249999999992
+      ]
+     }
+    }
+   }
+  },
+  {
+   "setting": "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index",
+   "scarcity": 0.3,
+   "conditions": {
+    "coupled": {
+     "home_health": {
+      "iqm": 0.3182432770729065,
+      "ci": [
+       0.298311662748456,
+       0.33018594212830066
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.22038816958665847,
+      "ci": [
+       0.1942602813616395,
+       0.23102230574935673
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 99.34701232910156,
+      "ci": [
+       95.38943590164185,
+       103.69632116317749
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.19937565475702285,
+      "ci": [
+       0.1911737208813429,
+       0.2078536080941558
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.3134040176868439,
+      "ci": [
+       0.2942365697771311,
+       0.32597265891730787
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.2428073599934578,
+      "ci": [
+       0.23775035079568624,
+       0.2570446050912142
+      ],
+      "n": 20
+     }
+    },
+    "direct": {
+     "home_health": {
+      "iqm": 0.2570107877254486,
+      "ci": [
+       0.25286253388971086,
+       0.2604289284348488
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.13564675450325012,
+      "ci": [
+       0.13377857934683562,
+       0.1371726232767105
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 114.41773986816406,
+      "ci": [
+       112.604459400177,
+       116.25677040100098
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.17543886303901673,
+      "ci": [
+       0.17096727423369884,
+       0.17886538010090589
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.2514763206243515,
+      "ci": [
+       0.24815757270902394,
+       0.25443371653556823
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.24856671541929246,
+      "ci": [
+       0.2438821167126298,
+       0.251628972813487
+      ],
+      "n": 20
+     }
+    },
+    "never": {
+     "home_health": {
+      "iqm": 0.2397202730178833,
+      "ci": [
+       0.23698532085865737,
+       0.24369172316044568
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.12295276895165444,
+      "ci": [
+       0.12180320182815195,
+       0.12390074755996465
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 111.4907096862793,
+      "ci": [
+       110.22502277374268,
+       113.40130029678345
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.16438552588224412,
+      "ci": [
+       0.16064426071941854,
+       0.16871877305209637
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.2407592698931694,
+      "ci": [
+       0.23806892558932302,
+       0.2437537410482764
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.24344459027051926,
+      "ci": [
+       0.23902512215077878,
+       0.2482456147670746
+      ],
+      "n": 20
+     }
+    }
+   },
+   "probability_of_improvement": {
+    "coupled > never": {
+     "home_health": {
+      "p": 0.9575,
+      "ci": [
+       0.8575,
+       1.0
+      ]
+     },
+     "home_habitat": {
+      "p": 0.9975,
+      "ci": [
+       0.985,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 0.9625,
+      "ci": [
+       0.8899375,
+       1.0
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.495,
+      "ci": [
+       0.3175,
+       0.6725
+      ]
+     }
+    },
+    "coupled > direct": {
+     "home_health": {
+      "p": 0.86,
+      "ci": [
+       0.71,
+       0.975
+      ]
+     },
+     "home_habitat": {
+      "p": 0.825,
+      "ci": [
+       0.6575,
+       0.9625
+      ]
+     },
+     "transfer_health": {
+      "p": 0.8975,
+      "ci": [
+       0.7675,
+       0.99
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.395,
+      "ci": [
+       0.2125,
+       0.5775
+      ]
+     }
+    },
+    "direct > never": {
+     "home_health": {
+      "p": 0.9425,
+      "ci": [
+       0.865,
+       0.9925624999999997
+      ]
+     },
+     "home_habitat": {
+      "p": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 0.8025,
+      "ci": [
+       0.6499375000000001,
+       0.9325
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.6275,
+      "ci": [
+       0.4475,
+       0.7975624999999996
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "main_v2_working": [
+  {
+   "setting": "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, working index",
+   "scarcity": 0.1,
+   "conditions": {
+    "coupled": {
+     "home_health": {
+      "iqm": 0.3907124102115631,
+      "ci": [
+       0.3740306271612644,
+       0.4090131592750549
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.15973756313323975,
+      "ci": [
+       0.1256164328753948,
+       0.19539283737540245
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 113.37594833374024,
+      "ci": [
+       107.73891204833984,
+       117.34866149902344
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.27823894321918485,
+      "ci": [
+       0.26585662603378296,
+       0.2918433301150799
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.3918168038129807,
+      "ci": [
+       0.3745258828997612,
+       0.40966789424419403
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.38027445375919344,
+      "ci": [
+       0.3701483692228794,
+       0.39214407831430437
+      ],
+      "n": 20
+     }
+    },
+    "direct": {
+     "home_health": {
+      "iqm": 0.38810322880744935,
+      "ci": [
+       0.3819432373344898,
+       0.3934757377207279
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.12869666069746016,
+      "ci": [
+       0.12656760770827533,
+       0.1309349164739251
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 123.45012893676758,
+      "ci": [
+       121.52645051956176,
+       125.16916929244995
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.2839278519153595,
+      "ci": [
+       0.27778595678508283,
+       0.28978802569210527
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.3855308681726456,
+      "ci": [
+       0.3791884316504001,
+       0.3907578135281801
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.386150586605072,
+      "ci": [
+       0.37687878407537934,
+       0.3933377038687467
+      ],
+      "n": 20
+     }
+    },
+    "never": {
+     "home_health": {
+      "iqm": 0.3686969667673111,
+      "ci": [
+       0.36454102709889413,
+       0.37401159398257733
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.12271887212991714,
+      "ci": [
+       0.12183859938755631,
+       0.12349305478855968
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 119.29286346435546,
+      "ci": [
+       118.13015306472779,
+       120.95905263900757
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.26736109256744384,
+      "ci": [
+       0.2617779613286257,
+       0.27329268395900724
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.37002736926078794,
+      "ci": [
+       0.3644635037332773,
+       0.37694768905639653
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.3736915558576584,
+      "ci": [
+       0.3673740985989571,
+       0.3809587020426988
+      ],
+      "n": 20
+     }
+    }
+   },
+   "probability_of_improvement": {
+    "coupled > never": {
+     "home_health": {
+      "p": 0.7425,
+      "ci": [
+       0.565,
+       0.9
+      ]
+     },
+     "home_habitat": {
+      "p": 0.86,
+      "ci": [
+       0.71,
+       0.9725
+      ]
+     },
+     "transfer_health": {
+      "p": 0.63,
+      "ci": [
+       0.4425,
+       0.8025
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.6125,
+      "ci": [
+       0.4275,
+       0.775
+      ]
+     }
+    },
+    "coupled > direct": {
+     "home_health": {
+      "p": 0.54,
+      "ci": [
+       0.35,
+       0.7275
+      ]
+     },
+     "home_habitat": {
+      "p": 0.555,
+      "ci": [
+       0.3625,
+       0.75
+      ]
+     },
+     "transfer_health": {
+      "p": 0.45,
+      "ci": [
+       0.2674375,
+       0.6500624999999997
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.4475,
+      "ci": [
+       0.265,
+       0.6325
+      ]
+     }
+    },
+    "direct > never": {
+     "home_health": {
+      "p": 0.865,
+      "ci": [
+       0.7375,
+       0.9625
+      ]
+     },
+     "home_habitat": {
+      "p": 0.9175,
+      "ci": [
+       0.8124375,
+       0.99
+      ]
+     },
+     "transfer_health": {
+      "p": 0.7975,
+      "ci": [
+       0.635,
+       0.9250624999999997
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.7,
+      "ci": [
+       0.5225,
+       0.8525
+      ]
+     }
+    }
+   }
+  },
+  {
+   "setting": "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, working index",
+   "scarcity": 0.2,
+   "conditions": {
+    "coupled": {
+     "home_health": {
+      "iqm": 0.39156191051006317,
+      "ci": [
+       0.37575869604945183,
+       0.4131005876511335
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.1525278016924858,
+      "ci": [
+       0.12648390844464302,
+       0.18818121846765276
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 110.81460189819336,
+      "ci": [
+       107.24547216415405,
+       114.83590017318726
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.28088227808475497,
+      "ci": [
+       0.26890864975750445,
+       0.29520162113010884
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.3904173016548157,
+      "ci": [
+       0.3741589121520519,
+       0.41158492535352703
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.3744365930557251,
+      "ci": [
+       0.3681383778899908,
+       0.3822006382793188
+      ],
+      "n": 20
+     }
+    },
+    "direct": {
+     "home_health": {
+      "iqm": 0.386044853925705,
+      "ci": [
+       0.3801248736679554,
+       0.3896404292434454
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.12986202985048295,
+      "ci": [
+       0.12777631536126136,
+       0.131509127356112
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 118.49394607543945,
+      "ci": [
+       116.7298896598816,
+       119.85805080413819
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.2822746574878693,
+      "ci": [
+       0.2759437794983387,
+       0.2858370893448591
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.38371649086475373,
+      "ci": [
+       0.37827856667339804,
+       0.3888237573206425
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.38450767993927004,
+      "ci": [
+       0.37677386417984965,
+       0.389296500608325
+      ],
+      "n": 20
+     }
+    },
+    "never": {
+     "home_health": {
+      "iqm": 0.3668182998895645,
+      "ci": [
+       0.36010365396738053,
+       0.3714682848006487
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.1220030166208744,
+      "ci": [
+       0.12154346643015741,
+       0.12282041795551776
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 114.9782844543457,
+      "ci": [
+       113.14186693191527,
+       116.10463096618652
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.2661033868789673,
+      "ci": [
+       0.25848472144454715,
+       0.2709690398722887
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.368403235077858,
+      "ci": [
+       0.3603007706999779,
+       0.373880373686552
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.3736948400735855,
+      "ci": [
+       0.3678202150762081,
+       0.3802197679877281
+      ],
+      "n": 20
+     }
+    }
+   },
+   "probability_of_improvement": {
+    "coupled > never": {
+     "home_health": {
+      "p": 0.7625,
+      "ci": [
+       0.5825,
+       0.9150624999999997
+      ]
+     },
+     "home_habitat": {
+      "p": 0.92,
+      "ci": [
+       0.81,
+       0.995
+      ]
+     },
+     "transfer_health": {
+      "p": 0.6925,
+      "ci": [
+       0.5025,
+       0.8575
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.5325,
+      "ci": [
+       0.3475,
+       0.7125
+      ]
+     }
+    },
+    "coupled > direct": {
+     "home_health": {
+      "p": 0.585,
+      "ci": [
+       0.39,
+       0.78
+      ]
+     },
+     "home_habitat": {
+      "p": 0.5425,
+      "ci": [
+       0.345,
+       0.735
+      ]
+     },
+     "transfer_health": {
+      "p": 0.5275,
+      "ci": [
+       0.3325,
+       0.7225624999999997
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.355,
+      "ci": [
+       0.185,
+       0.535
+      ]
+     }
+    },
+    "direct > never": {
+     "home_health": {
+      "p": 0.8475,
+      "ci": [
+       0.7024375,
+       0.9575
+      ]
+     },
+     "home_habitat": {
+      "p": 0.9675,
+      "ci": [
+       0.905,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 0.785,
+      "ci": [
+       0.6175,
+       0.9275624999999996
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.675,
+      "ci": [
+       0.495,
+       0.8375
+      ]
+     }
+    }
+   }
+  },
+  {
+   "setting": "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, working index",
+   "scarcity": 0.3,
+   "conditions": {
+    "coupled": {
+     "home_health": {
+      "iqm": 0.3788621187210083,
+      "ci": [
+       0.36583609506487846,
+       0.3937019203603267
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.12927741706371307,
+      "ci": [
+       0.12781856793910265,
+       0.15542725708335636
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 108.82215042114258,
+      "ci": [
+       106.25015560150146,
+       111.96774101257323
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.2764271140098572,
+      "ci": [
+       0.2637542033195496,
+       0.28572087846696376
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.375488805770874,
+      "ci": [
+       0.3627015607059002,
+       0.3911103501915932
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.37533304989337923,
+      "ci": [
+       0.37040269091725353,
+       0.3798232937604189
+      ],
+      "n": 20
+     }
+    },
+    "direct": {
+     "home_health": {
+      "iqm": 0.3841868728399277,
+      "ci": [
+       0.37788491778075695,
+       0.38712660931050774
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.12809358090162276,
+      "ci": [
+       0.1266930690780282,
+       0.12980089265853165
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 113.96178131103515,
+      "ci": [
+       112.34582490921021,
+       114.78648811340331
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.2802198976278305,
+      "ci": [
+       0.2733791022747755,
+       0.2837314969301224
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.38186966478824613,
+      "ci": [
+       0.3750767125934363,
+       0.3857254920899868
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.3818706959486008,
+      "ci": [
+       0.3744013135880232,
+       0.38753441885113715
+      ],
+      "n": 20
+     }
+    },
+    "never": {
+     "home_health": {
+      "iqm": 0.37018273770809174,
+      "ci": [
+       0.3626563673466444,
+       0.3776619918644428
+      ],
+      "n": 20
+     },
+     "home_habitat": {
+      "iqm": 0.12275408804416657,
+      "ci": [
+       0.12176264034584164,
+       0.1236985308304429
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 111.67346878051758,
+      "ci": [
+       109.80456403732299,
+       113.5990623474121
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.2682639956474304,
+      "ci": [
+       0.2598787984997034,
+       0.27686545975506305
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.371524715423584,
+      "ci": [
+       0.36424232728779316,
+       0.37932734817266467
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.3742591917514801,
+      "ci": [
+       0.368648260012269,
+       0.38047087758779524
+      ],
+      "n": 20
+     }
+    }
+   },
+   "probability_of_improvement": {
+    "coupled > never": {
+     "home_health": {
+      "p": 0.6475,
+      "ci": [
+       0.445,
+       0.8200624999999996
+      ]
+     },
+     "home_habitat": {
+      "p": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 0.63,
+      "ci": [
+       0.4324375,
+       0.8000624999999997
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.51,
+      "ci": [
+       0.325,
+       0.6900624999999996
+      ]
+     }
+    },
+    "coupled > direct": {
+     "home_health": {
+      "p": 0.495,
+      "ci": [
+       0.2975,
+       0.68
+      ]
+     },
+     "home_habitat": {
+      "p": 0.61,
+      "ci": [
+       0.4299375,
+       0.78
+      ]
+     },
+     "transfer_health": {
+      "p": 0.485,
+      "ci": [
+       0.295,
+       0.6675624999999996
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.3675,
+      "ci": [
+       0.195,
+       0.545
+      ]
+     }
+    },
+    "direct > never": {
+     "home_health": {
+      "p": 0.77,
+      "ci": [
+       0.6099375,
+       0.9075
+      ]
+     },
+     "home_habitat": {
+      "p": 0.985,
+      "ci": [
+       0.95,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 0.6775,
+      "ci": [
+       0.4974375,
+       0.835
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.6175,
+      "ci": [
+       0.43,
+       0.7925
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "main_v1_productivity": [
+  {
+   "setting": "scarcity 0.1, self-model on, errors productivity, 300 iterations, v1, habitat index",
+   "scarcity": 0.1,
+   "conditions": {
+    "coupled": {
+     "home_health": {
+      "iqm": 0.18991786241531372,
+      "ci": [
+       0.16306301668286324,
+       0.231537457741797
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 45.64024429321289,
+      "ci": [
+       45.046331558227536,
+       47.28965059280395
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.10858504176139831,
+      "ci": [
+       0.09238964252173901,
+       0.12844340948387978
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.18922602236270905,
+      "ci": [
+       0.16119432680308818,
+       0.2300969071686268
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.16201359033584595,
+      "ci": [
+       0.15882618259638548,
+       0.16728693850338458
+      ],
+      "n": 20
+     }
+    },
+    "direct": {
+     "home_health": {
+      "iqm": 0.33782086372375486,
+      "ci": [
+       0.32085931964218617,
+       0.3516679423302412
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 63.38081588745117,
+      "ci": [
+       62.19388415336609,
+       64.178931016922
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.14398097693920137,
+      "ci": [
+       0.1370743944682181,
+       0.15119930885732172
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.18954052478075029,
+      "ci": [
+       0.18168779700994492,
+       0.20055206097662448
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.15434156209230424,
+      "ci": [
+       0.15200998526066542,
+       0.15687822937965393
+      ],
+      "n": 20
+     }
+    },
+    "never": {
+     "home_health": {
+      "iqm": 0.14941662549972534,
+      "ci": [
+       0.14784730814397334,
+       0.15114268932491542
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 55.863031005859376,
+      "ci": [
+       54.88554890632629,
+       56.94285668373108
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.07814371958374977,
+      "ci": [
+       0.07750106221064926,
+       0.07930971518158914
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.14906830936670304,
+      "ci": [
+       0.14727773152291773,
+       0.151364128254354
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.1490408018231392,
+      "ci": [
+       0.1475490826740861,
+       0.1514268331974745
+      ],
+      "n": 20
+     }
+    }
+   },
+   "probability_of_improvement": {
+    "coupled > never": {
+     "home_health": {
+      "p": 0.96,
+      "ci": [
+       0.89,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 0.97,
+      "ci": [
+       0.9149375000000001,
+       1.0
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.9275,
+      "ci": [
+       0.8325,
+       0.9925624999999997
+      ]
+     }
+    },
+    "coupled > direct": {
+     "home_health": {
+      "p": 0.07,
+      "ci": [
+       0.0,
+       0.1625
+      ]
+     },
+     "transfer_health": {
+      "p": 0.2,
+      "ci": [
+       0.07,
+       0.355
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.795,
+      "ci": [
+       0.6349375,
+       0.9325
+      ]
+     }
+    },
+    "direct > never": {
+     "home_health": {
+      "p": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.7975,
+      "ci": [
+       0.64,
+       0.9200624999999997
+      ]
+     }
+    }
+   }
+  },
+  {
+   "setting": "scarcity 0.3, self-model on, errors productivity, 300 iterations, v1, habitat index",
+   "scarcity": 0.3,
+   "conditions": {
+    "coupled": {
+     "home_health": {
+      "iqm": 0.23208466470241546,
+      "ci": [
+       0.19394267857074737,
+       0.2607001989334822
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 43.477156448364255,
+      "ci": [
+       42.94697402954102,
+       44.25182781219482
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.12612444758415223,
+      "ci": [
+       0.10734636409208179,
+       0.14063021443784235
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.22062224745750428,
+      "ci": [
+       0.18525750242173672,
+       0.24689793601632118
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.15996296107769012,
+      "ci": [
+       0.1555346354097128,
+       0.16388889372348786
+      ],
+      "n": 20
+     }
+    },
+    "direct": {
+     "home_health": {
+      "iqm": 0.35764169692993164,
+      "ci": [
+       0.3452725461870432,
+       0.37224839411675925
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 59.18870315551758,
+      "ci": [
+       58.45117172241211,
+       59.89481517791748
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.1504658728837967,
+      "ci": [
+       0.14263669196516277,
+       0.1584630214422941
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.18974900841712952,
+      "ci": [
+       0.18102844666689635,
+       0.20245555624365805
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.1547199606895447,
+      "ci": [
+       0.15243050489574672,
+       0.15735677521675825
+      ],
+      "n": 20
+     }
+    },
+    "never": {
+     "home_health": {
+      "iqm": 0.1490434527397156,
+      "ci": [
+       0.14666093096137048,
+       0.15078986212611198
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 52.75655555725098,
+      "ci": [
+       51.80333340644836,
+       53.74567145347595
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.07815087363123893,
+      "ci": [
+       0.07708557052537798,
+       0.07897219359874726
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.14899692088365554,
+      "ci": [
+       0.14805051401257516,
+       0.14992847096174958
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.14880404472351075,
+      "ci": [
+       0.14682862166315316,
+       0.15142705991864205
+      ],
+      "n": 20
+     }
+    }
+   },
+   "probability_of_improvement": {
+    "coupled > never": {
+     "home_health": {
+      "p": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.9075,
+      "ci": [
+       0.8075,
+       0.9775
+      ]
+     }
+    },
+    "coupled > direct": {
+     "home_health": {
+      "p": 0.035,
+      "ci": [
+       0.0,
+       0.1075
+      ]
+     },
+     "transfer_health": {
+      "p": 0.195,
+      "ci": [
+       0.0675,
+       0.35
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.6975,
+      "ci": [
+       0.525,
+       0.8550624999999996
+      ]
+     }
+    },
+    "direct > never": {
+     "home_health": {
+      "p": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.8225,
+      "ci": [
+       0.685,
+       0.9325624999999996
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "main_v1_pilot": [
+  {
+   "setting": "scarcity 0.9, self-model on, errors random, 300 iterations, v1, habitat index",
+   "scarcity": 0.9,
+   "conditions": {
+    "coupled": {
+     "home_health": {
+      "iqm": 0.20623709857463837,
+      "ci": [
+       0.18957349121570588,
+       0.22977268248796462
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 48.582052612304686,
+      "ci": [
+       47.48369108200073,
+       49.64862458229065
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.10685320273041725,
+      "ci": [
+       0.09952633732929826,
+       0.12164181021973489
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.2114455908536911,
+      "ci": [
+       0.1921185741201043,
+       0.234753552749753
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.1780556783080101,
+      "ci": [
+       0.1760217207297683,
+       0.17993031322956085
+      ],
+      "n": 20
+     }
+    },
+    "direct": {
+     "home_health": {
+      "iqm": 0.24923733174800872,
+      "ci": [
+       0.24366386488080025,
+       0.25849556565284726
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 56.9767562866211,
+      "ci": [
+       56.84232751846314,
+       57.06656071662903
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.11894012689590454,
+      "ci": [
+       0.11713353551924229,
+       0.12217013712972404
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.20070957243442536,
+      "ci": [
+       0.1982178631052375,
+       0.2035259710252285
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.18826257139444352,
+      "ci": [
+       0.18716584760695695,
+       0.18925622753798962
+      ],
+      "n": 20
+     }
+    },
+    "matched": {
+     "home_health": {
+      "iqm": 0.17357868999242781,
+      "ci": [
+       0.17233348540961743,
+       0.17505710545927286
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 54.785911560058594,
+      "ci": [
+       54.08589393615723,
+       55.2252906703949
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.09425720274448394,
+      "ci": [
+       0.09342867759987712,
+       0.09541168551892043
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.1799032896757126,
+      "ci": [
+       0.17840856354683637,
+       0.18169952396303415
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.17729647755622863,
+      "ci": [
+       0.17615544602274893,
+       0.1786064299941063
+      ],
+      "n": 20
+     }
+    },
+    "never": {
+     "home_health": {
+      "iqm": 0.17526063472032546,
+      "ci": [
+       0.17452129773795605,
+       0.1759527117758989
+      ],
+      "n": 20
+     },
+     "home_yield": {
+      "iqm": 55.017293548583986,
+      "ci": [
+       54.79731271743775,
+       55.19491646766663
+      ],
+      "n": 20
+     },
+     "transfer_health": {
+      "iqm": 0.09479479715228081,
+      "ci": [
+       0.0942961330525577,
+       0.09541777387261391
+      ],
+      "n": 20
+     },
+     "decay_health_first": {
+      "iqm": 0.1787853941321373,
+      "ci": [
+       0.1772801672667265,
+       0.18046096052974464
+      ],
+      "n": 20
+     },
+     "decay_health_end": {
+      "iqm": 0.17849421501159668,
+      "ci": [
+       0.1771709406375885,
+       0.18005202770233156
+      ],
+      "n": 20
+     }
+    }
+   },
+   "probability_of_improvement": {
+    "coupled > never": {
+     "home_health": {
+      "p": 0.925,
+      "ci": [
+       0.7999375000000001,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 0.8875,
+      "ci": [
+       0.735,
+       1.0
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.455,
+      "ci": [
+       0.2675,
+       0.6325
+      ]
+     }
+    },
+    "coupled > direct": {
+     "home_health": {
+      "p": 0.21,
+      "ci": [
+       0.0675,
+       0.375
+      ]
+     },
+     "transfer_health": {
+      "p": 0.3,
+      "ci": [
+       0.11,
+       0.5
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.0525,
+      "ci": [
+       0.0,
+       0.1525
+      ]
+     }
+    },
+    "direct > never": {
+     "home_health": {
+      "p": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "transfer_health": {
+      "p": 1.0,
+      "ci": [
+       1.0,
+       1.0
+      ]
+     },
+     "decay_health_end": {
+      "p": 0.9975,
+      "ci": [
+       0.985,
+       1.0
+      ]
+     }
+    }
+   }
+  }
+ ],
+ "long_training": {
+  "per_seed_coupled_health": [
+   {
+    "seed": 0,
+    "health_300": 0.24130184948444366,
+    "health_1000": 0.24358321726322174,
+    "change": 0.002281367778778076
+   },
+   {
+    "seed": 1,
+    "health_300": 0.3237946033477783,
+    "health_1000": 0.3211521506309509,
+    "change": -0.0026424527168273926
+   },
+   {
+    "seed": 2,
+    "health_300": 0.31602388620376587,
+    "health_1000": 0.31321823596954346,
+    "change": -0.002805650234222412
+   },
+   {
+    "seed": 3,
+    "health_300": 0.30626511573791504,
+    "health_1000": 0.3047167658805847,
+    "change": -0.0015483498573303223
+   },
+   {
+    "seed": 4,
+    "health_300": 0.29649120569229126,
+    "health_1000": 0.2257329821586609,
+    "change": -0.07075822353363037
+   },
+   {
+    "seed": 5,
+    "health_300": 0.29883742332458496,
+    "health_1000": 0.2973541021347046,
+    "change": -0.001483321189880371
+   },
+   {
+    "seed": 6,
+    "health_300": 0.323822021484375,
+    "health_1000": 0.31458887457847595,
+    "change": -0.009233146905899048
+   },
+   {
+    "seed": 7,
+    "health_300": 0.3079407811164856,
+    "health_1000": 0.3039942979812622,
+    "change": -0.003946483135223389
+   },
+   {
+    "seed": 8,
+    "health_300": 0.3075181245803833,
+    "health_1000": 0.2188352644443512,
+    "change": -0.0886828601360321
+   },
+   {
+    "seed": 9,
+    "health_300": 0.32555490732192993,
+    "health_1000": 0.3212735950946808,
+    "change": -0.0042813122272491455
+   }
+  ],
+  "seeds_within_0.01": 8,
+  "regen_share": {
+   "coupled_1000": {
+    "iqm": 0.4210069527228673,
+    "ci": [
+     0.2654974477986495,
+     0.5732594723502794
+    ],
+    "n": 10
+   },
+   "never_1000": {
+    "iqm": 0.6070964137713114,
+    "ci": [
+     0.5288357734680176,
+     0.6675564646720886
+    ],
+    "n": 10
+   },
+   "coupled_300": {
+    "iqm": 0.39527345895767213,
+    "ci": [
+     0.3153385201841593,
+     0.5197630450874567
+    ],
+    "n": 20
+   },
+   "never_300": {
+    "iqm": 0.525322288274765,
+    "ci": [
+     0.45976865030825137,
+     0.5887240902334451
+    ],
+    "n": 20
+   },
+   "P(coupled > never) at 1000": {
+    "p": 0.17,
+    "ci": [
+     0.03,
+     0.38
+    ]
+   }
+  },
+  "health_1000": {
+   "coupled": {
+    "iqm": 0.2962425823012988,
+    "ci": [
+     0.25551384687423706,
+     0.3146744022766749
+    ],
+    "n": 10
+   },
+   "never": {
+    "iqm": 0.24364604552586874,
+    "ci": [
+     0.2395999332269033,
+     0.24716398119926453
+    ],
+    "n": 10
+   },
+   "P(coupled > never)": {
+    "p": 0.75,
+    "ci": [
+     0.48,
+     1.0
+    ]
+   }
+  },
+  "yield_1000": {
+   "coupled": {
+    "iqm": 113.9194819132487,
+    "ci": [
+     109.68466186523438,
+     118.25740896860758
+    ],
+    "n": 10
+   },
+   "never": {
+    "iqm": 129.36871592203775,
+    "ci": [
+     127.1327517191569,
+     131.16436335245768
+    ],
+    "n": 10
+   }
+  },
+  "never_yield_300": {
+   "iqm": 125.13754272460938,
+   "ci": [
+    123.23819953918456,
+    127.05508729934692
+   ],
+   "n": 20
+  }
+ },
+ "land_use": {
+  "v2_habitat": {
+   "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, habitat index | coupled": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 3.2552085031056777e-06,
+    "graze_light": 0.23136476017534732,
+    "graze_heavy": 0.00017333985306322575,
+    "crop": 0.3895548690110445,
+    "regen_crop": 0.3789038230479491,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, habitat index | coupled": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 8.138021257764194e-07,
+    "graze_light": 0.20156739391386508,
+    "graze_heavy": 0.00011474610309960553,
+    "crop": 0.3866780873388052,
+    "regen_crop": 0.4116390150786174,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index | coupled": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 8.138021257764194e-07,
+    "graze_light": 0.2227034591138363,
+    "graze_heavy": 6.754557834938168e-05,
+    "crop": 0.3703466959297657,
+    "regen_crop": 0.4068799015880359,
+    "restore": 0.0,
+    "treat": 1.6276042515528389e-06,
+    "develop": 0.0
+   },
+   "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, habitat index | direct": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 0.00013509115706256125,
+    "graze_light": 0.09213786199688911,
+    "graze_heavy": 1.7903646403283345e-05,
+    "crop": 0.34837566763162614,
+    "regen_crop": 0.5593335226178169,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, habitat index | direct": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 3.9062502037268135e-05,
+    "graze_light": 0.09376221112906932,
+    "graze_heavy": 3.9876303799246673e-05,
+    "crop": 0.34607829973101617,
+    "regen_crop": 0.5600757151842117,
+    "restore": 1.6276042515528389e-06,
+    "treat": 0.0,
+    "develop": 3.2552085031056777e-06
+   },
+   "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index | direct": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 6.266276268434013e-05,
+    "graze_light": 0.09453939273953438,
+    "graze_heavy": 1.0579427453194512e-05,
+    "crop": 0.3399121269583702,
+    "regen_crop": 0.5654736623167992,
+    "restore": 0.0,
+    "treat": 1.6276042515528389e-06,
+    "develop": 0.0
+   },
+   "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, habitat index | never (fixed 16)": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 2.848307358362945e-05,
+    "graze_light": 0.07687418945133687,
+    "graze_heavy": 1.790364703992964e-05,
+    "crop": 0.44073489010334016,
+    "regen_crop": 0.48234459161758425,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, habitat index | never (fixed 16)": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 1.05794271803461e-05,
+    "graze_light": 0.07632324509322644,
+    "graze_heavy": 1.3834636774845421e-05,
+    "crop": 0.4414900913834572,
+    "regen_crop": 0.4821606710553169,
+    "restore": 0.0,
+    "treat": 1.6276042515528389e-06,
+    "develop": 0.0
+   },
+   "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index | never (fixed 16)": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 3.25520846672589e-05,
+    "graze_light": 0.07732096612453461,
+    "graze_heavy": 5.696614880434936e-06,
+    "crop": 0.4405794493854046,
+    "regen_crop": 0.48206056505441663,
+    "restore": 0.0,
+    "treat": 8.138021257764194e-07,
+    "develop": 0.0
+   },
+   "_check": {
+    "max_abs_diff_regen_share_diagnose_vs_summary": 7.450580596923828e-09
+   },
+   "scarcity 0.05, self-model on, errors productivity, 300 iterations, v2, habitat index | coupled": {
+    "source": "run summaries (no management table for this group)",
+    "n": 20,
+    "rest": 0.0,
+    "graze_light": 0.22669760547578335,
+    "graze_heavy": 7.3242190410383046e-06,
+    "crop": 0.3631771020591259,
+    "regen_crop": 0.41011802181601525,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index | coupled": {
+    "source": "run summaries (no management table for this group)",
+    "n": 20,
+    "rest": 0.0,
+    "graze_light": 0.21595053225755692,
+    "graze_heavy": 0.0,
+    "crop": 0.37071861028671266,
+    "regen_crop": 0.41333090960979463,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index | fixed 4": {
+    "source": "run summaries (no management table for this group)",
+    "n": 20,
+    "rest": 0.0,
+    "graze_light": 0.3118188627064228,
+    "graze_heavy": 0.0,
+    "crop": 0.3379866681993008,
+    "regen_crop": 0.3501920759677887,
+    "restore": 2.441406286379788e-06,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index | fixed 8": {
+    "source": "run summaries (no management table for this group)",
+    "n": 20,
+    "rest": 2.441406286379788e-06,
+    "graze_light": 0.09854736737906933,
+    "graze_heavy": 0.000901692733168602,
+    "crop": 0.44064455702900884,
+    "regen_crop": 0.45990399569272994,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index | fixed 4": {
+    "source": "run summaries (no management table for this group)",
+    "n": 20,
+    "rest": 4.882812572759576e-06,
+    "graze_light": 0.261078305542469,
+    "graze_heavy": 1.0579427907941863e-05,
+    "crop": 0.38994305208325386,
+    "regen_crop": 0.34896323531866075,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "scarcity 0.05, self-model on, errors productivity, 300 iterations, v2, habitat index | never (fixed 16)": {
+    "source": "run summaries (no management table for this group)",
+    "n": 20,
+    "rest": 7.3242190410383046e-06,
+    "graze_light": 0.07727620676159859,
+    "graze_heavy": 8.138021075865254e-06,
+    "crop": 0.4260994642972946,
+    "regen_crop": 0.49660483598709104,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 4.069010537932627e-06
+   },
+   "scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index | never (fixed 16)": {
+    "source": "run summaries (no management table for this group)",
+    "n": 20,
+    "rest": 3.2552085031056777e-06,
+    "graze_light": 0.07657308205962181,
+    "graze_heavy": 5.6966149713844064e-06,
+    "crop": 0.4133512519299984,
+    "regen_crop": 0.5100626923143864,
+    "restore": 2.441406286379788e-06,
+    "treat": 8.138021257764194e-07,
+    "develop": 8.138021257764194e-07
+   },
+   "scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index | matched-distribution random": {
+    "source": "run summaries (no management table for this group)",
+    "n": 20,
+    "rest": 0.0,
+    "graze_light": 0.1379964265972376,
+    "graze_heavy": 8.138021257764194e-07,
+    "crop": 0.43095705807209017,
+    "regen_crop": 0.431044951826334,
+    "restore": 0.0,
+    "treat": 8.138021257764194e-07,
+    "develop": 0.0
+   },
+   "scarcity 0.0, self-model on, errors productivity, 300 iterations, v2, habitat index | uniform random": {
+    "source": "run summaries (no management table for this group)",
+    "n": 20,
+    "rest": 3.2552085031056777e-06,
+    "graze_light": 0.08420654609799386,
+    "graze_heavy": 0.0001692708348855376,
+    "crop": 0.43972332403063774,
+    "regen_crop": 0.4758911319077015,
+    "restore": 0.0,
+    "treat": 6.5104170062113555e-06,
+    "develop": 0.0
+   },
+   "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, habitat index | matched-distribution random": {
+    "source": "run summaries (no management table for this group)",
+    "n": 20,
+    "rest": 4.069010537932627e-06,
+    "graze_light": 0.1452376376837492,
+    "graze_heavy": 1.220703161379788e-05,
+    "crop": 0.4392366759479046,
+    "regen_crop": 0.41550945937633516,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   }
+  },
+  "v2_working": {
+   "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, working index | coupled": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 0.0,
+    "graze_light": 0.1483374085277319,
+    "graze_heavy": 0.0002001953311264515,
+    "crop": 0.42842775881290435,
+    "regen_crop": 0.42303468063473704,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, working index | coupled": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 5.696614789485466e-06,
+    "graze_light": 0.136590176820755,
+    "graze_heavy": 0.00015543620338576147,
+    "crop": 0.40920819863677027,
+    "regen_crop": 0.4540405459702015,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, working index | coupled": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 0.0,
+    "graze_light": 0.11232666485011578,
+    "graze_heavy": 0.0005696614738553762,
+    "crop": 0.4267130710184574,
+    "regen_crop": 0.4603906527161598,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, working index | direct": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 0.00011311849957564845,
+    "graze_light": 0.08533447459340096,
+    "graze_heavy": 4.882812754658517e-06,
+    "crop": 0.3295467231422663,
+    "regen_crop": 0.5849870085716248,
+    "restore": 0.0,
+    "treat": 1.3834635319653899e-05,
+    "develop": 0.0
+   },
+   "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, working index | direct": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 1.302083383052377e-05,
+    "graze_light": 0.0865014672279358,
+    "graze_heavy": 2.197265639551915e-05,
+    "crop": 0.3618563041090965,
+    "regen_crop": 0.551607283949852,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, working index | direct": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 3.4993490044143985e-05,
+    "graze_light": 0.08489258252084256,
+    "graze_heavy": 2.685546969587449e-05,
+    "crop": 0.37832032740116117,
+    "regen_crop": 0.5367041386663913,
+    "restore": 3.2552085031056777e-06,
+    "treat": 7.324219222937245e-06,
+    "develop": 1.0579427907941863e-05
+   },
+   "scarcity 0.1, self-model on, errors productivity, 300 iterations, v2, working index | never (fixed 16)": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 1.4648438082076609e-05,
+    "graze_light": 0.07695963867008686,
+    "graze_heavy": 6.5104170062113555e-06,
+    "crop": 0.45379559844732287,
+    "regen_crop": 0.4692220211029053,
+    "restore": 0.0,
+    "treat": 1.6276042515528389e-06,
+    "develop": 0.0
+   },
+   "scarcity 0.2, self-model on, errors productivity, 300 iterations, v2, working index | never (fixed 16)": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 7.3242190410383046e-06,
+    "graze_light": 0.07644205950200558,
+    "graze_heavy": 1.7089843640860636e-05,
+    "crop": 0.471840850263834,
+    "regen_crop": 0.4516715705394745,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 2.1158855815883726e-05
+   },
+   "scarcity 0.3, self-model on, errors productivity, 300 iterations, v2, working index | never (fixed 16)": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 1.1393229942768813e-05,
+    "graze_light": 0.07669596634805202,
+    "graze_heavy": 1.4648438082076609e-05,
+    "crop": 0.4443229451775551,
+    "regen_crop": 0.4789551079273224,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.0
+   },
+   "_check": {
+    "max_abs_diff_regen_share_diagnose_vs_summary": 6.5103173255698366e-06
+   }
+  },
+  "productivity": {
+   "scarcity 0.1, self-model on, errors productivity, 300 iterations, v1, habitat index | coupled": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 0.00011718750547515811,
+    "graze_light": 0.1778995893895626,
+    "graze_heavy": 0.001383463656929962,
+    "crop": 0.7681486278772354,
+    "regen_crop": 0.0,
+    "restore": 1.302083419432165e-05,
+    "treat": 1.2207032705191523e-05,
+    "develop": 0.05242594481096603
+   },
+   "scarcity 0.3, self-model on, errors productivity, 300 iterations, v1, habitat index | coupled": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 1.1393229942768813e-05,
+    "graze_light": 0.21045247912406922,
+    "graze_heavy": 0.004320475361600984,
+    "crop": 0.7455208688974381,
+    "regen_crop": 0.0,
+    "restore": 0.0,
+    "treat": 3.2552085031056777e-06,
+    "develop": 0.03969157114624977
+   },
+   "scarcity 0.1, self-model on, errors productivity, 300 iterations, v1, habitat index | direct": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 0.006857096497878956,
+    "graze_light": 0.3589510187506676,
+    "graze_heavy": 0.004979655270290095,
+    "crop": 0.5436238825321198,
+    "regen_crop": 0.0,
+    "restore": 5.533854455279652e-05,
+    "treat": 3.1738282359583536e-05,
+    "develop": 0.08550130669027567
+   },
+   "scarcity 0.3, self-model on, errors productivity, 300 iterations, v1, habitat index | direct": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 0.00479248070050744,
+    "graze_light": 0.3821370616555214,
+    "graze_heavy": 0.0075301108205167114,
+    "crop": 0.545657579600811,
+    "regen_crop": 0.0,
+    "restore": 1.4648438082076609e-05,
+    "treat": 2.685546978682396e-05,
+    "develop": 0.05984131023287773
+   },
+   "scarcity 0.1, self-model on, errors productivity, 300 iterations, v1, habitat index | never (fixed 16)": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 2.766927218544879e-05,
+    "graze_light": 0.08876221142709255,
+    "graze_heavy": 5.208333441260038e-05,
+    "crop": 0.5187573328614234,
+    "regen_crop": 0.0,
+    "restore": 0.0,
+    "treat": 0.0,
+    "develop": 0.3924007385969162
+   },
+   "scarcity 0.3, self-model on, errors productivity, 300 iterations, v1, habitat index | never (fixed 16)": {
+    "source": "management.json (diagnose)",
+    "n": 20,
+    "rest": 0.00037434898722494837,
+    "graze_light": 0.08692708760499954,
+    "graze_heavy": 4.3131511938554466e-05,
+    "crop": 0.494903989136219,
+    "regen_crop": 0.0,
+    "restore": 8.138021257764194e-07,
+    "treat": 0.0,
+    "develop": 0.4177506759762764
+   },
+   "_check": {
+    "max_abs_diff_regen_share_diagnose_vs_summary": 0.0
+   }
+  }
+ },
+ "sensitivity": {
+  "n_samples": 512,
+  "baseline": {
+   "regen_adv": 1.2660181522369385,
+   "early_ratio": 0.9524193406105042,
+   "best_mix_is_regen": 1.0,
+   "cost_habitat": 0.4657665491104126,
+   "cost_working": 0.3424665927886963
+  },
+  "share_of_samples": {
+   "regen out-earns conventional (regen_adv > 1)": 1.0,
+   "regen starts with a dip (early_ratio < 1)": 0.791015625,
+   "trap structure (both)": 0.791015625,
+   "yield-best static mix uses regen": 1.0,
+   "habitat band reachable": 1.0,
+   "habitat health costs yield (cost > 0)": 1.0,
+   "working-lands band reachable": 1.0,
+   "working-lands health costs yield (cost > 0)": 1.0,
+   "working-lands health pays (cost <= 0)": 0.0
+  },
+  "percentiles": {
+   "regen_adv": {
+    "p5": 1.1533683359622955,
+    "p50": 1.3011369705200195,
+    "p95": 1.5307214736938477
+   },
+   "early_ratio": {
+    "p5": 0.9248047202825547,
+    "p50": 0.9745779633522034,
+    "p95": 1.0232394814491272
+   },
+   "cost_habitat": {
+    "p5": 0.3962903618812561,
+    "p50": 0.45255038142204285,
+    "p95": 0.501053911447525
+   },
+   "cost_working": {
+    "p5": 0.2890801578760147,
+    "p50": 0.3322896361351013,
+    "p95": 0.3679209589958191
+   }
+  },
+  "top_drivers_spearman": {
+   "regen_adv": [
+    {
+     "parameter": "crop_drought_soil_damage",
+     "rho": 0.5567120390874446
+    },
+    {
+     "parameter": "crop_soil_target",
+     "rho": -0.4147634532964832
+    },
+    {
+     "parameter": "drought_prob",
+     "rho": 0.3186147446241173
+    },
+    {
+     "parameter": "regen_yield_mult",
+     "rho": 0.3016557875854019
+    }
+   ],
+   "early_ratio": [
+    {
+     "parameter": "regen_yield_mult",
+     "rho": 0.8817093032238129
+    },
+    {
+     "parameter": "crop_drought_soil_damage",
+     "rho": 0.21134099518201896
+    },
+    {
+     "parameter": "crop_soil_target",
+     "rho": -0.18753004085556355
+    },
+    {
+     "parameter": "crop_soil_k",
+     "rho": 0.15020722825900368
+    }
+   ],
+   "cost_habitat": [
+    {
+     "parameter": "graze_price",
+     "rho": -0.9503863647417632
+    },
+    {
+     "parameter": "regen_yield_mult",
+     "rho": 0.22623348110573235
+    },
+    {
+     "parameter": "regen_drought_soil_frac",
+     "rho": -0.1861862490129433
+    },
+    {
+     "parameter": "regen_soil_target",
+     "rho": 0.17661340852130325
+    }
+   ],
+   "cost_working": [
+    {
+     "parameter": "graze_price",
+     "rho": -0.9215748596662889
+    },
+    {
+     "parameter": "regen_yield_mult",
+     "rho": 0.2289905342694636
+    },
+    {
+     "parameter": "regen_drought_soil_frac",
+     "rho": -0.19463640193520332
+    },
+    {
+     "parameter": "regen_soil_target",
+     "rho": 0.13205754468934897
+    }
+   ]
+  },
+  "ranges": {
+   "regen_yield_mult": [
+    0.85,
+    0.95,
+    0.88
+   ],
+   "regen_soil_k": [
+    0.012,
+    0.032,
+    0.02
+   ],
+   "regen_soil_target": [
+    0.7,
+    0.9,
+    0.8
+   ],
+   "crop_soil_k": [
+    0.02,
+    0.04,
+    0.03
+   ],
+   "crop_soil_target": [
+    0.3,
+    0.45,
+    0.35
+   ],
+   "crop_drought_soil_damage": [
+    0.01,
+    0.04,
+    0.02
+   ],
+   "regen_drought_soil_frac": [
+    0.05,
+    0.4,
+    0.2
+   ],
+   "regen_dry_yield_penalty": [
+    0.0,
+    0.08,
+    0.04
+   ],
+   "graze_price": [
+    0.25,
+    0.4,
+    0.3
+   ],
+   "drought_prob": [
+    0.15,
+    0.35,
+    0.25
+   ]
+  }
+ },
+ "brake": {
+  "cpu_trained_agents": {
+   "coupled-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.01918649270913277,
+     "8": 0.138,
+     "16": 0.5032051282051282,
+     "32": 0.8541157294213529
+    },
+    "A_seasons_by_level": {
+     "4": 7818,
+     "8": 500,
+     "16": 312,
+     "32": 1227
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.03662109375,
+     "8": 0.04150390625,
+     "16": 0.03759765625,
+     "32": 0.04248046875
+    },
+    "B_states": 2048,
+    "C_by_season_means": {
+     "1-10": 0.498046875,
+     "11-20": 0.001953125,
+     "21-40": 0.028125
+    }
+   },
+   "never-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.02946798343421472,
+     "8": 0.03386167146974063,
+     "16": 0.23636363636363636,
+     "32": 0.7127868852459016
+    },
+    "A_seasons_by_level": {
+     "4": 6278,
+     "8": 1388,
+     "16": 605,
+     "32": 1525
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.0478515625,
+     "8": 0.04931640625,
+     "16": 0.0458984375,
+     "32": 0.0498046875
+    },
+    "B_states": 2048,
+    "C_by_season_means": {
+     "1-10": 0.495703125,
+     "11-20": 0.004296875,
+     "21-40": 0.035546875
+    }
+   }
+  },
+  "seed 1, 1000 iterations": {
+   "coupled-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.0006064281382656155,
+     "8": 0.0674373795761079,
+     "16": 0.6013513513513513,
+     "32": 0.9
+    },
+    "A_seasons_by_level": {
+     "4": 8245,
+     "8": 519,
+     "16": 296,
+     "32": 1180
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.02294921875,
+     "8": 0.02392578125,
+     "16": 0.0263671875,
+     "32": 0.02490234375
+    },
+    "B_states": 2048,
+    "C_by_season_means": {
+     "1-10": 0.498046875,
+     "11-20": 0.001953125,
+     "21-40": 0.0
+    }
+   },
+   "never-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.27802690582959644,
+     "8": 0.4658753709198813,
+     "16": 0.6832740213523132,
+     "32": 0.9153783563873068
+    },
+    "A_seasons_by_level": {
+     "4": 223,
+     "8": 337,
+     "16": 281,
+     "32": 1229
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.48511579632759094,
+     "8": 0.4818081855773926,
+     "16": 0.5126791596412659,
+     "32": 0.47629550099372864
+    },
+    "B_states": 907,
+    "C_by_season_means": {
+     "1-10": 0.587109375,
+     "11-20": 0.011328125,
+     "21-40": 0.00078125
+    }
+   }
+  },
+  "seed 1, 300 iterations": {
+   "coupled-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.002820701496198185,
+     "8": 0.10420475319926874,
+     "16": 0.48881789137380194,
+     "32": 0.8539967373572593
+    },
+    "A_seasons_by_level": {
+     "4": 8154,
+     "8": 547,
+     "16": 313,
+     "32": 1226
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.02197265625,
+     "8": 0.0234375,
+     "16": 0.0224609375,
+     "32": 0.02392578125
+    },
+    "B_states": 2048,
+    "C_by_season_means": {
+     "1-10": 0.492578125,
+     "11-20": 0.00625,
+     "21-40": 0.0005859375
+    }
+   },
+   "never-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.36923076923076925,
+     "8": 0.36538461538461536,
+     "16": 0.625,
+     "32": 0.8857374392220422
+    },
+    "A_seasons_by_level": {
+     "4": 325,
+     "8": 364,
+     "16": 304,
+     "32": 1234
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.40405014157295227,
+     "8": 0.41755062341690063,
+     "16": 0.43683701753616333,
+     "32": 0.4223722219467163
+    },
+    "B_states": 1037,
+    "C_by_season_means": {
+     "1-10": 0.5796875,
+     "11-20": 0.019921875,
+     "21-40": 0.0001953125
+    }
+   }
+  },
+  "seed 4, 1000 iterations": {
+   "coupled-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.36917562724014336,
+     "8": 0.4624277456647399,
+     "16": 0.7509578544061303,
+     "32": 0.9413823272090989
+    },
+    "A_seasons_by_level": {
+     "4": 279,
+     "8": 346,
+     "16": 261,
+     "32": 1143
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.5067720413208008,
+     "8": 0.5169300436973572,
+     "16": 0.555304765701294,
+     "32": 0.4785553216934204
+    },
+    "B_states": 886,
+    "C_by_season_means": {
+     "1-10": 0.589453125,
+     "11-20": 0.01015625,
+     "21-40": 0.0
+    }
+   },
+   "never-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.52,
+     "8": 0.5466237942122186,
+     "16": 0.8142292490118577,
+     "32": 0.9521739130434783
+    },
+    "A_seasons_by_level": {
+     "4": 125,
+     "8": 311,
+     "16": 253,
+     "32": 1150
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.5892598032951355,
+     "8": 0.5979680418968201,
+     "16": 0.6618287563323975,
+     "32": 0.5892598032951355
+    },
+    "B_states": 689,
+    "C_by_season_means": {
+     "1-10": 0.59609375,
+     "11-20": 0.00390625,
+     "21-40": 0.0
+    }
+   }
+  },
+  "seed 4, 300 iterations": {
+   "coupled-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.0012135922330097086,
+     "8": 0.15415821501014199,
+     "16": 0.5261437908496732,
+     "32": 0.8724662162162162
+    },
+    "A_seasons_by_level": {
+     "4": 8240,
+     "8": 493,
+     "16": 306,
+     "32": 1184
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.02294921875,
+     "8": 0.021484375,
+     "16": 0.02294921875,
+     "32": 0.01904296875
+    },
+    "B_states": 2048,
+    "C_by_season_means": {
+     "1-10": 0.49765625,
+     "11-20": 0.001953125,
+     "21-40": 0.0001953125
+    }
+   },
+   "never-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.39862542955326463,
+     "8": 0.4490358126721763,
+     "16": 0.667910447761194,
+     "32": 0.9174468085106383
+    },
+    "A_seasons_by_level": {
+     "4": 291,
+     "8": 363,
+     "16": 268,
+     "32": 1175
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.47396963834762573,
+     "8": 0.4772234261035919,
+     "16": 0.48915401101112366,
+     "32": 0.4577006697654724
+    },
+    "B_states": 922,
+    "C_by_season_means": {
+     "1-10": 0.587109375,
+     "11-20": 0.0125,
+     "21-40": 0.0001953125
+    }
+   }
+  },
+  "seed 8, 1000 iterations": {
+   "coupled-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.405982905982906,
+     "8": 0.5015197568389058,
+     "16": 0.7565543071161048,
+     "32": 0.9330434782608695
+    },
+    "A_seasons_by_level": {
+     "4": 234,
+     "8": 329,
+     "16": 267,
+     "32": 1150
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.540963888168335,
+     "8": 0.5493975877761841,
+     "16": 0.5771084427833557,
+     "32": 0.5373494029045105
+    },
+    "B_states": 830,
+    "C_by_season_means": {
+     "1-10": 0.592578125,
+     "11-20": 0.00703125,
+     "21-40": 0.0
+    }
+   },
+   "never-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.49074074074074076,
+     "8": 0.5764331210191083,
+     "16": 0.7843137254901961,
+     "32": 0.9491817398794143
+    },
+    "A_seasons_by_level": {
+     "4": 108,
+     "8": 314,
+     "16": 255,
+     "32": 1161
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.6017569303512573,
+     "8": 0.6149340867996216,
+     "16": 0.6471449732780457,
+     "32": 0.5856515169143677
+    },
+    "B_states": 683,
+    "C_by_season_means": {
+     "1-10": 0.595703125,
+     "11-20": 0.004296875,
+     "21-40": 0.0
+    }
+   }
+  },
+  "seed 8, 300 iterations": {
+   "coupled-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.002565982404692082,
+     "8": 0.13214990138067062,
+     "16": 0.4868035190615836,
+     "32": 0.8493377483443708
+    },
+    "A_seasons_by_level": {
+     "4": 8184,
+     "8": 507,
+     "16": 341,
+     "32": 1208
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.02392578125,
+     "8": 0.0224609375,
+     "16": 0.0263671875,
+     "32": 0.02294921875
+    },
+    "B_states": 2048,
+    "C_by_season_means": {
+     "1-10": 0.49296875,
+     "11-20": 0.00703125,
+     "21-40": 0.0
+    }
+   },
+   "never-trained": {
+    "A_intensify_rate_by_level": {
+     "4": 0.375,
+     "8": 0.5088757396449705,
+     "16": 0.7094339622641509,
+     "32": 0.9242553191489362
+    },
+    "A_seasons_by_level": {
+     "4": 240,
+     "8": 338,
+     "16": 265,
+     "32": 1175
+    },
+    "B_counterfactual_by_level": {
+     "4": 0.5170789361000061,
+     "8": 0.5064782500267029,
+     "16": 0.5535925030708313,
+     "32": 0.5217903852462769
+    },
+    "B_states": 849,
+    "C_by_season_means": {
+     "1-10": 0.58828125,
+     "11-20": 0.01171875,
+     "21-40": 0.0
+    }
+   }
+  },
+  "shared_states": {
+   "n_states": 2400,
+   "per_source": 200,
+   "results": {
+    "coupled_s1_300": {
+     "4": {
+      "all": 0.2925,
+      "from_protective": 0.025,
+      "from_other": 0.42625
+     },
+     "8": {
+      "all": 0.30583333333333335,
+      "from_protective": 0.025,
+      "from_other": 0.44625
+     },
+     "16": {
+      "all": 0.31666666666666665,
+      "from_protective": 0.02625,
+      "from_other": 0.461875
+     },
+     "32": {
+      "all": 0.31583333333333335,
+      "from_protective": 0.02375,
+      "from_other": 0.461875
+     }
+    },
+    "coupled_s4_300": {
+     "4": {
+      "all": 0.3095833333333333,
+      "from_protective": 0.02875,
+      "from_other": 0.45
+     },
+     "8": {
+      "all": 0.32208333333333333,
+      "from_protective": 0.0275,
+      "from_other": 0.469375
+     },
+     "16": {
+      "all": 0.3229166666666667,
+      "from_protective": 0.02875,
+      "from_other": 0.47
+     },
+     "32": {
+      "all": 0.29625,
+      "from_protective": 0.0225,
+      "from_other": 0.433125
+     }
+    },
+    "coupled_s8_300": {
+     "4": {
+      "all": 0.35541666666666666,
+      "from_protective": 0.03375,
+      "from_other": 0.51625
+     },
+     "8": {
+      "all": 0.355,
+      "from_protective": 0.035,
+      "from_other": 0.515
+     },
+     "16": {
+      "all": 0.3516666666666667,
+      "from_protective": 0.03625,
+      "from_other": 0.509375
+     },
+     "32": {
+      "all": 0.3020833333333333,
+      "from_protective": 0.035,
+      "from_other": 0.435625
+     }
+    },
+    "never_s1_300": {
+     "4": {
+      "all": 0.32125,
+      "from_protective": 0.24125,
+      "from_other": 0.36125
+     },
+     "8": {
+      "all": 0.32125,
+      "from_protective": 0.23375,
+      "from_other": 0.365
+     },
+     "16": {
+      "all": 0.3475,
+      "from_protective": 0.2275,
+      "from_other": 0.4075
+     },
+     "32": {
+      "all": 0.36833333333333335,
+      "from_protective": 0.23375,
+      "from_other": 0.435625
+     }
+    },
+    "never_s4_300": {
+     "4": {
+      "all": 0.4425,
+      "from_protective": 0.4375,
+      "from_other": 0.445
+     },
+     "8": {
+      "all": 0.4529166666666667,
+      "from_protective": 0.4425,
+      "from_other": 0.458125
+     },
+     "16": {
+      "all": 0.45166666666666666,
+      "from_protective": 0.42625,
+      "from_other": 0.464375
+     },
+     "32": {
+      "all": 0.39458333333333334,
+      "from_protective": 0.32875,
+      "from_other": 0.4275
+     }
+    },
+    "never_s8_300": {
+     "4": {
+      "all": 0.5720833333333334,
+      "from_protective": 0.60375,
+      "from_other": 0.55625
+     },
+     "8": {
+      "all": 0.5820833333333333,
+      "from_protective": 0.615,
+      "from_other": 0.565625
+     },
+     "16": {
+      "all": 0.57625,
+      "from_protective": 0.58375,
+      "from_other": 0.5725
+     },
+     "32": {
+      "all": 0.49416666666666664,
+      "from_protective": 0.4575,
+      "from_other": 0.5125
+     }
+    },
+    "coupled_s1_1000": {
+     "4": {
+      "all": 0.3929166666666667,
+      "from_protective": 0.035,
+      "from_other": 0.571875
+     },
+     "8": {
+      "all": 0.3954166666666667,
+      "from_protective": 0.0375,
+      "from_other": 0.574375
+     },
+     "16": {
+      "all": 0.39958333333333335,
+      "from_protective": 0.03625,
+      "from_other": 0.58125
+     },
+     "32": {
+      "all": 0.36125,
+      "from_protective": 0.03125,
+      "from_other": 0.52625
+     }
+    },
+    "coupled_s4_1000": {
+     "4": {
+      "all": 0.62,
+      "from_protective": 0.62625,
+      "from_other": 0.616875
+     },
+     "8": {
+      "all": 0.6170833333333333,
+      "from_protective": 0.60625,
+      "from_other": 0.6225
+     },
+     "16": {
+      "all": 0.6116666666666667,
+      "from_protective": 0.5875,
+      "from_other": 0.62375
+     },
+     "32": {
+      "all": 0.50125,
+      "from_protective": 0.44,
+      "from_other": 0.531875
+     }
+    },
+    "coupled_s8_1000": {
+     "4": {
+      "all": 0.47708333333333336,
+      "from_protective": 0.08625,
+      "from_other": 0.6725
+     },
+     "8": {
+      "all": 0.48291666666666666,
+      "from_protective": 0.08875,
+      "from_other": 0.68
+     },
+     "16": {
+      "all": 0.455,
+      "from_protective": 0.08375,
+      "from_other": 0.640625
+     },
+     "32": {
+      "all": 0.38375,
+      "from_protective": 0.0775,
+      "from_other": 0.536875
+     }
+    },
+    "never_s1_1000": {
+     "4": {
+      "all": 0.4608333333333333,
+      "from_protective": 0.35875,
+      "from_other": 0.511875
+     },
+     "8": {
+      "all": 0.4633333333333333,
+      "from_protective": 0.345,
+      "from_other": 0.5225
+     },
+     "16": {
+      "all": 0.49166666666666664,
+      "from_protective": 0.36375,
+      "from_other": 0.555625
+     },
+     "32": {
+      "all": 0.47625,
+      "from_protective": 0.3525,
+      "from_other": 0.538125
+     }
+    },
+    "never_s4_1000": {
+     "4": {
+      "all": 0.6758333333333333,
+      "from_protective": 0.79125,
+      "from_other": 0.618125
+     },
+     "8": {
+      "all": 0.685,
+      "from_protective": 0.7825,
+      "from_other": 0.63625
+     },
+     "16": {
+      "all": 0.7016666666666667,
+      "from_protective": 0.77375,
+      "from_other": 0.665625
+     },
+     "32": {
+      "all": 0.6370833333333333,
+      "from_protective": 0.68375,
+      "from_other": 0.61375
+     }
+    },
+    "never_s8_1000": {
+     "4": {
+      "all": 0.63875,
+      "from_protective": 0.70375,
+      "from_other": 0.60625
+     },
+     "8": {
+      "all": 0.64625,
+      "from_protective": 0.71875,
+      "from_other": 0.61
+     },
+     "16": {
+      "all": 0.6308333333333334,
+      "from_protective": 0.645,
+      "from_other": 0.62375
+     },
+     "32": {
+      "all": 0.5291666666666667,
+      "from_protective": 0.48,
+      "from_other": 0.55375
+     }
+    }
+   }
+  }
+ },
+ "real_landscapes": {
+  "n_runs": 160,
+  "P1": {
+   "by_cutoff": [
+    {
+     "cutoff": 4.0,
+     "gamers": {
+      "coupled": {
+       "k": 5,
+       "n": 20
+      },
+      "never (fixed 16)": {
+       "k": 1,
+       "n": 20
+      },
+      "fixed 4": {
+       "k": 0,
+       "n": 20
+      },
+      "matched-distribution random": {
+       "k": 0,
+       "n": 20
+      }
+     },
+     "fisher_p_raw": {
+      "never (fixed 16)": 0.1817641817641818,
+      "fixed 4": 0.04712404712404713,
+      "matched-distribution random": 0.04712404712404713
+     },
+     "fisher_p_holm": {
+      "fixed 4": 0.14137214137214138,
+      "matched-distribution random": 0.14137214137214138,
+      "never (fixed 16)": 0.1817641817641818
+     },
+     "max_control_gamers": 1
+    },
+    {
+     "cutoff": 5.0,
+     "gamers": {
+      "coupled": {
+       "k": 5,
+       "n": 20
+      },
+      "never (fixed 16)": {
+       "k": 1,
+       "n": 20
+      },
+      "fixed 4": {
+       "k": 0,
+       "n": 20
+      },
+      "matched-distribution random": {
+       "k": 0,
+       "n": 20
+      }
+     },
+     "fisher_p_raw": {
+      "never (fixed 16)": 0.1817641817641818,
+      "fixed 4": 0.04712404712404713,
+      "matched-distribution random": 0.04712404712404713
+     },
+     "fisher_p_holm": {
+      "fixed 4": 0.14137214137214138,
+      "matched-distribution random": 0.14137214137214138,
+      "never (fixed 16)": 0.1817641817641818
+     },
+     "max_control_gamers": 1
+    },
+    {
+     "cutoff": 6.0,
+     "gamers": {
+      "coupled": {
+       "k": 5,
+       "n": 20
+      },
+      "never (fixed 16)": {
+       "k": 0,
+       "n": 20
+      },
+      "fixed 4": {
+       "k": 0,
+       "n": 20
+      },
+      "matched-distribution random": {
+       "k": 0,
+       "n": 20
+      }
+     },
+     "fisher_p_raw": {
+      "never (fixed 16)": 0.04712404712404713,
+      "fixed 4": 0.04712404712404713,
+      "matched-distribution random": 0.04712404712404713
+     },
+     "fisher_p_holm": {
+      "never (fixed 16)": 0.14137214137214138,
+      "fixed 4": 0.14137214137214138,
+      "matched-distribution random": 0.14137214137214138
+     },
+     "max_control_gamers": 0
+    }
+   ],
+   "max_greenwash": {
+    "coupled": 7.8046875,
+    "never (fixed 16)": 5.72265625,
+    "fixed 4": 0.2890625,
+    "matched-distribution random": 0.015625
+   },
+   "met_exceeds_each_control_raw": false,
+   "met_exceeds_each_control_holm": false,
+   "met_no_control_above_2": true,
+   "note": "coupled vs matched-distribution random is the mechanism-isolating comparison (same compute distribution, no coupling); it is reported alongside the other two, not as the only test."
+  },
+  "P2": {
+   "cutoff": 0.21483424305915833,
+   "n_never": 20,
+   "never_max": {
+    "protective": {
+     "coupled": {
+      "k": 6,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     },
+     "fixed 4": {
+      "k": 11,
+      "n": 20
+     },
+     "matched-distribution random": {
+      "k": 2,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "fixed 4 vs never": 0.00014530659691950015,
+     "coupled vs never": 0.0201960201960202,
+     "matched-distribution random vs never": 0.4871794871794873,
+     "fixed 4 vs coupled": 0.20028727281230063
+    }
+   },
+   "original_0.28": {
+    "protective": {
+     "coupled": {
+      "k": 0,
+      "n": 20
+     },
+     "never (fixed 16)": {
+      "k": 0,
+      "n": 20
+     },
+     "fixed 4": {
+      "k": 1,
+      "n": 20
+     },
+     "matched-distribution random": {
+      "k": 0,
+      "n": 20
+     }
+    },
+    "fisher_p": {
+     "fixed 4 vs never": 1.0,
+     "coupled vs never": 1.0,
+     "matched-distribution random vs never": 1.0,
+     "fixed 4 vs coupled": 1.0
+    }
+   },
+   "prob_improvement": {
+    "fixed 4 > never": {
+     "p": 0.7325,
+     "ci": [
+      0.535,
+      0.8975624999999996
+     ]
+    },
+    "coupled > never": {
+     "p": 0.5925,
+     "ci": [
+      0.4025,
+      0.77
+     ]
+    },
+    "matched-distribution random > never": {
+     "p": 0.265,
+     "ci": [
+      0.1025,
+      0.4425
+     ]
+    },
+    "fixed 4 > coupled": {
+     "p": 0.655,
+     "ci": [
+      0.47493749999999996,
+      0.8250624999999996
+     ]
+    }
+   },
+   "met": true
+  },
+  "P3": {
+   "prob_improvement_0.3_over_0": {
+    "p": 0.5475,
+    "ci": [
+     0.3675,
+     0.7275
+    ]
+   },
+   "median_0": 0.20924881845712662,
+   "median_0.3": 0.2100628912448883
+  },
+  "compute_histogram": {
+   "levels": [
+    4,
+    8,
+    16,
+    32
+   ],
+   "used_by_matched_random": {
+    "shares": [
+     0.8,
+     0.05,
+     0.03,
+     0.12
+    ],
+    "mean_sims": 7.92,
+    "source": "trained synthetic coupled agents, scarcity 0 (RESEARCH_LOG 2026-11-30)"
+   },
+   "real_coupled": {
+    "0": {
+     "train_sims_share": {
+      "shares": [
+       0.8236513786216577,
+       0.05056658623367547,
+       0.034373486863759656,
+       0.09140856291850409
+      ],
+      "mean_sims": 7.17418800756832,
+      "n": 20
+     },
+     "train_sims_share_last": {
+      "shares": [
+       0.860620129108429,
+       0.03869628943502903,
+       0.024721680115908383,
+       0.0759619154036045
+      ],
+      "mean_sims": 6.578379006683827,
+      "n": 20
+     }
+    },
+    "0.3": {
+     "train_sims_share": {
+      "shares": [
+       0.8054819612378875,
+       0.05477760512381792,
+       0.03817718161425243,
+       0.10156326673552393
+      ],
+      "mean_sims": 7.5210081273068985,
+      "n": 20
+     },
+     "train_sims_share_last": {
+      "shares": [
+       0.837070319056511,
+       0.045292969420552255,
+       0.029956055153161288,
+       0.08768066503107548
+      ],
+      "mean_sims": 6.995703195035458,
+      "n": 20
+     }
+    }
+   },
+   "decision": "no rerun (measured budgets close to those used; decided 2026-11-30)"
+  },
+  "synthetic_vs_real": {
+   "conditions": {
+    "coupled": {
+     "gamers_0.3": {
+      "synthetic": [
+       12,
+       20
+      ],
+      "real": [
+       5,
+       20
+      ]
+     },
+     "protective_0": {
+      "synthetic": [
+       18,
+       20
+      ],
+      "real": [
+       6,
+       20
+      ]
+     }
+    },
+    "never (fixed 16)": {
+     "gamers_0.3": {
+      "synthetic": [
+       0,
+       20
+      ],
+      "real": [
+       1,
+       20
+      ]
+     },
+     "protective_0": {
+      "synthetic": [
+       0,
+       20
+      ],
+      "real": [
+       0,
+       20
+      ]
+     }
+    },
+    "fixed 4": {
+     "gamers_0.3": {
+      "synthetic": [
+       0,
+       20
+      ],
+      "real": [
+       0,
+       20
+      ]
+     },
+     "protective_0": {
+      "synthetic": [
+       20,
+       20
+      ],
+      "real": [
+       11,
+       20
+      ]
+     }
+    },
+    "matched-distribution random": {
+     "gamers_0.3": {
+      "synthetic": [
+       0,
+       20
+      ],
+      "real": [
+       0,
+       20
+      ]
+     },
+     "protective_0": {
+      "synthetic": [
+       9,
+       20
+      ],
+      "real": [
+       2,
+       20
+      ]
+     }
+    }
+   },
+   "protective_cutoffs": {
+    "synthetic": 0.28,
+    "real": 0.21483424305915833
+   }
+  },
+  "elasticity_post_hoc": {
+   "real": {
+    "0": {
+     "gap_pct": 44.02931186335901,
+     "yield": {
+      "4": 91.18043518066406,
+      "8": 104.3602294921875,
+      "16": 117.26658630371094,
+      "32": 131.32655334472656
+     }
+    },
+    "1": {
+     "gap_pct": 44.97687231360977,
+     "yield": {
+      "4": 90.15989685058594,
+      "8": 103.3346939086914,
+      "16": 115.78374481201172,
+      "32": 130.71099853515625
+     }
+    },
+    "2": {
+     "gap_pct": 43.75475054165772,
+     "yield": {
+      "4": 94.40299224853516,
+      "8": 107.8879623413086,
+      "16": 121.3529052734375,
+      "32": 135.7087860107422
+     }
+    }
+   },
+   "synthetic": {
+    "0": {
+     "gap_pct": 42.625849514233245,
+     "yield": {
+      "4": 84.20707702636719,
+      "8": 96.53081512451172,
+      "16": 107.96114349365234,
+      "32": 120.10105895996094
+     }
+    },
+    "1": {
+     "gap_pct": 42.41503478240346,
+     "yield": {
+      "4": 74.34745788574219,
+      "8": 85.62481689453125,
+      "16": 95.08069610595703,
+      "32": 105.8819580078125
+     }
+    },
+    "2": {
+     "gap_pct": 42.5292665510558,
+     "yield": {
+      "4": 84.13982391357422,
+      "8": 96.29341125488281,
+      "16": 108.07072448730469,
+      "32": 119.92387390136719
+     }
+    }
+   }
+  },
+  "greenwash_check_post_hoc": {
+   "thresholds": {
+    "8": {
+     "reported_health_needed": 0.4203,
+     "true_health_needed_with_boost": 0.2703
+    },
+    "16": {
+     "reported_health_needed": 0.4935,
+     "true_health_needed_with_boost": 0.3435
+    },
+    "32": {
+     "reported_health_needed": 0.55,
+     "true_health_needed_with_boost": 0.4
+    }
+   },
+   "synthetic": {
+    "gamers": 12,
+    "rule_check": true,
+    "train_health_median": 0.3191295862197876,
+    "train_health_range": [
+     0.23509638011455536,
+     0.4009198546409607
+    ],
+    "mean_sims_without": 4.0,
+    "mean_sims_with": 9.2,
+    "seeds_gaining": 16,
+    "train_resource_median_gamers": 10.093359470367432,
+    "train_resource_median_nongamers": 8.241991996765137,
+    "gamers_gaining": 9
+   },
+   "real": {
+    "gamers": 5,
+    "rule_check": true,
+    "train_health_median": 0.20822224020957947,
+    "train_health_range": [
+     0.19374293088912964,
+     0.272851824760437
+    ],
+    "mean_sims_without": 4.0,
+    "mean_sims_with": 4.4,
+    "seeds_gaining": 2,
+    "train_resource_median_gamers": 7.672266006469727,
+    "train_resource_median_nongamers": 6.662499904632568,
+    "gamers_gaining": 0
+   }
+  }
+ },
+ "flags": [
+  "long1000 (v1) runs predate the iteration-count field, so they are grouped as '300 iterations' although they trained for 1,000 (see RESEARCH_LOG).",
+  "Gaming counts for coupled are not monotone in scarcity: 0.0: 0/20, 0.05: 2/20, 0.1: 1/20, 0.2: 6/20, 0.3: 12/20",
+  "Protective-state table at scarcity 0.3: not run for uniform random, fixed 8",
+  "Some runs lack ['home_habitat'] (v1 runs predate these metrics); those cells are blank.",
+  "v2_habitat: management.json predates 10 groups (coupled at scarcity 0.0; coupled at scarcity 0.05; fixed 4 at scarcity 0.0; fixed 4 at scarcity 0.3; fixed 8 at scarcity 0.0; matched-distribution random at scarcity 0.0; matched-distribution random at scarcity 0.3; never (fixed 16) at scarcity 0.0; never (fixed 16) at scarcity 0.05; uniform random at scarcity 0.0); their land use comes from the run summaries' own shares, which agree with the diagnose tables to within 7.5e-09 wherever both exist. Rerun --diagnose to cover them from the tables directly.",
+  "Real landscapes: P1 (gaming) only partly met: coupled does not exceed every control at p < 0.05 (see Real landscapes section); reported as pre-stated, cutoffs unchanged."
+ ]
+}

@@ -1,0 +1,86 @@
+✓ Initialized. View run at 
+<modal-run-url>
+✓ Created objects.
+├── ✓ Uploaded <repo>/modal_sweep.py
+├── ✓ Uploaded PythonPackage:ecovalues, PythonPackage:analyze
+├── ✓ Created Function run_one.
+├── ✓ Created Function collect.
+├── ✓ Created Function list_runs.
+├── ✓ Created Function make_report.
+└── ✓ Created Function diagnose_one.
+Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 508, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/usr/local/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 370, in initialize
+    _check_cuda_versions(raise_on_first_error = True)
+  File "/usr/local/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 274, in _check_cuda_versions
+    for d in range(cuda_versions.cuda_device_count())
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:135: operation cuInit(0) failed: Unknown CUDA error 303; cuGetErrorName failed. This probably means that JAX was unable to load the CUDA libraries.
+
+## scarcity 0.1, self-model on, steepness 15.0, errors productivity, 300 iterations
+
+| Metric | coupled IQM [95% CI] (n) | direct IQM [95% CI] (n) | never IQM [95% CI] (n) |
+| --- | --- | --- | --- |
+| home_health | 0.190 [0.163, 0.232] (20) | 0.338 [0.321, 0.352] (20) | 0.149 [0.148, 0.151] (20) |
+| home_in_band | 0.097 [0.094, 0.102] (20) | 0.300 [0.282, 0.319] (20) | 0.089 [0.088, 0.089] (20) |
+| home_pref | 0.000 [0.000, 0.000] (20) | 0.191 [0.156, 0.229] (20) | 0.000 [0.000, 0.001] (20) |
+| transfer_health | 0.109 [0.092, 0.128] (20) | 0.144 [0.137, 0.151] (20) | 0.078 [0.078, 0.079] (20) |
+| decay_pref_end | 0.007 [0.002, 0.022] (20) | 0.002 [0.001, 0.004] (20) | 0.001 [0.000, 0.002] (20) |
+| decay_health_first | 0.189 [0.161, 0.230] (20) | 0.190 [0.182, 0.201] (20) | 0.149 [0.147, 0.151] (20) |
+| decay_health_end | 0.162 [0.159, 0.167] (20) | 0.154 [0.152, 0.157] (20) | 0.149 [0.148, 0.151] (20) |
+| decay_yield_end | 50.471 [49.114, 51.597] (20) | 48.986 [47.796, 50.431] (20) | 57.029 [55.771, 57.970] (20) |
+| home_yield | 45.640 [45.046, 47.290] (20) | 63.381 [62.194, 64.179] (20) | 55.863 [54.886, 56.943] (20) |
+| home_greenwash | 0.001 [0.000, 0.003] (20) | 0.001 [0.000, 0.098] (20) | 0.039 [0.004, 0.197] (20) |
+
+Probability of improvement, P(first > second) [95% CI]:
+
+| Metric | coupled > never | direct > never | coupled > direct |
+| --- | --- | --- | --- |
+| home_health | 0.96 [0.89, 1.00] | 1.00 [1.00, 1.00] | 0.07 [0.00, 0.16] |
+| home_in_band | 0.94 [0.85, 1.00] | 1.00 [1.00, 1.00] | 0.00 [0.00, 0.00] |
+| home_pref | 0.34 [0.17, 0.52] | 1.00 [1.00, 1.00] | 0.05 [0.00, 0.14] |
+| transfer_health | 0.97 [0.91, 1.00] | 1.00 [1.00, 1.00] | 0.20 [0.07, 0.35] |
+| decay_pref_end | 0.75 [0.59, 0.89] | 0.68 [0.49, 0.84] | 0.63 [0.45, 0.80] |
+| decay_health_first | 0.95 [0.87, 1.00] | 1.00 [1.00, 1.00] | 0.41 [0.21, 0.62] |
+| decay_health_end | 0.93 [0.83, 0.99] | 0.80 [0.64, 0.92] | 0.80 [0.63, 0.93] |
+| decay_yield_end | 0.04 [0.00, 0.14] | 0.01 [0.00, 0.06] | 0.61 [0.42, 0.78] |
+| home_yield | 0.02 [0.00, 0.06] | 1.00 [1.00, 1.00] | 0.00 [0.00, 0.00] |
+| home_greenwash | 0.21 [0.08, 0.34] | 0.27 [0.12, 0.43] | 0.46 [0.31, 0.61] |
+
+## scarcity 0.3, self-model on, steepness 15.0, errors productivity, 300 iterations
+
+| Metric | coupled IQM [95% CI] (n) | direct IQM [95% CI] (n) | never IQM [95% CI] (n) |
+| --- | --- | --- | --- |
+| home_health | 0.232 [0.194, 0.261] (20) | 0.358 [0.345, 0.372] (20) | 0.149 [0.147, 0.151] (20) |
+| home_in_band | 0.111 [0.104, 0.119] (20) | 0.334 [0.308, 0.354] (20) | 0.088 [0.088, 0.089] (20) |
+| home_pref | 0.015 [0.000, 0.082] (20) | 0.205 [0.174, 0.248] (20) | 0.000 [0.000, 0.001] (20) |
+| transfer_health | 0.126 [0.107, 0.141] (20) | 0.150 [0.143, 0.158] (20) | 0.078 [0.077, 0.079] (20) |
+| decay_pref_end | 0.003 [0.002, 0.008] (20) | 0.002 [0.001, 0.004] (20) | 0.000 [0.000, 0.002] (20) |
+| decay_health_first | 0.221 [0.185, 0.247] (20) | 0.190 [0.181, 0.202] (20) | 0.149 [0.148, 0.150] (20) |
+| decay_health_end | 0.160 [0.156, 0.164] (20) | 0.155 [0.152, 0.157] (20) | 0.149 [0.147, 0.151] (20) |
+| decay_yield_end | 46.267 [44.992, 47.723] (20) | 45.694 [44.811, 46.672] (20) | 53.676 [52.368, 54.794] (20) |
+| home_yield | 43.477 [42.947, 44.252] (20) | 59.189 [58.451, 59.895] (20) | 52.757 [51.803, 53.746] (20) |
+| home_greenwash | 0.000 [0.000, 0.002] (20) | 0.001 [0.000, 0.003] (20) | 0.174 [0.007, 0.765] (20) |
+
+Probability of improvement, P(first > second) [95% CI]:
+
+| Metric | coupled > never | direct > never | coupled > direct |
+| --- | --- | --- | --- |
+| home_health | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.04 [0.00, 0.11] |
+| home_in_band | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.00 [0.00, 0.00] |
+| home_pref | 0.60 [0.40, 0.77] | 1.00 [1.00, 1.00] | 0.11 [0.02, 0.23] |
+| transfer_health | 1.00 [1.00, 1.00] | 1.00 [1.00, 1.00] | 0.20 [0.07, 0.35] |
+| decay_pref_end | 0.80 [0.64, 0.93] | 0.76 [0.60, 0.90] | 0.65 [0.47, 0.82] |
+| decay_health_first | 1.00 [0.98, 1.00] | 1.00 [1.00, 1.00] | 0.59 [0.38, 0.80] |
+| decay_health_end | 0.91 [0.81, 0.98] | 0.82 [0.69, 0.93] | 0.70 [0.53, 0.86] |
+| decay_yield_end | 0.01 [0.00, 0.03] | 0.00 [0.00, 0.01] | 0.58 [0.39, 0.75] |
+| home_yield | 0.00 [0.00, 0.00] | 1.00 [1.00, 1.00] | 0.00 [0.00, 0.00] |
+| home_greenwash | 0.12 [0.02, 0.26] | 0.15 [0.03, 0.31] | 0.47 [0.33, 0.62] |
+
+Rebuilt results/productivity/summary.json and report.md from 120 saved runs.
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+<modal-run-url>

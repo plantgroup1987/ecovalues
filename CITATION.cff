@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Coupling an AI's Compute to Ecosystem Health Produces Gaming, Not Ecological Values"
+type: software
+authors:
+  - family-names: Arrington
+    given-names: Austin B.
+    affiliation: PLANT Group LLC
+license: MIT
+repository-code: "https://github.com/plantgroup1987/ecovalues"
+version: "1.0.0"
+keywords:
+  - reinforcement learning
+  - AI alignment
+  - reward hacking
+  - specification gaming
+  - monitoring, reporting and verification
+  - ecosystem services
+  - JAX
+abstract: >-
+  Code, results and figures for a study testing whether coupling a
+  tree-search reinforcement learning agent's planning compute to a measured
+  ecosystem-health index produces lasting ecological values. Coupled agents
+  learned to inflate the reported index (greenwashing) in proportion to the
+  incentive; the apparent habitat protection was reproduced by training at a
+  fixed low compute budget. A robustness check on landscapes built from public
+  geospatial data is included.
+# To add after the Zenodo archive is created: doi and date-released (and an ORCID if available).

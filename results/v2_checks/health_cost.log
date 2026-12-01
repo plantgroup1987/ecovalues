@@ -1,0 +1,3 @@
+graze 0.30  free: yield  105.4 health 0.39 in-band 0.10 | band: yield   89.7 health 0.47 in-band 0.20 | cost +14.9%
+graze 0.35  free: yield  111.4 health 0.37 in-band 0.10 | band: yield   95.0 health 0.48 in-band 0.15 | cost +14.7%
+graze 0.45  free: yield   95.3 health 0.46 in-band 0.18 | band: yield   95.8 health 0.53 in-band 0.44 | cost  -0.6%

@@ -1,0 +1,2 @@
+compute graze 0.30 scarcity 0.30  4:   84.2  8:   96.5  16:  108.0  32:  120.1   gap +35.89 (+42.6%)
+python elasticity.py --resource compute --preset   0.3  43.32s user 3.56s system 226% cpu 20.691 total

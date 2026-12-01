@@ -1,0 +1,56 @@
+{
+ "source": "USGS EAG fractional cover, Cheatgrass_2023Hist_PercentCover.tif (Dahal et al., ver. 4.0, July 2024), read directly; 255 = masked",
+ "raster": {
+  "crs": "EPSG:5070",
+  "res": [
+   30.0,
+   30.0
+  ],
+  "dtype": "uint8",
+  "nodata_tag": null,
+  "transform": [
+   30.0,
+   0.0,
+   -1097625.0000225715,
+   0.0,
+   -30.0,
+   2074424.9999910127
+  ]
+ },
+ "region": "rangeland_real",
+ "natural_class_parcels": 16313,
+ "with_unmasked_pixel": 15817,
+ "unexpected_values_101_254": 0,
+ "median_unmasked_pixel_share": 0.9686609686609686,
+ "crosscheck": {
+  "n": 15817,
+  "spearman": 0.561866343180006,
+  "p": 0.0,
+  "n_half_unmasked": 14587,
+  "spearman_half_unmasked": 0.5749527525398614,
+  "median_cover_pct": 6.694300518134715
+ },
+ "api_agreement": {
+  "parcels_compared": 15814,
+  "parcels_raster_valid_api_missing": 3,
+  "parcels_api_valid_raster_missing": 3,
+  "mean_max_abs_diff": 0.7018000000000022,
+  "mean_median_abs_diff": 0.011525599765572103,
+  "mean_share_within_0_5": 0.9997470595674719,
+  "mean_pearson": 0.9999329593942308,
+  "mean_spearman": 0.9999463354882442,
+  "valid_count_exact_share": 0.2815227014038194,
+  "valid_count_median_ratio_api_to_raster": 1.0,
+  "count_api_median": 712.0,
+  "count_api_range": [
+   676.0,
+   729.0
+  ],
+  "count_raster_pixels_in_parcel_median": 702.0,
+  "count_raster_pixels_in_parcel_range": [
+   676,
+   729
+  ],
+  "count_expected_800m_at_30m": 711.1
+ }
+}

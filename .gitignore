@@ -1,0 +1,24 @@
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# Downloaded public inputs (re-downloaded by prepare_landscapes.py; the USGS raster is ~1 GB)
+results/real_landscapes/raw/
+
+# Cheatgrass service data: private, not for release
+results/real_landscapes/cheatgrass_cache*.json
+results/real_landscapes/prefix_api/
+results/real_landscapes/*_cheatgrass.npz
+results/real_landscapes/cheatgrass_crosscheck_api.*
+results/real_landscapes/build*.log
+results/real_landscapes/v1/build*.log
+
+# Trained parameters and per-run records live on the Modal volume / Zenodo archive
+*_params.pkl
+results/*/runs/
+
+# Secrets
+.env
+*.env

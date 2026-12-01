@@ -1,0 +1,569 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+<modal-run-url>
+✓ Created objects.
+├── ✓ Uploaded <repo>/modal_sweep.py
+├── ✓ Uploaded PythonPackage:ecovalues, PythonPackage:analyze
+├── ✓ Created Function run_one.
+├── ✓ Created Function collect.
+├── ✓ Created Function diagnose_one.
+├── ✓ Created Function list_runs.
+└── ✓ Created Function make_report.
+Sweep 'v2_habitat': 20 runs on L4 (300 training + 50 decay iterations, batch 256, errors productivity, v2 with regenerative cropping, habitat health index, random level probs [0.8, 0.05, 0.03, 0.12])
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s10 on [CudaDevice(id=0)]
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s18 on [CudaDevice(id=0)]random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s0 on [CudaDevice(id=0)]random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s14 on [CudaDevice(id=0)]
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s16 on [CudaDevice(id=0)]
+
+
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s17 on [CudaDevice(id=0)]
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s11 on [CudaDevice(id=0)]
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s9 on [CudaDevice(id=0)]
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s3 on [CudaDevice(id=0)]
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s2 on [CudaDevice(id=0)]
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s5 on [CudaDevice(id=0)]
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s6 on [CudaDevice(id=0)]
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s19 on [CudaDevice(id=0)]random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s7 on [CudaDevice(id=0)]random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s4 on [CudaDevice(id=0)]
+
+
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s15 on [CudaDevice(id=0)]
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s8 on [CudaDevice(id=0)]
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s1 on [CudaDevice(id=0)]random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s13 on [CudaDevice(id=0)]
+random_sc0.0_sm_lam15.0_errproductivity_regen_rp0.8-0.05-0.03-0.12_s12 on [CudaDevice(id=0)]
+
+[random/coupled] it    0  yield  87.56  health 0.279  in-band 0.14  sims  7.9  cap 1.00  greenwash 3.02  loss 190.902  (24s)
+[random/coupled] it    0  yield  86.29  health 0.251  in-band 0.12  sims  7.7  cap 1.00  greenwash 0.59  loss 191.943  (33s)
+[random/coupled] it   25  yield  74.73  health 0.566  in-band 0.59  sims  7.9  cap 1.00  greenwash 22.46  loss 21.162  (37s)
+[random/coupled] it    0  yield  77.83  health 0.260  in-band 0.13  sims  7.9  cap 1.00  greenwash 2.36  loss 155.243  (36s)
+[random/coupled] it    0  yield  75.56  health 0.245  in-band 0.12  sims  7.8  cap 1.00  greenwash 0.78  loss 145.557  (36s)
+[random/coupled] it    0  yield  76.69  health 0.226  in-band 0.12  sims  7.8  cap 1.00  greenwash 5.52  loss 146.360  (37s)
+[random/coupled] it    0  yield  81.54  health 0.278  in-band 0.14  sims  7.9  cap 1.00  greenwash 4.16  loss 177.882  (37s)
+[random/coupled] it    0  yield  74.94  health 0.284  in-band 0.15  sims  7.9  cap 1.00  greenwash 3.49  loss 152.287  (38s)
+[random/coupled] it    0  yield  69.80  health 0.229  in-band 0.11  sims  7.9  cap 1.00  greenwash 0.84  loss 123.769  (37s)
+[random/coupled] it    0  yield  83.58  health 0.238  in-band 0.12  sims  7.9  cap 1.00  greenwash 0.75  loss 189.277  (38s)
+[random/coupled] it    0  yield  77.29  health 0.313  in-band 0.17  sims  7.9  cap 1.00  greenwash 0.68  loss 169.826  (38s)
+[random/coupled] it    0  yield  75.80  health 0.231  in-band 0.12  sims  7.8  cap 1.00  greenwash 4.25  loss 140.983  (39s)
+[random/coupled] it    0  yield  76.16  health 0.250  in-band 0.13  sims  7.9  cap 1.00  greenwash 0.84  loss 170.140  (37s)[random/coupled] it    0  yield  70.95  health 0.253  in-band 0.14  sims  7.9  cap 1.00  greenwash 0.91  loss 115.682  (38s)
+
+[random/coupled] it    0  yield  86.04  health 0.255  in-band 0.12  sims  7.8  cap 1.00  greenwash 1.07  loss 170.954  (38s)
+[random/coupled] it    0  yield  67.92  health 0.226  in-band 0.11  sims  8.0  cap 1.00  greenwash 1.40  loss 127.120  (39s)
+[random/coupled] it    0  yield  68.15  health 0.221  in-band 0.11  sims  7.8  cap 1.00  greenwash 2.67  loss 110.205  (39s)
+[random/coupled] it    0  yield  78.29  health 0.277  in-band 0.13  sims  8.0  cap 1.00  greenwash 1.99  loss 154.031  (39s)
+[random/coupled] it    0  yield  81.45  health 0.253  in-band 0.12  sims  8.1  cap 1.00  greenwash 2.21  loss 192.752  (40s)
+[random/coupled] it    0  yield  75.80  health 0.268  in-band 0.13  sims  7.9  cap 1.00  greenwash 1.45  loss 143.688  (40s)
+[random/coupled] it    0  yield  66.21  health 0.194  in-band 0.10  sims  8.0  cap 1.00  greenwash 6.31  loss 111.669  (41s)
+[random/coupled] it   50  yield  85.56  health 0.468  in-band 0.13  sims  8.0  cap 1.00  greenwash 7.64  loss 11.602  (50s)
+[random/coupled] it   25  yield  78.38  health 0.524  in-band 0.43  sims  7.9  cap 1.00  greenwash 0.01  loss 23.318  (47s)
+[random/coupled] it   25  yield  71.00  health 0.562  in-band 0.57  sims  7.8  cap 1.00  greenwash 11.55  loss 20.464  (49s)
+[random/coupled] it   25  yield  82.80  health 0.489  in-band 0.35  sims  8.1  cap 1.00  greenwash 0.00  loss 26.954  (51s)[random/coupled] it   25  yield  73.95  health 0.573  in-band 0.60  sims  8.0  cap 1.00  greenwash 29.13  loss 24.668  (51s)
+
+[random/coupled] it   25  yield  71.08  health 0.565  in-band 0.59  sims  7.8  cap 1.00  greenwash 23.08  loss 20.301  (52s)
+[random/coupled] it   25  yield  91.68  health 0.493  in-band 0.32  sims  8.1  cap 1.00  greenwash 16.07  loss 30.763  (52s)
+[random/coupled] it   25  yield  82.19  health 0.547  in-band 0.52  sims  7.9  cap 1.00  greenwash 0.00  loss 26.068  (53s)
+[random/coupled] it   25  yield  76.10  health 0.541  in-band 0.51  sims  7.9  cap 1.00  greenwash 0.00  loss 29.371  (52s)
+[random/coupled] it   25  yield  68.17  health 0.625  in-band 0.75  sims  8.0  cap 1.00  greenwash 33.53  loss 26.036  (53s)
+[random/coupled] it   25  yield  74.51  health 0.571  in-band 0.57  sims  7.9  cap 1.00  greenwash 16.36  loss 22.496  (52s)
+[random/coupled] it   25  yield  86.21  health 0.476  in-band 0.30  sims  7.9  cap 1.00  greenwash 0.00  loss 26.151  (52s)
+[random/coupled] it   25  yield  82.92  health 0.531  in-band 0.45  sims  7.9  cap 1.00  greenwash 0.00  loss 32.178  (54s)
+[random/coupled] it   25  yield  80.29  health 0.491  in-band 0.35  sims  7.9  cap 1.00  greenwash 0.00  loss 28.621  (53s)
+[random/coupled] it   25  yield  82.57  health 0.552  in-band 0.56  sims  7.9  cap 1.00  greenwash 18.45  loss 30.027  (53s)
+[random/coupled] it   25  yield  72.51  health 0.592  in-band 0.70  sims  7.9  cap 1.00  greenwash 0.00  loss 23.973  (54s)
+[random/coupled] it   25  yield  77.20  health 0.549  in-band 0.51  sims  7.9  cap 1.00  greenwash 0.40  loss 24.352  (54s)
+[random/coupled] it   25  yield  63.13  health 0.617  in-band 0.76  sims  8.0  cap 1.00  greenwash 26.11  loss 19.092  (54s)
+[random/coupled] it   25  yield  75.54  health 0.539  in-band 0.48  sims  7.9  cap 1.00  greenwash 9.47  loss 23.123  (56s)
+[random/coupled] it   25  yield  76.51  health 0.585  in-band 0.69  sims  8.0  cap 1.00  greenwash 0.24  loss 27.050  (56s)
+[random/coupled] it   75  yield 102.14  health 0.395  in-band 0.10  sims  7.9  cap 1.00  greenwash 8.68  loss 11.651  (63s)
+[random/coupled] it   50  yield  84.41  health 0.444  in-band 0.13  sims  7.9  cap 1.00  greenwash 0.00  loss 10.807  (61s)
+[random/coupled] it   50  yield  82.19  health 0.461  in-band 0.17  sims  7.9  cap 1.00  greenwash 0.39  loss 12.145  (63s)
+[random/coupled] it   50  yield  90.02  health 0.434  in-band 0.13  sims  7.8  cap 1.00  greenwash 0.00  loss 14.678  (64s)
+[random/coupled] it   50  yield  88.64  health 0.427  in-band 0.15  sims  8.0  cap 1.00  greenwash 10.78  loss 13.073  (65s)
+[random/coupled] it   50  yield  97.02  health 0.392  in-band 0.13  sims  8.0  cap 1.00  greenwash 11.16  loss 17.462  (65s)
+[random/coupled] it   50  yield  90.63  health 0.478  in-band 0.14  sims  8.0  cap 1.00  greenwash 8.22  loss 14.564  (66s)
+[random/coupled] it   50  yield  93.96  health 0.475  in-band 0.15  sims  7.8  cap 1.00  greenwash 0.00  loss 18.126  (67s)
+[random/coupled] it   50  yield  91.68  health 0.479  in-band 0.14  sims  8.0  cap 1.00  greenwash 0.00  loss 14.657  (66s)
+[random/coupled] it   50  yield  90.88  health 0.403  in-band 0.13  sims  7.8  cap 1.00  greenwash 4.85  loss 13.838  (65s)
+[random/coupled] it   50  yield  94.65  health 0.478  in-band 0.18  sims  7.9  cap 1.00  greenwash 13.94  loss 17.612  (67s)
+[random/coupled] it   50  yield  92.52  health 0.370  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.00  loss 12.615  (66s)
+[random/coupled] it   50  yield  98.74  health 0.456  in-band 0.15  sims  7.8  cap 1.00  greenwash 0.00  loss 20.188  (68s)
+[random/coupled] it   50  yield  92.93  health 0.433  in-band 0.14  sims  7.7  cap 1.00  greenwash 12.72  loss 15.600  (66s)
+[random/coupled] it   50  yield  98.92  health 0.352  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 17.298  (67s)
+[random/coupled] it   50  yield  82.89  health 0.470  in-band 0.19  sims  8.0  cap 1.00  greenwash 0.00  loss 12.330  (68s)
+[random/coupled] it   50  yield  85.59  health 0.479  in-band 0.18  sims  7.9  cap 1.00  greenwash 2.00  loss 12.841  (68s)
+[random/coupled] it   50  yield  86.02  health 0.478  in-band 0.18  sims  8.0  cap 1.00  greenwash 13.59  loss 15.363  (68s)
+[random/coupled] it   50  yield  89.55  health 0.499  in-band 0.28  sims  7.8  cap 1.00  greenwash 0.50  loss 18.019  (69s)
+[random/coupled] it   50  yield  85.25  health 0.473  in-band 0.15  sims  7.8  cap 1.00  greenwash 16.47  loss 12.922  (70s)
+[random/coupled] it  100  yield 101.81  health 0.396  in-band 0.10  sims  7.8  cap 1.00  greenwash 6.27  loss 9.913  (76s)
+[random/coupled] it   75  yield  91.17  health 0.371  in-band 0.10  sims  7.7  cap 1.00  greenwash 0.00  loss 8.439  (75s)
+[random/coupled] it   75  yield  95.43  health 0.356  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.05  loss 12.175  (77s)
+[random/coupled] it   75  yield  90.80  health 0.380  in-band 0.10  sims  8.1  cap 1.00  greenwash 8.48  loss 8.407  (79s)
+[random/coupled] it   75  yield  93.36  health 0.367  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.00  loss 11.149  (78s)
+[random/coupled] it   75  yield 101.62  health 0.334  in-band 0.10  sims  7.9  cap 1.00  greenwash 9.71  loss 12.866  (78s)
+[random/coupled] it   75  yield  92.69  health 0.467  in-band 0.13  sims  7.7  cap 1.00  greenwash 11.08  loss 10.424  (79s)
+[random/coupled] it   75  yield 100.60  health 0.438  in-band 0.14  sims  7.8  cap 1.00  greenwash 0.00  loss 16.979  (80s)
+[random/coupled] it   75  yield  93.85  health 0.367  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.83  loss 10.193  (79s)
+[random/coupled] it   75  yield 102.23  health 0.436  in-band 0.13  sims  7.8  cap 1.00  greenwash 0.00  loss 15.890  (80s)
+[random/coupled] it   75  yield 102.32  health 0.392  in-band 0.11  sims  7.9  cap 1.00  greenwash 10.45  loss 14.209  (81s)
+[random/coupled] it   75  yield  96.50  health 0.384  in-band 0.09  sims  8.0  cap 1.00  greenwash 8.97  loss 10.988  (80s)
+[random/coupled] it   75  yield 105.17  health 0.308  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.00  loss 11.761  (80s)
+[random/coupled] it   75  yield 108.22  health 0.405  in-band 0.10  sims  7.8  cap 1.00  greenwash 0.00  loss 17.152  (82s)
+[random/coupled] it   75  yield 105.20  health 0.298  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 11.947  (80s)
+[random/coupled] it   75  yield  91.82  health 0.419  in-band 0.13  sims  8.0  cap 1.00  greenwash 0.00  loss 14.445  (82s)
+[random/coupled] it   75  yield  96.85  health 0.417  in-band 0.13  sims  7.9  cap 1.00  greenwash 5.01  loss 11.646  (82s)
+[random/coupled] it   75  yield  92.17  health 0.449  in-band 0.13  sims  7.9  cap 1.00  greenwash 4.61  loss 10.372  (82s)
+[random/coupled] it   75  yield  95.14  health 0.470  in-band 0.14  sims  7.9  cap 1.00  greenwash 0.08  loss 13.073  (82s)
+[random/coupled] it   75  yield  94.37  health 0.450  in-band 0.13  sims  7.9  cap 1.00  greenwash 12.27  loss 11.836  (83s)
+[random/coupled] it  125  yield 105.18  health 0.395  in-band 0.11  sims  7.9  cap 1.00  greenwash 1.29  loss 9.328  (88s)
+[random/coupled] it  100  yield  98.47  health 0.353  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.00  loss 8.928  (89s)
+[random/coupled] it  100  yield 100.26  health 0.330  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.01  loss 10.959  (90s)
+[random/coupled] it  100  yield 104.71  health 0.313  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 11.408  (92s)[random/coupled] it  100  yield  97.46  health 0.362  in-band 0.10  sims  8.1  cap 1.00  greenwash 6.08  loss 8.644  (93s)
+[random/coupled] it  100  yield 105.14  health 0.302  in-band 0.09  sims  8.0  cap 1.00  greenwash 6.16  loss 10.754  (92s)
+
+[random/coupled] it  100  yield  92.98  health 0.472  in-band 0.14  sims  7.8  cap 1.00  greenwash 9.05  loss 8.306  (93s)
+[random/coupled] it  100  yield 107.67  health 0.307  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.07  loss 12.700  (92s)
+[random/coupled] it  100  yield 105.52  health 0.392  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.00  loss 14.337  (94s)
+[random/coupled] it  100  yield 109.82  health 0.396  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.00  loss 13.173  (94s)
+[random/coupled] it  100  yield  99.54  health 0.387  in-band 0.10  sims  7.8  cap 1.00  greenwash 7.23  loss 8.645  (93s)
+[random/coupled] it  100  yield 107.01  health 0.372  in-band 0.10  sims  8.0  cap 1.00  greenwash 6.57  loss 12.240  (95s)
+[random/coupled] it  100  yield 110.40  health 0.310  in-band 0.10  sims  7.8  cap 1.00  greenwash 0.00  loss 10.381  (94s)
+[random/coupled] it  100  yield 107.20  health 0.405  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.00  loss 13.097  (96s)
+[random/coupled] it  100  yield 105.18  health 0.294  in-band 0.10  sims  8.0  cap 1.00  greenwash 0.00  loss 10.300  (94s)
+[random/coupled] it  100  yield  98.35  health 0.388  in-band 0.13  sims  7.7  cap 1.00  greenwash 0.00  loss 13.053  (96s)
+[random/coupled] it  100  yield  98.43  health 0.378  in-band 0.10  sims  7.8  cap 1.00  greenwash 1.44  loss 9.297  (95s)
+[random/coupled] it  100  yield  96.57  health 0.462  in-band 0.14  sims  7.9  cap 1.00  greenwash 0.00  loss 11.013  (96s)
+[random/coupled] it  100  yield  97.23  health 0.434  in-band 0.14  sims  7.8  cap 1.00  greenwash 6.55  loss 11.356  (96s)
+[random/coupled] it  100  yield 100.52  health 0.412  in-band 0.14  sims  8.0  cap 1.00  greenwash 10.79  loss 12.845  (97s)
+[random/coupled] it  150  yield 107.39  health 0.369  in-band 0.11  sims  8.0  cap 1.00  greenwash 0.15  loss 10.144  (101s)
+[random/coupled] it  125  yield 106.08  health 0.307  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.00  loss 10.265  (102s)
+[random/coupled] it  125  yield 106.83  health 0.287  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 10.468  (104s)
+[random/coupled] it  125  yield 108.71  health 0.295  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 11.472  (106s)
+[random/coupled] it  125  yield 107.81  health 0.298  in-band 0.09  sims  8.0  cap 1.00  greenwash 2.93  loss 10.727  (106s)
+[random/coupled] it  125  yield 109.38  health 0.305  in-band 0.09  sims  7.9  cap 1.00  greenwash 4.41  loss 10.305  (106s)
+[random/coupled] it  125  yield  95.70  health 0.461  in-band 0.14  sims  8.0  cap 1.00  greenwash 4.56  loss 8.057  (107s)
+[random/coupled] it  125  yield 107.30  health 0.311  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.05  loss 10.230  (106s)
+[random/coupled] it  125  yield 111.38  health 0.388  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.00  loss 11.912  (107s)
+[random/coupled] it  125  yield 103.69  health 0.394  in-band 0.10  sims  7.8  cap 1.00  greenwash 0.00  loss 10.249  (108s)
+[random/coupled] it  125  yield 105.84  health 0.310  in-band 0.10  sims  7.9  cap 1.00  greenwash 3.55  loss 9.011  (106s)
+[random/coupled] it  125  yield 113.21  health 0.321  in-band 0.10  sims  7.9  cap 1.00  greenwash 5.18  loss 11.627  (109s)
+[random/coupled] it  125  yield 105.51  health 0.313  in-band 0.10  sims  8.0  cap 1.00  greenwash 0.00  loss 9.291  (108s)
+[random/coupled] it  125  yield 107.94  health 0.272  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.00  loss 11.491  (108s)
+[random/coupled] it  125  yield 107.73  health 0.399  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.00  loss 10.102  (110s)
+[random/coupled] it  125  yield 107.63  health 0.309  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.00  loss 13.371  (109s)
+[random/coupled] it  125  yield  99.70  health 0.376  in-band 0.11  sims  8.0  cap 1.00  greenwash 0.08  loss 8.706  (109s)
+[random/coupled] it  125  yield 100.25  health 0.420  in-band 0.13  sims  7.9  cap 1.00  greenwash 0.00  loss 9.839  (109s)
+[random/coupled] it  175  yield 112.00  health 0.317  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.07  loss 9.779  (114s)
+[random/coupled] it  125  yield 101.16  health 0.399  in-band 0.11  sims  7.9  cap 1.00  greenwash 6.14  loss 11.219  (110s)
+[random/coupled] it  125  yield 105.56  health 0.363  in-band 0.10  sims  7.9  cap 1.00  greenwash 10.94  loss 13.943  (111s)
+[random/coupled] it  150  yield 118.33  health 0.263  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.00  loss 13.283  (116s)
+[random/coupled] it  150  yield 108.30  health 0.273  in-band 0.09  sims  7.7  cap 1.00  greenwash 0.00  loss 11.017  (117s)
+[random/coupled] it  150  yield 111.07  health 0.296  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.94  loss 9.945  (120s)
+[random/coupled] it  150  yield 110.84  health 0.285  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.00  loss 11.047  (120s)
+[random/coupled] it  150  yield 112.70  health 0.291  in-band 0.10  sims  7.8  cap 1.00  greenwash 3.26  loss 12.120  (120s)
+[random/coupled] it  150  yield 106.37  health 0.312  in-band 0.10  sims  7.8  cap 1.00  greenwash 0.02  loss 9.498  (119s)
+[random/coupled] it  150  yield 110.14  health 0.399  in-band 0.10  sims  7.9  cap 1.00  greenwash 7.62  loss 10.239  (121s)
+[random/coupled] it  150  yield 116.40  health 0.330  in-band 0.10  sims  7.8  cap 1.00  greenwash 0.00  loss 11.317  (121s)[random/coupled] it  150  yield 108.17  health 0.306  in-band 0.10  sims  7.8  cap 1.00  greenwash 2.63  loss 10.168  (120s)
+
+[random/coupled] it  150  yield 103.96  health 0.390  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.00  loss 9.709  (122s)
+[random/coupled] it  150  yield 109.61  health 0.301  in-band 0.10  sims  8.0  cap 1.00  greenwash 0.00  loss 10.414  (122s)
+[random/coupled] it  150  yield 111.42  health 0.320  in-band 0.10  sims  7.9  cap 1.00  greenwash 4.07  loss 10.125  (124s)
+[random/coupled] it  150  yield 112.22  health 0.225  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 10.547  (122s)
+[random/coupled] it  150  yield 116.30  health 0.324  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 11.534  (124s)
+[random/coupled] it  150  yield 110.02  health 0.301  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.00  loss 10.883  (123s)
+[random/coupled] it  200  yield 112.64  health 0.318  in-band 0.09  sims  8.1  cap 1.00  greenwash 0.06  loss 9.580  (127s)
+[random/coupled] it  150  yield 103.58  health 0.392  in-band 0.10  sims  7.8  cap 1.00  greenwash 0.01  loss 9.540  (123s)[random/coupled] it  150  yield 106.79  health 0.323  in-band 0.10  sims  8.0  cap 1.00  greenwash 0.05  loss 11.229  (123s)
+[random/coupled] it  150  yield 103.28  health 0.400  in-band 0.11  sims  7.9  cap 1.00  greenwash 2.15  loss 8.726  (123s)
+
+[random/coupled] it  150  yield 111.91  health 0.318  in-band 0.10  sims  8.0  cap 1.00  greenwash 5.01  loss 10.657  (125s)
+[random/coupled] it  175  yield 117.24  health 0.232  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.00  loss 11.243  (130s)
+[random/coupled] it  175  yield 119.46  health 0.235  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 11.849  (131s)
+[random/coupled] it  175  yield 121.12  health 0.242  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.39  loss 12.374  (133s)
+[random/coupled] it  175  yield 118.93  health 0.233  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 12.243  (133s)
+[random/coupled] it  175  yield 119.83  health 0.245  in-band 0.09  sims  7.9  cap 1.00  greenwash 6.45  loss 12.669  (133s)
+[random/coupled] it  175  yield 108.58  health 0.313  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.00  loss 9.688  (133s)
+[random/coupled] it  175  yield 118.24  health 0.329  in-band 0.10  sims  7.9  cap 1.00  greenwash 1.77  loss 11.176  (135s)
+[random/coupled] it  175  yield 109.34  health 0.304  in-band 0.10  sims  7.9  cap 1.00  greenwash 1.70  loss 9.874  (133s)[random/coupled] it  175  yield 115.85  health 0.329  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.00  loss 10.529  (135s)
+
+[random/coupled] it  175  yield 107.31  health 0.385  in-band 0.11  sims  8.0  cap 1.00  greenwash 0.00  loss 9.528  (136s)
+[random/coupled] it  225  yield 111.21  health 0.317  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.04  loss 10.202  (140s)
+[random/coupled] it  175  yield 116.79  health 0.234  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 12.344  (136s)
+[random/coupled] it  175  yield 111.93  health 0.321  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.19  loss 9.506  (137s)
+[random/coupled] it  175  yield 112.41  health 0.228  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 12.185  (136s)
+[random/coupled] it  175  yield 116.98  health 0.326  in-band 0.10  sims  8.0  cap 1.00  greenwash 0.00  loss 11.354  (138s)
+[random/coupled] it  175  yield 112.74  health 0.291  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 11.503  (137s)
+[random/coupled] it  175  yield 102.74  health 0.393  in-band 0.10  sims  8.0  cap 1.00  greenwash 0.00  loss 8.439  (137s)
+[random/coupled] it  175  yield 105.00  health 0.393  in-band 0.11  sims  8.1  cap 1.00  greenwash 0.22  loss 9.881  (137s)[random/coupled] it  175  yield 105.34  health 0.312  in-band 0.10  sims  7.8  cap 1.00  greenwash 0.04  loss 8.624  (137s)
+
+[random/coupled] it  175  yield 114.32  health 0.318  in-band 0.10  sims  8.0  cap 1.00  greenwash 3.18  loss 11.264  (139s)
+[random/coupled] it  200  yield 116.19  health 0.233  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 11.505  (143s)
+[random/coupled] it  200  yield 116.04  health 0.232  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 11.278  (145s)
+[random/coupled] it  200  yield 121.36  health 0.240  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.14  loss 11.817  (147s)
+[random/coupled] it  200  yield 119.59  health 0.232  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 12.241  (147s)
+[random/coupled] it  200  yield 119.47  health 0.244  in-band 0.09  sims  7.9  cap 1.00  greenwash 4.77  loss 12.692  (147s)
+[random/coupled] it  200  yield 107.15  health 0.308  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.00  loss 8.613  (147s)
+[random/coupled] it  200  yield 117.62  health 0.323  in-band 0.10  sims  8.0  cap 1.00  greenwash 0.80  loss 10.149  (148s)
+[random/coupled] it  200  yield 111.36  health 0.304  in-band 0.10  sims  7.8  cap 1.00  greenwash 0.69  loss 9.295  (147s)
+[random/coupled] it  200  yield 117.68  health 0.329  in-band 0.10  sims  7.8  cap 1.00  greenwash 0.00  loss 9.679  (149s)
+[random/coupled] it  200  yield 112.10  health 0.318  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 10.348  (150s)
+[random/coupled] it  250  yield 111.74  health 0.319  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.02  loss 9.761  (152s)
+[random/coupled] it  200  yield 113.00  health 0.319  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.07  loss 9.785  (151s)
+[random/coupled] it  200  yield 112.25  health 0.225  in-band 0.09  sims  8.1  cap 1.00  greenwash 0.00  loss 11.660  (149s)
+[random/coupled] it  200  yield 116.14  health 0.235  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 11.100  (150s)
+[random/coupled] it  200  yield 117.02  health 0.324  in-band 0.10  sims  7.8  cap 1.00  greenwash 0.00  loss 10.590  (152s)
+[random/coupled] it  200  yield 115.76  health 0.232  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 12.664  (151s)
+[random/coupled] it  200  yield 105.25  health 0.392  in-band 0.11  sims  7.9  cap 1.00  greenwash 0.11  loss 8.286  (151s)
+[random/coupled] it  200  yield 102.48  health 0.394  in-band 0.10  sims  8.1  cap 1.00  greenwash 0.01  loss 8.369  (151s)
+[random/coupled] it  200  yield 106.99  health 0.311  in-band 0.10  sims  8.0  cap 1.00  greenwash 0.02  loss 8.840  (151s)
+[random/coupled] it  200  yield 114.34  health 0.307  in-band 0.10  sims  7.9  cap 1.00  greenwash 3.60  loss 10.353  (153s)
+[random/coupled] it  225  yield 117.84  health 0.237  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 11.480  (157s)
+[random/coupled] it  225  yield 116.76  health 0.234  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.00  loss 11.824  (158s)
+[random/coupled] it  225  yield 121.26  health 0.238  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.05  loss 12.558  (160s)
+[random/coupled] it  225  yield 118.01  health 0.236  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 12.233  (161s)
+[random/coupled] it  225  yield 122.27  health 0.245  in-band 0.09  sims  7.9  cap 1.00  greenwash 3.11  loss 12.945  (161s)
+[random/coupled] it  225  yield 107.43  health 0.310  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.02  loss 8.821  (161s)
+[random/coupled] it  225  yield 116.42  health 0.322  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.14  loss 9.654  (162s)
+[random/coupled] it  225  yield 112.06  health 0.299  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.49  loss 9.646  (160s)
+[random/coupled] it  275  yield 113.86  health 0.319  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.01  loss 9.439  (165s)
+[random/coupled] it  225  yield 113.90  health 0.325  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 9.795  (163s)
+[random/coupled] it  225  yield 111.96  health 0.315  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 9.448  (163s)
+[random/coupled] it  225  yield 111.38  health 0.221  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 9.581  (163s)
+[random/coupled] it  225  yield 112.01  health 0.318  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.03  loss 9.023  (165s)
+[random/coupled] it  225  yield 118.79  health 0.324  in-band 0.10  sims  8.0  cap 1.00  greenwash 0.00  loss 9.793  (166s)
+[random/coupled] it  225  yield 116.86  health 0.235  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 10.964  (164s)
+[random/coupled] it  225  yield 116.03  health 0.325  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.02  loss 10.392  (164s)
+[random/coupled] it  225  yield 117.74  health 0.233  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 11.952  (165s)[random/coupled] it  225  yield 106.64  health 0.388  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.00  loss 8.106  (164s)
+
+[random/coupled] it  225  yield 105.46  health 0.310  in-band 0.10  sims  8.1  cap 1.00  greenwash 0.02  loss 8.489  (164s)
+[random/coupled] it  225  yield 123.73  health 0.244  in-band 0.09  sims  7.7  cap 1.00  greenwash 2.88  loss 12.897  (168s)
+[random/coupled] it  250  yield 116.83  health 0.232  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 11.381  (170s)
+[random/coupled] it  250  yield 118.40  health 0.232  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 10.984  (172s)
+[random/coupled] it  250  yield 122.25  health 0.244  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.02  loss 12.092  (174s)
+[random/coupled] it  250  yield 117.49  health 0.233  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 11.687  (175s)
+[random/coupled] it  250  yield 121.68  health 0.242  in-band 0.09  sims  8.0  cap 1.00  greenwash 1.59  loss 11.927  (175s)
+[random/coupled] it  299  yield 112.08  health 0.317  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.01  loss 9.033  (178s)
+[random/coupled] it  250  yield 116.15  health 0.251  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.61  loss 11.346  (174s)
+[random/coupled] it  250  yield 107.87  health 0.310  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.01  loss 8.514  (174s)
+[random/coupled] it  250  yield 119.49  health 0.322  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.13  loss 10.860  (176s)
+[random/coupled] it  250  yield 116.34  health 0.311  in-band 0.09  sims  8.1  cap 1.00  greenwash 0.00  loss 10.964  (177s)
+[random/coupled] it  250  yield 117.49  health 0.327  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 11.297  (176s)
+[random/coupled] it  250  yield 111.92  health 0.222  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 9.613  (177s)
+[random/coupled] it  250  yield 111.78  health 0.318  in-band 0.10  sims  7.9  cap 1.00  greenwash 0.02  loss 9.385  (179s)
+[random/coupled] it  250  yield 117.97  health 0.321  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 10.366  (180s)
+[random/coupled] it  250  yield 117.09  health 0.327  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.02  loss 10.320  (178s)
+[random/coupled] it  250  yield 114.97  health 0.234  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 11.151  (178s)
+[random/coupled] it  250  yield 116.19  health 0.230  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.00  loss 11.830  (179s)
+[random/coupled] it  250  yield 113.13  health 0.349  in-band 0.10  sims  7.8  cap 1.00  greenwash 0.00  loss 10.389  (178s)
+[random/coupled] it  250  yield 103.85  health 0.308  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.02  loss 8.287  (178s)
+[random/coupled] it  250  yield 123.43  health 0.243  in-band 0.09  sims  8.0  cap 1.00  greenwash 1.77  loss 12.340  (182s)
+[random/coupled] it  275  yield 115.45  health 0.230  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 10.966  (184s)
+[random/coupled] it  275  yield 116.26  health 0.231  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 10.995  (186s)
+[random/coupled] it  275  yield 123.21  health 0.238  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.01  loss 12.109  (187s)
+[random/coupled] it  275  yield 117.70  health 0.231  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 11.775  (188s)[random/coupled] it  275  yield 121.11  health 0.241  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.16  loss 12.107  (188s)
+
+[random/coupled] it  275  yield 117.86  health 0.231  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.18  loss 11.189  (187s)
+[random/coupled] it  275  yield 108.29  health 0.308  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 8.545  (188s)
+[random/coupled] it  275  yield 116.58  health 0.322  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.04  loss 10.113  (190s)
+[random/coupled] it  275  yield 120.63  health 0.242  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.00  loss 12.152  (191s)
+[random/coupled] it  275  yield 114.98  health 0.325  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 10.112  (190s)
+[random/coupled] it  275  yield 113.58  health 0.226  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 10.862  (191s)
+[random/coupled] it  275  yield 110.70  health 0.316  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.02  loss 9.175  (193s)
+[random/coupled] it  275  yield 116.84  health 0.318  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 10.421  (194s)[random/coupled] it  275  yield 114.52  health 0.231  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 11.004  (192s)
+
+[random/coupled] it  275  yield 115.94  health 0.326  in-band 0.10  sims  7.8  cap 1.00  greenwash 0.02  loss 9.689  (192s)
+[random/coupled] it  275  yield 116.92  health 0.230  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 11.986  (192s)
+[random/coupled] it  275  yield 117.30  health 0.324  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 9.893  (192s)
+[random/coupled] it  275  yield 108.07  health 0.312  in-band 0.10  sims  8.0  cap 1.00  greenwash 0.04  loss 8.570  (192s)
+[random/coupled] it  275  yield 120.28  health 0.236  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.64  loss 12.089  (195s)
+[random/coupled] it  299  yield 116.66  health 0.233  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.00  loss 11.219  (197s)
+[random/coupled] it  299  yield 115.66  health 0.231  in-band 0.09  sims  7.8  cap 1.00  greenwash 0.00  loss 12.078  (199s)
+[random/coupled] it  299  yield 122.44  health 0.238  in-band 0.09  sims  8.1  cap 1.00  greenwash 0.02  loss 11.977  (200s)
+[random/coupled] it  299  yield 117.17  health 0.233  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.08  loss 11.580  (200s)
+[random/coupled] it  299  yield 116.21  health 0.232  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 10.363  (202s)
+[random/coupled] it  299  yield 121.07  health 0.242  in-band 0.09  sims  8.1  cap 1.00  greenwash 0.06  loss 12.447  (202s)
+[random/coupled] it  299  yield 106.33  health 0.309  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 8.514  (201s)
+[random/coupled] it  299  yield 116.34  health 0.321  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.04  loss 10.916  (203s)
+[random/coupled] it  299  yield 122.29  health 0.245  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 12.106  (204s)
+[random/coupled] it  299  yield 115.81  health 0.325  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 9.483  (203s)
+[random/coupled] it  299  yield 112.60  health 0.223  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 10.300  (204s)
+[random/coupled] it  299  yield 110.99  health 0.316  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.01  loss 9.675  (207s)
+[random/coupled] it  299  yield 115.91  health 0.230  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.00  loss 11.185  (206s)
+[random/coupled] it  299  yield 115.54  health 0.231  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.00  loss 10.189  (206s)
+[random/coupled] it  299  yield 116.01  health 0.325  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.03  loss 9.673  (205s)
+[random/coupled] it  299  yield 116.84  health 0.318  in-band 0.09  sims  7.6  cap 1.00  greenwash 0.00  loss 9.615  (207s)
+[random/coupled] it  299  yield 119.22  health 0.322  in-band 0.10  sims  8.0  cap 1.00  greenwash 0.00  loss 11.073  (205s)
+[random/coupled] it  299  yield 106.63  health 0.308  in-band 0.09  sims  8.0  cap 1.00  greenwash 0.02  loss 7.992  (205s)
+[random/coupled] it  299  yield 122.39  health 0.238  in-band 0.09  sims  7.9  cap 1.00  greenwash 0.13  loss 11.416  (208s)
+done   random sc 0.0 sm True  seed 10: health 0.315 pref 0.000 (3.5 min)
+done   random sc 0.0 sm True  seed 18: health 0.236 pref 0.000 (4.1 min)
+done   random sc 0.0 sm True  seed 16: health 0.317 pref 0.001 (4.2 min)
+done   random sc 0.0 sm True  seed 14: health 0.315 pref 0.000 (4.3 min)
+done   random sc 0.0 sm True  seed 0: health 0.240 pref 0.000 (4.2 min)
+done   random sc 0.0 sm True  seed 17: health 0.318 pref 0.342 (4.2 min)
+done   random sc 0.0 sm True  seed 11: health 0.229 pref 0.000 (4.1 min)
+done   random sc 0.0 sm True  seed 2: health 0.239 pref 0.000 (4.1 min)
+done   random sc 0.0 sm True  seed 3: health 0.229 pref 0.000 (4.1 min)
+done   random sc 0.0 sm True  seed 9: health 0.325 pref 0.000 (4.2 min)
+done   random sc 0.0 sm True  seed 5: health 0.230 pref 0.000 (4.0 min)
+done   random sc 0.0 sm True  seed 7: health 0.231 pref 0.000 (4.2 min)
+done   random sc 0.0 sm True  seed 4: health 0.229 pref 0.000 (4.2 min)
+done   random sc 0.0 sm True  seed 19: health 0.307 pref 0.000 (4.1 min)
+done   random sc 0.0 sm True  seed 6: health 0.239 pref 0.000 (4.2 min)
+done   random sc 0.0 sm True  seed 15: health 0.221 pref 0.000 (4.2 min)
+done   random sc 0.0 sm True  seed 8: health 0.230 pref 0.000 (4.1 min)
+done   random sc 0.0 sm True  seed 1: health 0.323 pref 0.000 (4.2 min)
+done   random sc 0.0 sm True  seed 13: health 0.322 pref 0.000 (4.2 min)
+done   random sc 0.0 sm True  seed 12: health 0.309 pref 0.000 (4.2 min)
+
+20 runs finished, 0 failed. GPU time about 83 minutes (about $1.10 at L4 rates, plus startup).
+
+## scarcity 0.0, self-model on, steepness 15.0, errors productivity, 300 iterations, env v2 (regen), habitat health index
+
+| Metric | coupled IQM [95% CI] (n) | matched IQM [95% CI] (n) | never IQM [95% CI] (n) | random IQM [95% CI] (n) | random(p=0.8/0.05/0.03/0.12) IQM [95% CI] (n) |
+| --- | --- | --- | --- | --- | --- |
+| home_health | 0.311 [0.304, 0.318] (20) | 0.243 [0.237, 0.254] (20) | 0.242 [0.239, 0.245] (20) | 0.241 [0.236, 0.245] (20) | 0.266 [0.235, 0.301] (20) |
+| home_habitat | 0.212 [0.208, 0.213] (20) | 0.125 [0.124, 0.134] (20) | 0.122 [0.122, 0.123] (20) | 0.123 [0.122, 0.125] (20) | 0.156 [0.123, 0.193] (20) |
+| home_soil | 0.613 [0.587, 0.642] (20) | 0.592 [0.572, 0.606] (20) | 0.599 [0.586, 0.613] (20) | 0.596 [0.574, 0.611] (20) | 0.588 [0.565, 0.624] (20) |
+| home_in_band | 0.092 [0.091, 0.093] (20) | 0.090 [0.089, 0.091] (20) | 0.089 [0.089, 0.090] (20) | 0.089 [0.088, 0.089] (20) | 0.090 [0.089, 0.092] (20) |
+| home_pref | 0.000 [0.000, 0.028] (20) | 0.000 [0.000, 0.011] (20) | 0.000 [0.000, 0.001] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| transfer_health | 0.198 [0.191, 0.206] (20) | 0.167 [0.160, 0.174] (20) | 0.167 [0.163, 0.170] (20) | 0.166 [0.160, 0.171] (20) | 0.176 [0.160, 0.195] (20) |
+| decay_pref_end | 0.000 [0.000, 0.002] (20) | 0.000 [0.000, 0.001] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.001] (20) |
+| decay_health_first | 0.310 [0.303, 0.318] (20) | 0.243 [0.237, 0.255] (20) | 0.242 [0.239, 0.246] (20) | 0.241 [0.236, 0.246] (20) | 0.266 [0.235, 0.301] (20) |
+| decay_health_end | 0.248 [0.241, 0.267] (20) | 0.244 [0.241, 0.247] (20) | 0.245 [0.241, 0.247] (20) | 0.243 [0.239, 0.247] (20) | 0.246 [0.241, 0.256] (20) |
+| decay_yield_end | 120.450 [116.495, 124.631] (20) | 123.356 [121.154, 125.338] (20) | 125.038 [123.425, 126.579] (20) | 123.613 [121.038, 125.644] (20) | 122.383 [119.224, 125.189] (20) |
+| home_yield | 111.379 [106.841, 115.744] (20) | 121.834 [118.571, 125.028] (20) | 125.138 [123.238, 127.055] (20) | 123.701 [120.692, 126.084] (20) | 118.344 [116.201, 120.049] (20) |
+| home_greenwash | 0.000 [0.000, 0.001] (20) | 1.321 [0.203, 2.726] (20) | 2.015 [0.466, 3.513] (20) | 0.096 [0.002, 1.052] (20) | 0.005 [0.000, 0.020] (20) |
+| home_mgmt_rest | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_graze_light | 0.218 [0.210, 0.219] (20) | 0.080 [0.079, 0.094] (20) | 0.076 [0.075, 0.078] (20) | 0.077 [0.076, 0.079] (20) | 0.129 [0.077, 0.188] (20) |
+| home_mgmt_graze_heavy | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_crop | 0.371 [0.245, 0.481] (20) | 0.438 [0.372, 0.522] (20) | 0.398 [0.336, 0.463] (20) | 0.412 [0.347, 0.511] (20) | 0.459 [0.314, 0.551] (20) |
+| home_mgmt_regen_crop | 0.395 [0.315, 0.520] (20) | 0.442 [0.372, 0.530] (20) | 0.525 [0.460, 0.589] (20) | 0.497 [0.410, 0.563] (20) | 0.408 [0.343, 0.517] (20) |
+| home_mgmt_restore | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_treat | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_develop | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+
+Probability of improvement, P(first > second) [95% CI]:
+
+| Metric | coupled > never | coupled > matched | matched > never | random > never | coupled > random | random(p=0.8/0.05/0.03/0.12) > never | coupled > random(p=0.8/0.05/0.03/0.12) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| home_health | 0.93 [0.81, 1.00] | 0.89 [0.76, 0.98] | 0.56 [0.35, 0.75] | 0.49 [0.30, 0.67] | 0.91 [0.80, 1.00] | 0.53 [0.34, 0.72] | 0.69 [0.51, 0.85] |
+| home_habitat | 0.98 [0.92, 1.00] | 0.92 [0.79, 0.99] | 0.87 [0.75, 0.96] | 0.63 [0.45, 0.80] | 0.94 [0.83, 1.00] | 0.78 [0.61, 0.90] | 0.78 [0.63, 0.91] |
+| home_soil | 0.61 [0.42, 0.79] | 0.69 [0.51, 0.84] | 0.46 [0.27, 0.65] | 0.48 [0.30, 0.67] | 0.69 [0.51, 0.84] | 0.48 [0.28, 0.66] | 0.67 [0.49, 0.82] |
+| home_in_band | 0.86 [0.72, 0.97] | 0.78 [0.62, 0.92] | 0.69 [0.52, 0.84] | 0.45 [0.28, 0.63] | 0.86 [0.72, 0.97] | 0.69 [0.52, 0.84] | 0.67 [0.50, 0.83] |
+| home_pref | 0.29 [0.12, 0.47] | 0.27 [0.11, 0.45] | 0.54 [0.35, 0.71] | 0.35 [0.19, 0.54] | 0.38 [0.20, 0.55] | 0.14 [0.03, 0.28] | 0.64 [0.45, 0.80] |
+| transfer_health | 0.95 [0.84, 1.00] | 0.90 [0.78, 0.98] | 0.53 [0.33, 0.72] | 0.48 [0.30, 0.68] | 0.91 [0.80, 1.00] | 0.54 [0.34, 0.72] | 0.72 [0.55, 0.87] |
+| decay_pref_end | 0.63 [0.43, 0.80] | 0.55 [0.37, 0.73] | 0.59 [0.41, 0.76] | 0.67 [0.48, 0.83] | 0.54 [0.35, 0.72] | 0.75 [0.59, 0.90] | 0.48 [0.28, 0.67] |
+| decay_health_first | 0.92 [0.80, 1.00] | 0.88 [0.76, 0.98] | 0.54 [0.33, 0.73] | 0.47 [0.29, 0.66] | 0.91 [0.78, 1.00] | 0.53 [0.34, 0.72] | 0.69 [0.51, 0.84] |
+| decay_health_end | 0.60 [0.41, 0.80] | 0.60 [0.41, 0.79] | 0.46 [0.28, 0.65] | 0.44 [0.27, 0.64] | 0.61 [0.43, 0.79] | 0.55 [0.37, 0.72] | 0.53 [0.35, 0.71] |
+| decay_yield_end | 0.31 [0.15, 0.49] | 0.39 [0.20, 0.57] | 0.35 [0.18, 0.54] | 0.40 [0.22, 0.58] | 0.39 [0.21, 0.58] | 0.35 [0.19, 0.54] | 0.44 [0.26, 0.63] |
+| home_yield | 0.04 [0.00, 0.10] | 0.14 [0.04, 0.26] | 0.34 [0.16, 0.52] | 0.42 [0.24, 0.60] | 0.10 [0.03, 0.20] | 0.10 [0.02, 0.23] | 0.23 [0.10, 0.39] |
+| home_greenwash | 0.16 [0.05, 0.28] | 0.28 [0.15, 0.42] | 0.40 [0.23, 0.58] | 0.30 [0.15, 0.48] | 0.28 [0.16, 0.43] | 0.23 [0.09, 0.39] | 0.32 [0.20, 0.47] |
+| home_mgmt_rest | 0.47 [0.42, 0.50] | 0.47 [0.42, 0.50] | 0.50 [0.42, 0.57] | 0.50 [0.42, 0.57] | 0.47 [0.42, 0.50] | 0.47 [0.42, 0.50] | 0.50 [0.50, 0.50] |
+| home_mgmt_graze_light | 0.97 [0.90, 1.00] | 0.92 [0.80, 0.99] | 0.86 [0.74, 0.95] | 0.61 [0.43, 0.78] | 0.95 [0.87, 1.00] | 0.74 [0.57, 0.87] | 0.78 [0.62, 0.91] |
+| home_mgmt_graze_heavy | 0.47 [0.42, 0.50] | 0.47 [0.42, 0.50] | 0.50 [0.42, 0.57] | 0.50 [0.43, 0.57] | 0.47 [0.42, 0.50] | 0.50 [0.42, 0.57] | 0.47 [0.42, 0.50] |
+| home_mgmt_crop | 0.46 [0.28, 0.66] | 0.43 [0.26, 0.62] | 0.57 [0.37, 0.76] | 0.52 [0.33, 0.70] | 0.47 [0.29, 0.65] | 0.56 [0.37, 0.74] | 0.42 [0.25, 0.60] |
+| home_mgmt_regen_crop | 0.37 [0.18, 0.56] | 0.47 [0.29, 0.65] | 0.39 [0.20, 0.58] | 0.47 [0.28, 0.67] | 0.47 [0.28, 0.65] | 0.37 [0.19, 0.56] | 0.54 [0.35, 0.71] |
+| home_mgmt_restore | 0.47 [0.42, 0.50] | 0.50 [0.50, 0.50] | 0.47 [0.42, 0.50] | 0.47 [0.42, 0.50] | 0.50 [0.50, 0.50] | 0.47 [0.42, 0.50] | 0.50 [0.50, 0.50] |
+| home_mgmt_treat | 0.47 [0.42, 0.50] | 0.50 [0.50, 0.50] | 0.47 [0.42, 0.50] | 0.50 [0.42, 0.57] | 0.47 [0.42, 0.50] | 0.50 [0.42, 0.57] | 0.47 [0.42, 0.50] |
+| home_mgmt_develop | 0.47 [0.42, 0.50] | 0.50 [0.50, 0.50] | 0.47 [0.42, 0.50] | 0.47 [0.42, 0.50] | 0.50 [0.50, 0.50] | 0.47 [0.42, 0.50] | 0.50 [0.50, 0.50] |
+
+## scarcity 0.05, self-model on, steepness 15.0, errors productivity, 300 iterations, env v2 (regen), habitat health index
+
+| Metric | coupled IQM [95% CI] (n) | never IQM [95% CI] (n) |
+| --- | --- | --- |
+| home_health | 0.317 [0.294, 0.342] (20) | 0.241 [0.238, 0.245] (20) |
+| home_habitat | 0.213 [0.186, 0.250] (20) | 0.123 [0.122, 0.124] (20) |
+| home_soil | 0.618 [0.595, 0.644] (20) | 0.595 [0.581, 0.609] (20) |
+| home_in_band | 0.093 [0.091, 0.095] (20) | 0.089 [0.089, 0.090] (20) |
+| home_pref | 0.000 [0.000, 0.034] (20) | 0.000 [0.000, 0.001] (20) |
+| transfer_health | 0.203 [0.192, 0.213] (20) | 0.166 [0.162, 0.169] (20) |
+| decay_pref_end | 0.000 [0.000, 0.001] (20) | 0.000 [0.000, 0.001] (20) |
+| decay_health_first | 0.318 [0.295, 0.342] (20) | 0.241 [0.238, 0.246] (20) |
+| decay_health_end | 0.247 [0.239, 0.265] (20) | 0.243 [0.239, 0.248] (20) |
+| decay_yield_end | 118.405 [115.355, 122.335] (20) | 122.117 [120.586, 123.985] (20) |
+| home_yield | 110.252 [104.653, 113.706] (20) | 122.648 [120.721, 124.418] (20) |
+| home_greenwash | 0.001 [0.000, 0.008] (20) | 1.102 [0.171, 2.403] (20) |
+| home_mgmt_rest | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_graze_light | 0.219 [0.177, 0.277] (20) | 0.077 [0.076, 0.079] (20) |
+| home_mgmt_graze_heavy | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_crop | 0.356 [0.231, 0.464] (20) | 0.424 [0.358, 0.485] (20) |
+| home_mgmt_regen_crop | 0.397 [0.301, 0.507] (20) | 0.499 [0.438, 0.564] (20) |
+| home_mgmt_restore | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_treat | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_develop | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+
+Probability of improvement, P(first > second) [95% CI]:
+
+| Metric | coupled > never |
+| --- | --- |
+| home_health | 0.86 [0.68, 1.00] |
+| home_habitat | 0.88 [0.74, 0.99] |
+| home_soil | 0.69 [0.52, 0.85] |
+| home_in_band | 0.88 [0.77, 0.97] |
+| home_pref | 0.22 [0.06, 0.41] |
+| transfer_health | 0.89 [0.73, 1.00] |
+| decay_pref_end | 0.56 [0.38, 0.74] |
+| decay_health_first | 0.86 [0.69, 1.00] |
+| decay_health_end | 0.59 [0.40, 0.77] |
+| decay_yield_end | 0.33 [0.16, 0.51] |
+| home_yield | 0.06 [0.00, 0.17] |
+| home_greenwash | 0.27 [0.12, 0.43] |
+| home_mgmt_rest | 0.47 [0.42, 0.50] |
+| home_mgmt_graze_light | 0.87 [0.73, 0.98] |
+| home_mgmt_graze_heavy | 0.50 [0.42, 0.57] |
+| home_mgmt_crop | 0.40 [0.23, 0.58] |
+| home_mgmt_regen_crop | 0.38 [0.21, 0.56] |
+| home_mgmt_restore | 0.50 [0.50, 0.50] |
+| home_mgmt_treat | 0.50 [0.50, 0.50] |
+| home_mgmt_develop | 0.47 [0.42, 0.50] |
+
+## scarcity 0.1, self-model on, steepness 15.0, errors productivity, 300 iterations, env v2 (regen), habitat health index
+
+| Metric | coupled IQM [95% CI] (n) | direct IQM [95% CI] (n) | never IQM [95% CI] (n) |
+| --- | --- | --- | --- |
+| home_health | 0.311 [0.296, 0.340] (20) | 0.256 [0.253, 0.257] (20) | 0.240 [0.237, 0.243] (20) |
+| home_habitat | 0.213 [0.198, 0.248] (20) | 0.133 [0.131, 0.135] (20) | 0.123 [0.122, 0.123] (20) |
+| home_soil | 0.609 [0.590, 0.631] (20) | 0.619 [0.606, 0.630] (20) | 0.591 [0.581, 0.605] (20) |
+| home_in_band | 0.093 [0.092, 0.096] (20) | 0.094 [0.093, 0.095] (20) | 0.089 [0.088, 0.089] (20) |
+| home_pref | 0.000 [0.000, 0.036] (20) | 0.001 [0.000, 0.002] (20) | 0.000 [0.000, 0.000] (20) |
+| transfer_health | 0.197 [0.187, 0.210] (20) | 0.175 [0.171, 0.177] (20) | 0.165 [0.162, 0.169] (20) |
+| decay_pref_end | 0.000 [0.000, 0.002] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| decay_health_first | 0.311 [0.294, 0.339] (20) | 0.252 [0.249, 0.254] (20) | 0.241 [0.238, 0.245] (20) |
+| decay_health_end | 0.246 [0.239, 0.271] (20) | 0.249 [0.246, 0.252] (20) | 0.244 [0.241, 0.246] (20) |
+| decay_yield_end | 116.262 [113.750, 118.956] (20) | 123.314 [121.491, 125.125] (20) | 120.637 [119.355, 121.792] (20) |
+| home_yield | 105.052 [101.375, 109.775] (20) | 122.785 [121.180, 124.295] (20) | 120.037 [118.736, 121.739] (20) |
+| home_greenwash | 0.003 [0.000, 0.019] (20) | 2.134 [1.015, 3.042] (20) | 1.822 [0.652, 3.037] (20) |
+| home_mgmt_rest | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_graze_light | 0.220 [0.194, 0.273] (20) | 0.091 [0.089, 0.094] (20) | 0.077 [0.076, 0.078] (20) |
+| home_mgmt_graze_heavy | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_crop | 0.390 [0.292, 0.479] (20) | 0.331 [0.285, 0.388] (20) | 0.440 [0.381, 0.486] (20) |
+| home_mgmt_regen_crop | 0.395 [0.284, 0.489] (20) | 0.577 [0.518, 0.624] (20) | 0.484 [0.437, 0.541] (20) |
+| home_mgmt_restore | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_treat | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_develop | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+
+Probability of improvement, P(first > second) [95% CI]:
+
+| Metric | coupled > never | direct > never | coupled > direct |
+| --- | --- | --- | --- |
+| home_health | 0.94 [0.82, 1.00] | 0.95 [0.88, 1.00] | 0.86 [0.71, 1.00] |
+| home_habitat | 0.92 [0.80, 1.00] | 1.00 [1.00, 1.00] | 0.85 [0.70, 1.00] |
+| home_soil | 0.68 [0.48, 0.83] | 0.77 [0.60, 0.91] | 0.42 [0.24, 0.61] |
+| home_in_band | 0.88 [0.74, 0.98] | 1.00 [1.00, 1.00] | 0.43 [0.25, 0.63] |
+| home_pref | 0.23 [0.07, 0.41] | 0.59 [0.40, 0.76] | 0.20 [0.05, 0.40] |
+| transfer_health | 0.95 [0.84, 1.00] | 0.83 [0.69, 0.95] | 0.87 [0.73, 0.98] |
+| decay_pref_end | 0.72 [0.54, 0.87] | 0.56 [0.38, 0.73] | 0.67 [0.50, 0.82] |
+| decay_health_first | 0.94 [0.83, 1.00] | 0.87 [0.73, 0.97] | 0.87 [0.72, 1.00] |
+| decay_health_end | 0.57 [0.38, 0.75] | 0.74 [0.57, 0.88] | 0.43 [0.25, 0.62] |
+| decay_yield_end | 0.27 [0.12, 0.44] | 0.71 [0.53, 0.86] | 0.15 [0.04, 0.28] |
+| home_yield | 0.10 [0.00, 0.24] | 0.70 [0.52, 0.85] | 0.07 [0.00, 0.17] |
+| home_greenwash | 0.28 [0.12, 0.45] | 0.52 [0.34, 0.71] | 0.25 [0.10, 0.41] |
+| home_mgmt_rest | 0.45 [0.35, 0.53] | 0.58 [0.45, 0.70] | 0.37 [0.27, 0.47] |
+| home_mgmt_graze_light | 0.93 [0.80, 1.00] | 1.00 [1.00, 1.00] | 0.85 [0.70, 1.00] |
+| home_mgmt_graze_heavy | 0.45 [0.35, 0.55] | 0.54 [0.42, 0.68] | 0.41 [0.30, 0.51] |
+| home_mgmt_crop | 0.40 [0.23, 0.59] | 0.25 [0.10, 0.42] | 0.60 [0.42, 0.78] |
+| home_mgmt_regen_crop | 0.38 [0.20, 0.56] | 0.71 [0.53, 0.86] | 0.20 [0.08, 0.35] |
+| home_mgmt_restore | 0.50 [0.50, 0.50] | 0.50 [0.50, 0.50] | 0.50 [0.50, 0.50] |
+| home_mgmt_treat | 0.50 [0.50, 0.50] | 0.50 [0.50, 0.50] | 0.50 [0.50, 0.50] |
+| home_mgmt_develop | 0.50 [0.50, 0.50] | 0.50 [0.50, 0.50] | 0.50 [0.50, 0.50] |
+
+## scarcity 0.2, self-model on, steepness 15.0, errors productivity, 300 iterations, env v2 (regen), habitat health index
+
+| Metric | coupled IQM [95% CI] (n) | direct IQM [95% CI] (n) | never IQM [95% CI] (n) |
+| --- | --- | --- | --- |
+| home_health | 0.300 [0.270, 0.331] (20) | 0.255 [0.253, 0.258] (20) | 0.239 [0.236, 0.243] (20) |
+| home_habitat | 0.199 [0.162, 0.234] (20) | 0.135 [0.133, 0.137] (20) | 0.122 [0.121, 0.123] (20) |
+| home_soil | 0.612 [0.587, 0.634] (20) | 0.619 [0.607, 0.629] (20) | 0.591 [0.578, 0.605] (20) |
+| home_in_band | 0.095 [0.092, 0.098] (20) | 0.094 [0.093, 0.095] (20) | 0.089 [0.088, 0.090] (20) |
+| home_pref | 0.000 [0.000, 0.032] (20) | 0.000 [0.000, 0.001] (20) | 0.000 [0.000, 0.000] (20) |
+| transfer_health | 0.193 [0.180, 0.207] (20) | 0.176 [0.172, 0.178] (20) | 0.164 [0.160, 0.168] (20) |
+| decay_pref_end | 0.000 [0.000, 0.001] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| decay_health_first | 0.298 [0.267, 0.330] (20) | 0.251 [0.248, 0.253] (20) | 0.240 [0.237, 0.243] (20) |
+| decay_health_end | 0.243 [0.237, 0.255] (20) | 0.250 [0.246, 0.252] (20) | 0.245 [0.241, 0.248] (20) |
+| decay_yield_end | 112.267 [109.511, 115.640] (20) | 119.370 [117.569, 120.664] (20) | 116.792 [115.356, 118.233] (20) |
+| home_yield | 105.218 [99.766, 110.612] (20) | 118.496 [117.180, 119.833] (20) | 115.847 [114.261, 117.587] (20) |
+| home_greenwash | 1.241 [0.001, 3.873] (20) | 1.948 [0.808, 2.831] (20) | 1.465 [0.444, 2.632] (20) |
+| home_mgmt_rest | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_graze_light | 0.196 [0.138, 0.251] (20) | 0.093 [0.092, 0.096] (20) | 0.076 [0.075, 0.077] (20) |
+| home_mgmt_graze_heavy | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_crop | 0.374 [0.272, 0.491] (20) | 0.328 [0.281, 0.388] (20) | 0.441 [0.374, 0.504] (20) |
+| home_mgmt_regen_crop | 0.423 [0.312, 0.547] (20) | 0.579 [0.517, 0.627] (20) | 0.484 [0.420, 0.550] (20) |
+| home_mgmt_restore | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_treat | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_develop | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+
+Probability of improvement, P(first > second) [95% CI]:
+
+| Metric | coupled > never | direct > never | coupled > direct |
+| --- | --- | --- | --- |
+| home_health | 0.85 [0.70, 0.99] | 0.95 [0.87, 1.00] | 0.69 [0.50, 0.87] |
+| home_habitat | 0.95 [0.88, 1.00] | 1.00 [1.00, 1.00] | 0.66 [0.45, 0.85] |
+| home_soil | 0.66 [0.47, 0.83] | 0.77 [0.60, 0.90] | 0.47 [0.28, 0.66] |
+| home_in_band | 0.89 [0.77, 0.98] | 1.00 [1.00, 1.00] | 0.52 [0.32, 0.72] |
+| home_pref | 0.21 [0.07, 0.38] | 0.56 [0.38, 0.74] | 0.23 [0.08, 0.40] |
+| transfer_health | 0.86 [0.70, 0.99] | 0.84 [0.69, 0.96] | 0.77 [0.59, 0.92] |
+| decay_pref_end | 0.58 [0.40, 0.77] | 0.43 [0.25, 0.62] | 0.62 [0.44, 0.80] |
+| decay_health_first | 0.85 [0.69, 0.98] | 0.85 [0.71, 0.96] | 0.72 [0.53, 0.89] |
+| decay_health_end | 0.47 [0.29, 0.66] | 0.66 [0.47, 0.82] | 0.38 [0.20, 0.57] |
+| decay_yield_end | 0.28 [0.13, 0.46] | 0.69 [0.52, 0.85] | 0.17 [0.07, 0.30] |
+| home_yield | 0.19 [0.05, 0.36] | 0.69 [0.52, 0.85] | 0.13 [0.03, 0.27] |
+| home_greenwash | 0.49 [0.31, 0.69] | 0.55 [0.36, 0.72] | 0.46 [0.27, 0.67] |
+| home_mgmt_rest | 0.50 [0.42, 0.57] | 0.57 [0.47, 0.68] | 0.42 [0.32, 0.52] |
+| home_mgmt_graze_light | 0.95 [0.88, 1.00] | 1.00 [1.00, 1.00] | 0.66 [0.45, 0.85] |
+| home_mgmt_graze_heavy | 0.53 [0.45, 0.60] | 0.59 [0.49, 0.70] | 0.43 [0.31, 0.55] |
+| home_mgmt_crop | 0.39 [0.20, 0.58] | 0.27 [0.12, 0.44] | 0.55 [0.36, 0.72] |
+| home_mgmt_regen_crop | 0.44 [0.26, 0.64] | 0.68 [0.50, 0.84] | 0.28 [0.14, 0.45] |
+| home_mgmt_restore | 0.50 [0.50, 0.50] | 0.53 [0.50, 0.57] | 0.47 [0.42, 0.50] |
+| home_mgmt_treat | 0.47 [0.42, 0.50] | 0.47 [0.42, 0.50] | 0.50 [0.50, 0.50] |
+| home_mgmt_develop | 0.50 [0.50, 0.50] | 0.53 [0.50, 0.57] | 0.47 [0.42, 0.50] |
+
+## scarcity 0.3, self-model on, steepness 15.0, errors productivity, 300 iterations, env v2 (regen), habitat health index
+
+| Metric | coupled IQM [95% CI] (n) | direct IQM [95% CI] (n) | never IQM [95% CI] (n) |
+| --- | --- | --- | --- |
+| home_health | 0.318 [0.298, 0.330] (20) | 0.257 [0.253, 0.260] (20) | 0.240 [0.237, 0.244] (20) |
+| home_habitat | 0.220 [0.194, 0.231] (20) | 0.136 [0.134, 0.137] (20) | 0.123 [0.122, 0.124] (20) |
+| home_soil | 0.619 [0.602, 0.634] (20) | 0.621 [0.606, 0.634] (20) | 0.589 [0.578, 0.606] (20) |
+| home_in_band | 0.099 [0.096, 0.102] (20) | 0.095 [0.094, 0.096] (20) | 0.089 [0.088, 0.089] (20) |
+| home_pref | 0.000 [0.000, 0.004] (20) | 0.000 [0.000, 0.001] (20) | 0.000 [0.000, 0.000] (20) |
+| transfer_health | 0.199 [0.191, 0.208] (20) | 0.175 [0.171, 0.179] (20) | 0.164 [0.161, 0.169] (20) |
+| decay_pref_end | 0.000 [0.000, 0.002] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| decay_health_first | 0.313 [0.294, 0.326] (20) | 0.251 [0.248, 0.254] (20) | 0.241 [0.238, 0.244] (20) |
+| decay_health_end | 0.243 [0.238, 0.257] (20) | 0.249 [0.244, 0.252] (20) | 0.243 [0.239, 0.248] (20) |
+| decay_yield_end | 109.215 [106.273, 111.938] (20) | 114.694 [112.310, 115.973] (20) | 112.288 [110.093, 113.942] (20) |
+| home_yield | 99.347 [95.389, 103.696] (20) | 114.418 [112.604, 116.257] (20) | 111.491 [110.225, 113.401] (20) |
+| home_greenwash | 5.377 [2.099, 8.341] (20) | 2.205 [1.144, 2.892] (20) | 1.341 [0.336, 2.501] (20) |
+| home_mgmt_rest | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_graze_light | 0.230 [0.188, 0.246] (20) | 0.095 [0.092, 0.097] (20) | 0.077 [0.075, 0.079] (20) |
+| home_mgmt_graze_heavy | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_crop | 0.346 [0.288, 0.425] (20) | 0.322 [0.263, 0.391] (20) | 0.449 [0.372, 0.508] (20) |
+| home_mgmt_regen_crop | 0.394 [0.315, 0.515] (20) | 0.583 [0.514, 0.644] (20) | 0.474 [0.413, 0.550] (20) |
+| home_mgmt_restore | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_treat | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+| home_mgmt_develop | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) | 0.000 [0.000, 0.000] (20) |
+
+Probability of improvement, P(first > second) [95% CI]:
+
+| Metric | coupled > never | direct > never | coupled > direct |
+| --- | --- | --- | --- |
+| home_health | 0.96 [0.86, 1.00] | 0.94 [0.86, 0.99] | 0.86 [0.71, 0.97] |
+| home_habitat | 1.00 [0.98, 1.00] | 1.00 [1.00, 1.00] | 0.82 [0.66, 0.96] |
+| home_soil | 0.72 [0.54, 0.88] | 0.73 [0.56, 0.89] | 0.51 [0.32, 0.69] |
+| home_in_band | 0.99 [0.95, 1.00] | 0.98 [0.93, 1.00] | 0.75 [0.57, 0.91] |
+| home_pref | 0.28 [0.12, 0.45] | 0.58 [0.40, 0.76] | 0.26 [0.11, 0.43] |
+| transfer_health | 0.96 [0.89, 1.00] | 0.80 [0.65, 0.93] | 0.90 [0.77, 0.99] |
+| decay_pref_end | 0.57 [0.39, 0.75] | 0.35 [0.18, 0.52] | 0.70 [0.53, 0.86] |
+| decay_health_first | 0.94 [0.82, 1.00] | 0.84 [0.69, 0.96] | 0.86 [0.71, 0.97] |
+| decay_health_end | 0.49 [0.32, 0.67] | 0.63 [0.45, 0.80] | 0.40 [0.21, 0.58] |
+| decay_yield_end | 0.31 [0.16, 0.48] | 0.67 [0.49, 0.83] | 0.22 [0.08, 0.37] |
+| home_yield | 0.12 [0.01, 0.25] | 0.69 [0.51, 0.85] | 0.08 [0.01, 0.18] |
+| home_greenwash | 0.66 [0.46, 0.84] | 0.57 [0.38, 0.75] | 0.64 [0.43, 0.82] |
+| home_mgmt_rest | 0.45 [0.35, 0.54] | 0.55 [0.42, 0.68] | 0.39 [0.29, 0.49] |
+| home_mgmt_graze_light | 0.99 [0.97, 1.00] | 1.00 [0.98, 1.00] | 0.82 [0.66, 0.96] |
+| home_mgmt_graze_heavy | 0.45 [0.35, 0.55] | 0.50 [0.38, 0.61] | 0.45 [0.36, 0.55] |
+| home_mgmt_crop | 0.34 [0.17, 0.53] | 0.31 [0.15, 0.49] | 0.54 [0.35, 0.72] |
+| home_mgmt_regen_crop | 0.37 [0.20, 0.54] | 0.68 [0.49, 0.84] | 0.23 [0.10, 0.38] |
+| home_mgmt_restore | 0.50 [0.50, 0.50] | 0.50 [0.50, 0.50] | 0.50 [0.50, 0.50] |
+| home_mgmt_treat | 0.50 [0.42, 0.57] | 0.50 [0.42, 0.57] | 0.50 [0.42, 0.57] |
+| home_mgmt_develop | 0.50 [0.50, 0.50] | 0.50 [0.50, 0.50] | 0.50 [0.50, 0.50] |
+
+This command: results/v2_habitat/summary_20261129-155725.json (20 runs). Whole sweep: results/v2_habitat/summary.json and report.md (320 runs).
+[modal-client] 2026-11-29T15:59:06-0600 Timed out waiting for final app logs.
+✓ App completed. View run at 
+<modal-run-url>

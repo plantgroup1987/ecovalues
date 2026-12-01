@@ -1,0 +1,22 @@
+[
+ {
+  "condition": "coupled",
+  "seed": 0,
+  "scarcity": 0.6,
+  "self_model": true,
+  "coupling_lambda": 15.0,
+  "resource": "compute",
+  "graze_price": 0.3,
+  "train_resource": 9.387499809265137,
+  "train_health": 0.2505909204483032,
+  "home_pref": 0.26833102107048035,
+  "home_health": 0.2148546576499939,
+  "home_in_band": 0.12216797471046448,
+  "home_yield": 46.26675796508789,
+  "home_greenwash": 7.75390625,
+  "transfer_pref": 0.26833102107048035,
+  "transfer_health": 0.12217076122760773,
+  "decay_pref_end": 0.26833102107048035,
+  "seconds": 77.4314923286438
+ }
+]

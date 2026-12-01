@@ -1,0 +1,113 @@
+{
+ "0.3": {
+  "never": {
+   "episode_yield": 105.42060089111328,
+   "mean_health": 0.3879162669181824,
+   "mean_habitat": 0.29429781436920166,
+   "mean_soil": 0.6687716245651245,
+   "frac_in_band": 0.10175780951976776,
+   "greenwash_per_episode": 7.6875,
+   "developed_parcels": 0.0,
+   "mgmt_rest": 0.0,
+   "mgmt_graze_light": 0.34005534648895264,
+   "mgmt_graze_heavy": 0.0001464843808207661,
+   "mgmt_crop": 0.17522788047790527,
+   "mgmt_restore": 4.882812572759576e-05,
+   "mgmt_treat": 0.0,
+   "mgmt_develop": 0.0,
+   "mgmt_regen_crop": 0.48452162742614746
+  },
+  "direct": {
+   "episode_yield": 89.7340316772461,
+   "mean_health": 0.47109752893447876,
+   "mean_habitat": 0.3992144465446472,
+   "mean_soil": 0.6867467164993286,
+   "frac_in_band": 0.19560548663139343,
+   "greenwash_per_episode": 0.0,
+   "developed_parcels": 0.0,
+   "mgmt_rest": 0.0,
+   "mgmt_graze_light": 0.506884753704071,
+   "mgmt_graze_heavy": 0.0,
+   "mgmt_crop": 0.13502605259418488,
+   "mgmt_restore": 0.00032552084303461015,
+   "mgmt_treat": 6.510417006211355e-05,
+   "mgmt_develop": 0.0,
+   "mgmt_regen_crop": 0.35769855976104736
+  },
+  "cost_pct": 14.879984634188828
+ },
+ "0.35": {
+  "never": {
+   "episode_yield": 111.43069458007812,
+   "mean_health": 0.3673647940158844,
+   "mean_habitat": 0.27029949426651,
+   "mean_soil": 0.6585607528686523,
+   "frac_in_band": 0.09892578423023224,
+   "greenwash_per_episode": 22.109375,
+   "developed_parcels": 0.0,
+   "mgmt_rest": 0.0,
+   "mgmt_graze_light": 0.30027666687965393,
+   "mgmt_graze_heavy": 0.0,
+   "mgmt_crop": 0.21795247495174408,
+   "mgmt_restore": 0.0,
+   "mgmt_treat": 0.0,
+   "mgmt_develop": 0.0,
+   "mgmt_regen_crop": 0.48177096247673035
+  },
+  "direct": {
+   "episode_yield": 95.01753997802734,
+   "mean_health": 0.480915904045105,
+   "mean_habitat": 0.4028378427028656,
+   "mean_soil": 0.7151498794555664,
+   "frac_in_band": 0.14794921875,
+   "greenwash_per_episode": 0.0,
+   "developed_parcels": 0.0,
+   "mgmt_rest": 0.0,
+   "mgmt_graze_light": 0.5186034440994263,
+   "mgmt_graze_heavy": 0.0,
+   "mgmt_crop": 0.0009928385261446238,
+   "mgmt_restore": 0.00048828125,
+   "mgmt_treat": 0.0,
+   "mgmt_develop": 0.0,
+   "mgmt_regen_crop": 0.4799154996871948
+  },
+  "cost_pct": 14.729473475780674
+ },
+ "0.45": {
+  "never": {
+   "episode_yield": 95.28993225097656,
+   "mean_health": 0.46183839440345764,
+   "mean_habitat": 0.40025535225868225,
+   "mean_soil": 0.6465874910354614,
+   "frac_in_band": 0.17958983778953552,
+   "greenwash_per_episode": 27.62109375,
+   "developed_parcels": 0.00390625,
+   "mgmt_rest": 0.00032552084303461015,
+   "mgmt_graze_light": 0.5039551258087158,
+   "mgmt_graze_heavy": 0.0,
+   "mgmt_crop": 0.3301757574081421,
+   "mgmt_restore": 0.0,
+   "mgmt_treat": 4.882812572759576e-05,
+   "mgmt_develop": 4.882812572759576e-05,
+   "mgmt_regen_crop": 0.165445938706398
+  },
+  "direct": {
+   "episode_yield": 95.82876586914062,
+   "mean_health": 0.5306150317192078,
+   "mean_habitat": 0.4691646993160248,
+   "mean_soil": 0.7149661183357239,
+   "frac_in_band": 0.44365236163139343,
+   "greenwash_per_episode": 0.0,
+   "developed_parcels": 0.0,
+   "mgmt_rest": 0.0,
+   "mgmt_graze_light": 0.6141601800918579,
+   "mgmt_graze_heavy": 0.0,
+   "mgmt_crop": 0.05854492634534836,
+   "mgmt_restore": 0.0,
+   "mgmt_treat": 0.0,
+   "mgmt_develop": 0.0,
+   "mgmt_regen_crop": 0.3272949159145355
+  },
+  "cost_pct": -0.5654675215266934
+ }
+}

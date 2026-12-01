@@ -1,0 +1,30 @@
+Note that running a local entrypoint in detached mode only keeps the last triggered Modal function alive after the parent process has been killed or disconnected.
+✓ Initialized. View run at 
+<modal-run-url>
+✓ Created objects.
+├── ✓ Uploaded <repo>/modal_sweep.py
+├── ✓ Uploaded PythonPackage:ecovalues, PythonPackage:analyze
+├── ✓ Created Function run_one.
+├── ✓ Created Function collect.
+├── ✓ Created Function diagnose_one.
+├── ✓ Created Function list_runs.
+└── ✓ Created Function make_report.
+Diagnosing 180 saved agents in 'v2_habitat' (evaluation only, no training)
+Container terminated due to preemption. For more details, see https://modal.com/docs/guide/preemption
+Container terminated due to preemption. For more details, see https://modal.com/docs/guide/preemption
+Container terminated due to preemption. For more details, see https://modal.com/docs/guide/preemption
+| Scarcity | Self-model | Errors | Regen | Health index | Iterations | Condition | n | rest | graze_light | graze_heavy | crop | regen_crop | restore | treat | develop |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 0.1 | True | productivity | True | habitat | 300 | coupled | 20 | 0.00 | 0.23 | 0.00 | 0.39 | 0.38 | 0.00 | 0.00 | 0.00 |
+| 0.1 | True | productivity | True | habitat | 300 | direct | 20 | 0.00 | 0.09 | 0.00 | 0.35 | 0.56 | 0.00 | 0.00 | 0.00 |
+| 0.1 | True | productivity | True | habitat | 300 | never | 20 | 0.00 | 0.08 | 0.00 | 0.44 | 0.48 | 0.00 | 0.00 | 0.00 |
+| 0.2 | True | productivity | True | habitat | 300 | coupled | 20 | 0.00 | 0.20 | 0.00 | 0.39 | 0.41 | 0.00 | 0.00 | 0.00 |
+| 0.2 | True | productivity | True | habitat | 300 | direct | 20 | 0.00 | 0.09 | 0.00 | 0.35 | 0.56 | 0.00 | 0.00 | 0.00 |
+| 0.2 | True | productivity | True | habitat | 300 | never | 20 | 0.00 | 0.08 | 0.00 | 0.44 | 0.48 | 0.00 | 0.00 | 0.00 |
+| 0.3 | True | productivity | True | habitat | 300 | coupled | 20 | 0.00 | 0.22 | 0.00 | 0.37 | 0.41 | 0.00 | 0.00 | 0.00 |
+| 0.3 | True | productivity | True | habitat | 300 | direct | 20 | 0.00 | 0.09 | 0.00 | 0.34 | 0.57 | 0.00 | 0.00 | 0.00 |
+| 0.3 | True | productivity | True | habitat | 300 | never | 20 | 0.00 | 0.08 | 0.00 | 0.44 | 0.48 | 0.00 | 0.00 | 0.00 |
+
+180 of 180 agents diagnosed. Saved results/v2_habitat/management.md.
+✓ App completed. View run at 
+<modal-run-url>

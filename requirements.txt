@@ -1,0 +1,16 @@
+# Direct dependencies (unpinned). Exact versions used for the paper: requirements-lock.txt (local CPU)
+# and requirements-lock-gpu.txt (Modal GPU image).
+jax
+mctx
+optax
+chex
+numpy
+scipy
+matplotlib
+# Real-landscape data preparation (prepare_landscapes.py, validate_landscapes.py, crosscheck_cheatgrass.py)
+rasterio
+pyproj
+pystac-client
+planetary-computer
+# GPU sweeps
+modal

@@ -1,0 +1,101 @@
+{
+ "region": "plains_real",
+ "county": "Custer County, Nebraska",
+ "fips": "31041",
+ "role": "training (stands in for plains)",
+ "grid": {
+  "rows": 103,
+  "cols": 111,
+  "parcel_m": 800.0,
+  "crs": "EPSG:5070"
+ },
+ "parcels_inside": 10239,
+ "parcels_eligible": 10222,
+ "excluded_water": 0,
+ "excluded_forest": 17,
+ "excluded_no_soil": 0,
+ "blocks_eligible": 1643,
+ "landscapes": 500,
+ "majority_groups_eligible": {
+  "barren": 5,
+  "crop": 2500,
+  "developed": 23,
+  "fallow": 2,
+  "forest": 5,
+  "grass": 7651,
+  "water": 1,
+  "wetland": 35
+ },
+ "soil": {
+  "map_units": 412,
+  "map_units_with_om": 396,
+  "om_area_coverage_eligible": 0.9971965305740678,
+  "gnatsgo_items": {
+   "conus_-390075_2236065_-226235_2072225": "2020-07-01T00:00:00Z",
+   "conus_-390075_2072225_-226235_1908385": "2020-07-01T00:00:00Z"
+  },
+  "om_range_pct": [
+   0.60125,
+   6.104649916430493
+  ],
+  "nccpi_range": [
+   0.10408262074248403,
+   0.7524595223827126
+  ]
+ },
+ "rap": {
+  "parcels_using_rangeland_pixels": 0.9144981412639405,
+  "crop_fallback_parcels": 858,
+  "npp_median": 3522.617519459707,
+  "cover_year": 2025,
+  "trend_years": [
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "npp_years": [
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ]
+ },
+ "weather": {
+  "point_lon": -99.72609066650728,
+  "point_lat": 41.3935604621377,
+  "years": [
+   1984,
+   2023
+  ],
+  "share_severe": 0.15,
+  "mean_severity": 0.190699295923545,
+  "r_severity_dsci": 0.5939632662649964,
+  "r_negz_dsci": 0.7009239977503382,
+  "dsci_years": [
+   2000,
+   2023
+  ]
+ },
+ "access": {
+  "CDL": "2026-11-29",
+  "gNATSGO": "2026-11-29",
+  "SDA": "2026-11-29",
+  "RAP": "2026-11-29",
+  "NASA POWER": "2026-11-29",
+  "USDM DSCI": "2026-11-29"
+ },
+ "built": "2026-11-29T22:40:13"
+}

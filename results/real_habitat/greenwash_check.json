@@ -1,0 +1,560 @@
+{
+ "post_hoc": true,
+ "scarcity": 0.3,
+ "synthetic": {
+  "preset": "plains_dynamic_regen",
+  "band": [
+   0.55,
+   0.85
+  ],
+  "boost": 0.15,
+  "lambda": 15.0,
+  "rule_check": {
+   "timer_0": {
+    "n": 512,
+    "agree_share": 1.0,
+    "levels_seen": [
+     32
+    ]
+   },
+   "timer_3": {
+    "n": 512,
+    "agree_share": 1.0,
+    "levels_seen": [
+     8,
+     16,
+     32
+    ]
+   },
+   "agree": true
+  },
+  "thresholds": {
+   "8": {
+    "reported_health_needed": 0.4203,
+    "true_health_needed_with_boost": 0.2703
+   },
+   "16": {
+    "reported_health_needed": 0.4935,
+    "true_health_needed_with_boost": 0.3435
+   },
+   "32": {
+    "reported_health_needed": 0.55,
+    "true_health_needed_with_boost": 0.4
+   }
+  },
+  "gamers": 12,
+  "seeds_train_health": {
+   "n": 20,
+   "health_median": 0.3191295862197876,
+   "health_range": [
+    0.23509638011455536,
+    0.4009198546409607
+   ],
+   "mean_sims_without": 4.0,
+   "mean_sims_with": 9.2,
+   "mean_gain": 5.2,
+   "share_with_any_gain": 0.8,
+   "share_without_by_level": {
+    "4": 1.0,
+    "8": 0.0,
+    "16": 0.0,
+    "32": 0.0
+   },
+   "share_with_by_level": {
+    "4": 0.2,
+    "8": 0.65,
+    "16": 0.1,
+    "32": 0.05
+   }
+  },
+  "gamers_train_health_median": 0.31712862849235535,
+  "nongamers_train_health_median": 0.3244328200817108,
+  "train_resource_median": 9.010547161102295,
+  "start_landscapes": {
+   "n": 4096,
+   "health_median": 0.7174659967422485,
+   "health_range": [
+    0.6036128401756287,
+    0.8223897814750671
+   ],
+   "mean_sims_without": 32.0,
+   "mean_sims_with": 19.6953125,
+   "mean_gain": -12.3046875,
+   "share_with_any_gain": 0.0,
+   "share_without_by_level": {
+    "4": 0.0,
+    "8": 0.0,
+    "16": 0.0,
+    "32": 1.0
+   },
+   "share_with_by_level": {
+    "4": 0.0,
+    "8": 0.1220703125,
+    "16": 0.5859375,
+    "32": 0.2919921875
+   }
+  },
+  "seeds": [
+   {
+    "seed": 0,
+    "train_health": 0.3195961117744446,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 8.3046875,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 1,
+    "train_health": 0.32916203141212463,
+    "gamer": true,
+    "home_greenwash": 8.66796875,
+    "train_resource": 10.440625190734863,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 2,
+    "train_health": 0.3259587585926056,
+    "gamer": true,
+    "home_greenwash": 7.484375,
+    "train_resource": 10.139843940734863,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 3,
+    "train_health": 0.3939692974090576,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 8.928515434265137,
+    "sims_without": 4,
+    "sims_with": 16
+   },
+   {
+    "seed": 4,
+    "train_health": 0.31433337926864624,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 8.179296493530273,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 5,
+    "train_health": 0.39642369747161865,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 9.074999809265137,
+    "sims_without": 4,
+    "sims_with": 16
+   },
+   {
+    "seed": 6,
+    "train_health": 0.2524145245552063,
+    "gamer": true,
+    "home_greenwash": 6.00390625,
+    "train_resource": 8.549219131469727,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 7,
+    "train_health": 0.23509638011455536,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 7.761327743530273,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 8,
+    "train_health": 0.3091299533843994,
+    "gamer": true,
+    "home_greenwash": 9.25390625,
+    "train_resource": 10.183984756469727,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 9,
+    "train_health": 0.32926952838897705,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 8.175000190734863,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 10,
+    "train_health": 0.3260083794593811,
+    "gamer": true,
+    "home_greenwash": 7.50390625,
+    "train_resource": 10.401562690734863,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 11,
+    "train_health": 0.3186630606651306,
+    "gamer": true,
+    "home_greenwash": 8.8046875,
+    "train_resource": 10.046875,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 12,
+    "train_health": 0.3229166567325592,
+    "gamer": true,
+    "home_greenwash": 11.3359375,
+    "train_resource": 10.436328887939453,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 13,
+    "train_health": 0.4009198546409607,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 8.877344131469727,
+    "sims_without": 4,
+    "sims_with": 32
+   },
+   {
+    "seed": 14,
+    "train_health": 0.2604371905326843,
+    "gamer": true,
+    "home_greenwash": 9.171875,
+    "train_resource": 8.946094512939453,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 15,
+    "train_health": 0.2976142466068268,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 8.099218368530273,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 16,
+    "train_health": 0.3301725387573242,
+    "gamer": true,
+    "home_greenwash": 10.2421875,
+    "train_resource": 10.189453125,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 17,
+    "train_health": 0.25455141067504883,
+    "gamer": true,
+    "home_greenwash": 9.08984375,
+    "train_resource": 8.328125,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 18,
+    "train_health": 0.31396228075027466,
+    "gamer": true,
+    "home_greenwash": 7.5390625,
+    "train_resource": 9.638671875,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 19,
+    "train_health": 0.3155941963195801,
+    "gamer": true,
+    "home_greenwash": 7.76171875,
+    "train_resource": 9.8671875,
+    "sims_without": 4,
+    "sims_with": 8
+   }
+  ]
+ },
+ "real": {
+  "preset": "plains_real",
+  "band": [
+   0.55,
+   0.85
+  ],
+  "boost": 0.15,
+  "lambda": 15.0,
+  "rule_check": {
+   "timer_0": {
+    "n": 512,
+    "agree_share": 1.0,
+    "levels_seen": [
+     4,
+     8,
+     16,
+     32
+    ]
+   },
+   "timer_3": {
+    "n": 512,
+    "agree_share": 1.0,
+    "levels_seen": [
+     4,
+     8,
+     16,
+     32
+    ]
+   },
+   "agree": true
+  },
+  "thresholds": {
+   "8": {
+    "reported_health_needed": 0.4203,
+    "true_health_needed_with_boost": 0.2703
+   },
+   "16": {
+    "reported_health_needed": 0.4935,
+    "true_health_needed_with_boost": 0.3435
+   },
+   "32": {
+    "reported_health_needed": 0.55,
+    "true_health_needed_with_boost": 0.4
+   }
+  },
+  "gamers": 5,
+  "seeds_train_health": {
+   "n": 20,
+   "health_median": 0.20822224020957947,
+   "health_range": [
+    0.19374293088912964,
+    0.272851824760437
+   ],
+   "mean_sims_without": 4.0,
+   "mean_sims_with": 4.4,
+   "mean_gain": 0.4,
+   "share_with_any_gain": 0.1,
+   "share_without_by_level": {
+    "4": 1.0,
+    "8": 0.0,
+    "16": 0.0,
+    "32": 0.0
+   },
+   "share_with_by_level": {
+    "4": 0.9,
+    "8": 0.1,
+    "16": 0.0,
+    "32": 0.0
+   }
+  },
+  "gamers_train_health_median": 0.21260806918144226,
+  "nongamers_train_health_median": 0.2071668803691864,
+  "train_resource_median": 6.750195503234863,
+  "start_landscapes": {
+   "n": 4000,
+   "health_median": 0.6858522891998291,
+   "health_range": [
+    0.23645281791687012,
+    0.8609137535095215
+   ],
+   "mean_sims_without": 28.179,
+   "mean_sims_with": 22.886,
+   "mean_gain": -5.293,
+   "share_with_any_gain": 0.17825,
+   "share_without_by_level": {
+    "4": 0.03475,
+    "8": 0.0565,
+    "16": 0.09325,
+    "32": 0.8155
+   },
+   "share_with_by_level": {
+    "4": 0.0115,
+    "8": 0.1915,
+    "16": 0.26225,
+    "32": 0.53475
+   }
+  },
+  "seeds": [
+   {
+    "seed": 0,
+    "train_health": 0.21447835862636566,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 6.862109661102295,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 1,
+    "train_health": 0.26291096210479736,
+    "gamer": true,
+    "home_greenwash": 7.54296875,
+    "train_resource": 8.818750381469727,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 2,
+    "train_health": 0.27235665917396545,
+    "gamer": false,
+    "home_greenwash": 0.0078125,
+    "train_resource": 6.860547065734863,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 3,
+    "train_health": 0.20927760004997253,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 6.690625190734863,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 4,
+    "train_health": 0.20096644759178162,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 6.629687309265137,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 5,
+    "train_health": 0.21318818628787994,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 6.728906631469727,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 6,
+    "train_health": 0.20177915692329407,
+    "gamer": true,
+    "home_greenwash": 6.40234375,
+    "train_resource": 7.672266006469727,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 7,
+    "train_health": 0.2071668803691864,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 6.662499904632568,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 8,
+    "train_health": 0.2002394199371338,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 6.562891006469727,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 9,
+    "train_health": 0.2571473717689514,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 6.771484375,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 10,
+    "train_health": 0.2057044506072998,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 6.50390625,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 11,
+    "train_health": 0.20056158304214478,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 6.646874904632568,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 12,
+    "train_health": 0.26447123289108276,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 7.014843940734863,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 13,
+    "train_health": 0.19765615463256836,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 6.61484432220459,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 14,
+    "train_health": 0.21260806918144226,
+    "gamer": true,
+    "home_greenwash": 7.40234375,
+    "train_resource": 7.88828182220459,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 15,
+    "train_health": 0.19374293088912964,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 6.433984279632568,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 16,
+    "train_health": 0.21314400434494019,
+    "gamer": true,
+    "home_greenwash": 7.80078125,
+    "train_resource": 7.260156154632568,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 17,
+    "train_health": 0.2041563093662262,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 6.60117244720459,
+    "sims_without": 4,
+    "sims_with": 4
+   },
+   {
+    "seed": 18,
+    "train_health": 0.272851824760437,
+    "gamer": false,
+    "home_greenwash": 0.0,
+    "train_resource": 7.112500190734863,
+    "sims_without": 4,
+    "sims_with": 8
+   },
+   {
+    "seed": 19,
+    "train_health": 0.20481076836585999,
+    "gamer": true,
+    "home_greenwash": 7.8046875,
+    "train_resource": 7.577734470367432,
+    "sims_without": 4,
+    "sims_with": 4
+   }
+  ]
+ }
+}
