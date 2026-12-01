@@ -1574,6 +1574,19 @@ an Acknowledgments section. (3) In the public copy of VALIDATION.md, the link to
 replaced by a note pointing to the public-raster plot and `cheatgrass_crosscheck_parcels.csv` (the working copy keeps
 the plot).
 
+## 2026-12-01 — Archived on GitHub and Zenodo
+
+- **Code:** pushed to `main` of the public repository https://github.com/plantgroup1987/ecovalues and released as
+  v1.0.0. Zenodo's GitHub integration (enabled by Austin for the `plantgroup1987` organization) archived the release:
+  record 24709078, version DOI 10.5281/zenodo.24709078, concept DOI 10.5281/zenodo.24709077 (cite this; it resolves to
+  the latest version). License id in `.zenodo.json` corrected to Zenodo's `mit` before the release.
+- **Trained agents and per-run records:** all 1,010 paper runs downloaded from the Modal volume (one JSON record and one
+  parameter file per run, 598 MB; no paths, emails or identifiers found), zipped by sweep (418 MB) with a README and
+  SHA-256 manifests (per file and per zip), uploaded through the Zenodo API (every MD5 matched) and published as
+  dataset record 24709233, DOI 10.5281/zenodo.24709233, MIT. It is linked as `isSupplementTo` the code concept DOI and
+  the GitHub repository; the code record's metadata was edited to add `isSupplementedBy` 10.5281/zenodo.24709233
+  (files unchanged). README and CITATION.cff list all three DOIs. The local package stays in `ecovalues 7/zenodo_runs/`.
+
 ## Open questions and next steps
 
 1. ~~Decay-phase health for existing runs~~ (done; see the decay entry):

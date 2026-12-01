@@ -18,6 +18,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24709078
     description: Version 1.0.0
+  - type: doi
+    value: 10.5281/zenodo.24709233
+    description: Trained agents and per-run records for all 1,010 runs (dataset)
 keywords:
   - reinforcement learning
   - AI alignment
@@ -34,4 +37,3 @@ abstract: >-
   incentive; the apparent habitat protection was reproduced by training at a
   fixed low compute budget. A robustness check on landscapes built from public
   geospatial data is included.
-# Trained agents and per-run records: separate Zenodo record (DOI to be added).

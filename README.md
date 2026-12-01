@@ -4,6 +4,7 @@ Code, results and figures for the paper of the same name (Austin B. Arrington, P
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24709077.svg)](https://doi.org/10.5281/zenodo.24709077)
 Archived on Zenodo: code DOI 10.5281/zenodo.24709077 (all versions; v1.0.0 is 10.5281/zenodo.24709078).
+Trained agents and per-run records for all 1,010 runs: [10.5281/zenodo.24709233](https://doi.org/10.5281/zenodo.24709233).
 
 **The question.** Can an AI agent acquire something like ecological values if its own resources depend on
 ecosystem health? A tree-search reinforcement learning agent (Gumbel search via `mctx`, JAX) manages a small
@@ -99,7 +100,7 @@ and Modal account identifiers removed).
 
 Not included:
 - **Trained parameters and per-run records** (about 420 MB of parameter files and 135 MB of run JSONs for the 1,010
-  runs): in the Zenodo archive.
+  runs): Zenodo record [10.5281/zenodo.24709233](https://doi.org/10.5281/zenodo.24709233).
 - **Downloaded public inputs** (`results/real_landscapes/raw/`): re-downloaded by `prepare_landscapes.py`; the 971 MB
   USGS cheatgrass raster is linked above.
 - **Cheatgrass service data**: raw responses (`cheatgrass_cache*.json`), the pre-fix build (`prefix_api/`), the
